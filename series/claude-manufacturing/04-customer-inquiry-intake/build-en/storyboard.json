@@ -1,0 +1,679 @@
+{
+  "video_id": "ep04-customer-inquiry-intake-en",
+  "topic": "Claude for Manufacturing \u00b7 04/17 Customer Inquiry Intake (EN)",
+  "segments": [
+    {
+      "avatar": "assets/avatar4.webm",
+      "voice": "assets/voice4.wav",
+      "words": "words4.json",
+      "from": 0,
+      "to": 8.6
+    },
+    {
+      "avatar": "../../01-onboarding/build-en/assets/avatar.webm",
+      "voice": "../../01-onboarding/build-en/assets/voice.wav",
+      "words": "../../01-onboarding/build-en/words.json",
+      "from": 6.0,
+      "to": 37.65
+    },
+    {
+      "avatar": "assets/avatar4.webm",
+      "voice": "assets/voice4.wav",
+      "words": "words4.json",
+      "from": 8.6,
+      "to": 32.33
+    }
+  ],
+  "words_file": "words.timeline.json",
+  "avatar": {
+    "kind": "video",
+    "y": 0
+  },
+  "tail_hold_sec": 0.2,
+  "palette": "../../../../style/palette-noir.json",
+  "captions": {
+    "max_words": 3,
+    "off": [
+      [
+        0,
+        10
+      ]
+    ],
+    "low": [
+      [
+        54,
+        107
+      ]
+    ],
+    "low_y": 1290
+  },
+  "camera": [
+    {
+      "type": "cut",
+      "at": {
+        "w": 2,
+        "e": "start",
+        "o": 0
+      },
+      "scale": 1.1
+    },
+    {
+      "type": "ease",
+      "at": {
+        "w": 11,
+        "e": "start",
+        "o": -0.1
+      },
+      "scale": 1.0,
+      "dur": 0.5
+    },
+    {
+      "type": "cut",
+      "at": {
+        "w": 32,
+        "e": "start",
+        "o": 0
+      },
+      "scale": 1.08
+    },
+    {
+      "type": "ease",
+      "at": {
+        "w": 38,
+        "e": "start",
+        "o": -0.1
+      },
+      "scale": 1.0,
+      "dur": 0.5
+    },
+    {
+      "type": "ease",
+      "at": {
+        "w": 54,
+        "e": "start",
+        "o": -0.35
+      },
+      "scale": 0.42,
+      "x": 330,
+      "y": 520,
+      "dur": 0.5
+    },
+    {
+      "type": "ease",
+      "at": {
+        "w": 108,
+        "e": "start",
+        "o": -0.35
+      },
+      "scale": 1.0,
+      "x": 0,
+      "y": 0,
+      "dur": 0.5
+    },
+    {
+      "type": "cut",
+      "at": {
+        "w": 123,
+        "e": "start",
+        "o": 0
+      },
+      "scale": 1.08
+    },
+    {
+      "type": "ease",
+      "at": {
+        "w": 128,
+        "e": "start",
+        "o": -0.1
+      },
+      "scale": 1.0,
+      "dur": 0.5
+    },
+    {
+      "type": "cut",
+      "at": {
+        "w": 155,
+        "e": "start",
+        "o": 0
+      },
+      "scale": 1.12
+    },
+    {
+      "type": "ease",
+      "at": {
+        "w": 163,
+        "e": "start",
+        "o": -0.1
+      },
+      "scale": 1.0,
+      "dur": 0.5
+    }
+  ],
+  "events": [
+    {
+      "id": "hook",
+      "fx": "title.hook",
+      "from": 0,
+      "to": {
+        "w": 10,
+        "e": "end",
+        "o": 0.3
+      },
+      "lines": [
+        "Missing info",
+        "in that RFQ?"
+      ],
+      "accent_word": "RFQ",
+      "sfx": [
+        [
+          "impact",
+          0
+        ]
+      ]
+    },
+    {
+      "id": "intake",
+      "fx": "fly.converge",
+      "from": {
+        "w": 11,
+        "e": "start",
+        "o": -0.1
+      },
+      "to": {
+        "w": 22,
+        "e": "end",
+        "o": 0.3
+      },
+      "items": [
+        "PDF DRAWING",
+        "EMAIL THREAD",
+        "SPREADSHEET",
+        "PORTAL EXPORT",
+        "PHONE PHOTO",
+        "MARKED PRINT"
+      ],
+      "snap_at": {
+        "w": 18,
+        "e": "start",
+        "o": 0
+      },
+      "target": "INTAKE FORM",
+      "target_sub": "customer-inquiry-intake",
+      "sfx": [
+        [
+          "whoosh",
+          {
+            "w": 11,
+            "e": "start",
+            "o": -0.1
+          }
+        ],
+        [
+          "impact",
+          {
+            "w": 18,
+            "e": "start",
+            "o": 0
+          }
+        ]
+      ]
+    },
+    {
+      "id": "episode",
+      "fx": "badge.episode",
+      "from": {
+        "w": 23,
+        "e": "start",
+        "o": -0.1
+      },
+      "to": {
+        "w": 53,
+        "e": "end",
+        "o": 0.3
+      },
+      "kicker": "EPISODE 04/17",
+      "title": "Customer Inquiry Intake",
+      "dept": "SALES & ESTIMATING",
+      "name": "Sevim",
+      "role": "Industrial engineer \u00b7 AI trainer & consultant",
+      "name_at": {
+        "w": 27,
+        "e": "start",
+        "o": 0
+      },
+      "sfx": [
+        [
+          "paper",
+          {
+            "w": 23,
+            "e": "start",
+            "o": -0.1
+          }
+        ],
+        [
+          "tick",
+          {
+            "w": 27,
+            "e": "start",
+            "o": 0
+          }
+        ]
+      ]
+    },
+    {
+      "id": "screen",
+      "fx": "screen.recording",
+      "from": {
+        "w": 54,
+        "e": "start",
+        "o": -0.3
+      },
+      "to": {
+        "w": 107,
+        "e": "end",
+        "o": 0.2
+      },
+      "src": "screen.mp4",
+      "rate": 1.06,
+      "tag": "WHERE TO START",
+      "zooms": [
+        {
+          "at": {
+            "w": 83,
+            "e": "start",
+            "o": -0.2
+          },
+          "scale": 1.45,
+          "ox": 540,
+          "oy": 960,
+          "dur": 0.5
+        }
+      ],
+      "sfx": [
+        [
+          "whoosh",
+          {
+            "w": 54,
+            "e": "start",
+            "o": -0.3
+          }
+        ]
+      ]
+    },
+    {
+      "id": "read",
+      "fx": "terminal.log",
+      "from": {
+        "w": 108,
+        "e": "start",
+        "o": -0.1
+      },
+      "to": {
+        "w": 119,
+        "e": "end",
+        "o": 0.2
+      },
+      "title": "customer-inquiry-intake",
+      "lines": [
+        {
+          "text": "open rfq_bracket.pdf",
+          "at": {
+            "w": 110,
+            "e": "start",
+            "o": 0
+          }
+        },
+        {
+          "text": "read drawing \u00b7 rev C",
+          "at": {
+            "w": 115,
+            "e": "start",
+            "o": 0
+          }
+        },
+        {
+          "text": "read customer email thread",
+          "at": {
+            "w": 118,
+            "e": "start",
+            "o": 0
+          }
+        },
+        {
+          "text": "compare \u2192 2 fields missing",
+          "at": {
+            "w": 121,
+            "e": "start",
+            "o": 0
+          },
+          "final": true
+        }
+      ],
+      "sfx": [
+        [
+          "paper",
+          {
+            "w": 108,
+            "e": "start",
+            "o": -0.1
+          }
+        ],
+        [
+          "tick",
+          {
+            "w": 110,
+            "e": "start",
+            "o": 0
+          }
+        ],
+        [
+          "tick",
+          {
+            "w": 115,
+            "e": "start",
+            "o": 0
+          }
+        ],
+        [
+          "tick",
+          {
+            "w": 118,
+            "e": "start",
+            "o": 0
+          }
+        ],
+        [
+          "impact",
+          {
+            "w": 121,
+            "e": "start",
+            "o": 0
+          }
+        ]
+      ]
+    },
+    {
+      "id": "form",
+      "fx": "table.rows",
+      "from": {
+        "w": 122,
+        "e": "start",
+        "o": -0.1
+      },
+      "to": {
+        "w": 127,
+        "e": "end",
+        "o": 0.4
+      },
+      "kicker": "INTAKE FORM \u00b7 EXAMPLE",
+      "cols": [
+        "FIELD",
+        "VALUE",
+        "SOURCE"
+      ],
+      "rows": [
+        [
+          "Material",
+          "6061-T6",
+          "drawing p1"
+        ],
+        [
+          "Quantity",
+          "500 pcs",
+          "email"
+        ],
+        [
+          "Tolerance",
+          "!missing",
+          "!\u2014"
+        ],
+        [
+          "Finish",
+          "!missing",
+          "!\u2014"
+        ]
+      ],
+      "highlight": [
+        {
+          "col": 1,
+          "at": {
+            "w": 124,
+            "e": "start",
+            "o": 0
+          }
+        }
+      ],
+      "sfx": [
+        [
+          "tick",
+          {
+            "w": 124,
+            "e": "start",
+            "o": 0
+          }
+        ],
+        [
+          "tick",
+          {
+            "w": 126,
+            "e": "start",
+            "o": 0
+          }
+        ]
+      ]
+    },
+    {
+      "id": "capable",
+      "fx": "chips.connectors",
+      "from": {
+        "w": 128,
+        "e": "start",
+        "o": -0.1
+      },
+      "to": {
+        "w": 135,
+        "e": "end",
+        "o": 0.3
+      },
+      "kicker": "CAN WE MAKE IT?",
+      "chips": [
+        {
+          "text": "Machine fit",
+          "at": {
+            "w": 132,
+            "e": "start",
+            "o": 0
+          }
+        },
+        {
+          "text": "Material",
+          "at": {
+            "w": 133,
+            "e": "start",
+            "o": 0
+          }
+        },
+        {
+          "text": "Tolerance",
+          "at": {
+            "w": 134,
+            "e": "start",
+            "o": 0
+          }
+        },
+        {
+          "text": "Capacity",
+          "at": {
+            "w": 135,
+            "e": "start",
+            "o": 0
+          }
+        }
+      ],
+      "sfx": [
+        [
+          "tick",
+          {
+            "w": 132,
+            "e": "start",
+            "o": 0
+          }
+        ],
+        [
+          "tick",
+          {
+            "w": 133,
+            "e": "start",
+            "o": 0
+          }
+        ],
+        [
+          "tick",
+          {
+            "w": 134,
+            "e": "start",
+            "o": 0
+          }
+        ],
+        [
+          "tick",
+          {
+            "w": 135,
+            "e": "start",
+            "o": 0
+          }
+        ]
+      ]
+    },
+    {
+      "id": "questions",
+      "fx": "list.check",
+      "from": {
+        "w": 136,
+        "e": "start",
+        "o": -0.1
+      },
+      "to": {
+        "w": 142,
+        "e": "end",
+        "o": 0.4
+      },
+      "kicker": "QUESTIONS FOR THE CUSTOMER \u00b7 DRAFT",
+      "items": [
+        {
+          "text": "Tolerance on the \u00d812 bore?",
+          "at": {
+            "w": 139,
+            "e": "start",
+            "o": 0
+          }
+        },
+        {
+          "text": "Finish or coating required?",
+          "at": {
+            "w": 141,
+            "e": "start",
+            "o": 0
+          }
+        }
+      ],
+      "sfx": [
+        [
+          "paper",
+          {
+            "w": 136,
+            "e": "start",
+            "o": -0.1
+          }
+        ],
+        [
+          "tick",
+          {
+            "w": 139,
+            "e": "start",
+            "o": 0
+          }
+        ],
+        [
+          "tick",
+          {
+            "w": 141,
+            "e": "start",
+            "o": 0
+          }
+        ]
+      ]
+    },
+    {
+      "id": "clear",
+      "fx": "text.strike_affirm",
+      "from": {
+        "w": 143,
+        "e": "start",
+        "o": -0.05
+      },
+      "to": {
+        "w": 154,
+        "e": "end",
+        "o": 0.35
+      },
+      "strike": "Quoting a gap",
+      "strike_at": {
+        "w": 152,
+        "e": "start",
+        "o": 0
+      },
+      "affirm": "Clear request",
+      "affirm_at": {
+        "w": 150,
+        "e": "start",
+        "o": 0
+      },
+      "sfx": [
+        [
+          "tick",
+          {
+            "w": 150,
+            "e": "start",
+            "o": 0
+          }
+        ],
+        [
+          "slash",
+          {
+            "w": 152,
+            "e": "start",
+            "o": 0
+          }
+        ]
+      ]
+    },
+    {
+      "id": "cta",
+      "fx": "cta.comment",
+      "from": {
+        "w": 155,
+        "e": "start",
+        "o": -0.05
+      },
+      "to": "end",
+      "line": "Want the link?",
+      "word": "SKILL",
+      "word_at": {
+        "w": 163,
+        "e": "start",
+        "o": 0
+      },
+      "sfx": [
+        [
+          "impact",
+          {
+            "w": 163,
+            "e": "start",
+            "o": 0
+          }
+        ]
+      ]
+    }
+  ]
+}

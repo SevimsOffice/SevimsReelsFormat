@@ -1,0 +1,671 @@
+{
+ "language": "en",
+ "language_probability": 1,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 3.86,
+   "text": "When an RFQ is missing information, when do you actually notice?"
+  },
+  {
+   "start": 4.46,
+   "end": 8.56,
+   "text": "The Customer Inquiry Intake skill reads the request the moment it lands."
+  },
+  {
+   "start": 8.88,
+   "end": 13.56,
+   "text": "The Customer Inquiry Intake skill checks the drawing and the email and lists what's missing."
+  },
+  {
+   "start": 14.06,
+   "end": 16.3,
+   "text": "No tolerance, no finish specified."
+  },
+  {
+   "start": 16.9,
+   "end": 21.24,
+   "text": "It assesses whether your machines can make it and drafts the questions for the customer."
+  },
+  {
+   "start": 21.98,
+   "end": 25.0,
+   "text": "So you start the quote from a clear request, not a gap."
+  },
+  {
+   "start": 25.7,
+   "end": 27.42,
+   "text": "Where would this skill help in your plant?"
+  },
+  {
+   "start": 27.42,
+   "end": 31.28,
+   "text": "Comment skill for the link and follow for the next one."
+  }
+ ],
+ "words": [
+  {
+   "i": 0,
+   "w": "When",
+   "start": 0.0,
+   "end": 0.44,
+   "p": 0.933
+  },
+  {
+   "i": 1,
+   "w": "an",
+   "start": 0.44,
+   "end": 0.76,
+   "p": 0.986
+  },
+  {
+   "i": 2,
+   "w": "RFQ",
+   "start": 0.76,
+   "end": 1.12,
+   "p": 0.974
+  },
+  {
+   "i": 3,
+   "w": "is",
+   "start": 1.12,
+   "end": 1.32,
+   "p": 0.997
+  },
+  {
+   "i": 4,
+   "w": "missing",
+   "start": 1.32,
+   "end": 1.56,
+   "p": 0.997
+  },
+  {
+   "i": 5,
+   "w": "information,",
+   "start": 1.56,
+   "end": 2.28,
+   "p": 0.996
+  },
+  {
+   "i": 6,
+   "w": "when",
+   "start": 2.66,
+   "end": 2.82,
+   "p": 0.987
+  },
+  {
+   "i": 7,
+   "w": "do",
+   "start": 2.82,
+   "end": 3.04,
+   "p": 0.989
+  },
+  {
+   "i": 8,
+   "w": "you",
+   "start": 3.04,
+   "end": 3.14,
+   "p": 0.999
+  },
+  {
+   "i": 9,
+   "w": "actually",
+   "start": 3.14,
+   "end": 3.48,
+   "p": 0.992
+  },
+  {
+   "i": 10,
+   "w": "notice?",
+   "start": 3.48,
+   "end": 3.86,
+   "p": 0.999
+  },
+  {
+   "i": 11,
+   "w": "The",
+   "start": 4.46,
+   "end": 4.62,
+   "p": 0.969
+  },
+  {
+   "i": 12,
+   "w": "Customer",
+   "start": 4.62,
+   "end": 5.0,
+   "p": 0.646
+  },
+  {
+   "i": 13,
+   "w": "Inquiry",
+   "start": 5.0,
+   "end": 5.52,
+   "p": 0.941
+  },
+  {
+   "i": 14,
+   "w": "Intake",
+   "start": 5.52,
+   "end": 5.94,
+   "p": 0.962
+  },
+  {
+   "i": 15,
+   "w": "skill",
+   "start": 5.94,
+   "end": 6.34,
+   "p": 0.571
+  },
+  {
+   "i": 16,
+   "w": "reads",
+   "start": 6.34,
+   "end": 6.92,
+   "p": 0.976
+  },
+  {
+   "i": 17,
+   "w": "the",
+   "start": 6.92,
+   "end": 7.24,
+   "p": 0.997
+  },
+  {
+   "i": 18,
+   "w": "request",
+   "start": 7.24,
+   "end": 7.52,
+   "p": 0.956
+  },
+  {
+   "i": 19,
+   "w": "the",
+   "start": 7.52,
+   "end": 7.74,
+   "p": 0.991
+  },
+  {
+   "i": 20,
+   "w": "moment",
+   "start": 7.74,
+   "end": 8.0,
+   "p": 0.999
+  },
+  {
+   "i": 21,
+   "w": "it",
+   "start": 8.0,
+   "end": 8.16,
+   "p": 0.998
+  },
+  {
+   "i": 22,
+   "w": "lands.",
+   "start": 8.16,
+   "end": 8.56,
+   "p": 0.998
+  },
+  {
+   "i": 23,
+   "w": "The",
+   "start": 8.88,
+   "end": 9.0,
+   "p": 0.992
+  },
+  {
+   "i": 24,
+   "w": "Customer",
+   "start": 9.0,
+   "end": 9.38,
+   "p": 0.899
+  },
+  {
+   "i": 25,
+   "w": "Inquiry",
+   "start": 9.38,
+   "end": 9.9,
+   "p": 0.997
+  },
+  {
+   "i": 26,
+   "w": "Intake",
+   "start": 9.9,
+   "end": 10.3,
+   "p": 0.982
+  },
+  {
+   "i": 27,
+   "w": "skill",
+   "start": 10.3,
+   "end": 10.72,
+   "p": 0.987
+  },
+  {
+   "i": 28,
+   "w": "checks",
+   "start": 10.72,
+   "end": 11.06,
+   "p": 0.992
+  },
+  {
+   "i": 29,
+   "w": "the",
+   "start": 11.06,
+   "end": 11.34,
+   "p": 0.998
+  },
+  {
+   "i": 30,
+   "w": "drawing",
+   "start": 11.34,
+   "end": 11.56,
+   "p": 0.995
+  },
+  {
+   "i": 31,
+   "w": "and",
+   "start": 11.56,
+   "end": 11.74,
+   "p": 0.875
+  },
+  {
+   "i": 32,
+   "w": "the",
+   "start": 11.74,
+   "end": 11.94,
+   "p": 0.867
+  },
+  {
+   "i": 33,
+   "w": "email",
+   "start": 11.94,
+   "end": 12.22,
+   "p": 0.959
+  },
+  {
+   "i": 34,
+   "w": "and",
+   "start": 12.22,
+   "end": 12.64,
+   "p": 0.811
+  },
+  {
+   "i": 35,
+   "w": "lists",
+   "start": 12.64,
+   "end": 12.88,
+   "p": 0.996
+  },
+  {
+   "i": 36,
+   "w": "what's",
+   "start": 12.88,
+   "end": 13.24,
+   "p": 0.973
+  },
+  {
+   "i": 37,
+   "w": "missing.",
+   "start": 13.24,
+   "end": 13.56,
+   "p": 0.999
+  },
+  {
+   "i": 38,
+   "w": "No",
+   "start": 14.06,
+   "end": 14.3,
+   "p": 0.981
+  },
+  {
+   "i": 39,
+   "w": "tolerance,",
+   "start": 14.3,
+   "end": 14.94,
+   "p": 0.98
+  },
+  {
+   "i": 40,
+   "w": "no",
+   "start": 15.3,
+   "end": 15.48,
+   "p": 0.992
+  },
+  {
+   "i": 41,
+   "w": "finish",
+   "start": 15.48,
+   "end": 15.72,
+   "p": 0.896
+  },
+  {
+   "i": 42,
+   "w": "specified.",
+   "start": 15.72,
+   "end": 16.3,
+   "p": 0.997
+  },
+  {
+   "i": 43,
+   "w": "It",
+   "start": 16.9,
+   "end": 17.14,
+   "p": 0.995
+  },
+  {
+   "i": 44,
+   "w": "assesses",
+   "start": 17.14,
+   "end": 17.6,
+   "p": 0.982
+  },
+  {
+   "i": 45,
+   "w": "whether",
+   "start": 17.6,
+   "end": 17.78,
+   "p": 0.995
+  },
+  {
+   "i": 46,
+   "w": "your",
+   "start": 17.78,
+   "end": 18.04,
+   "p": 0.996
+  },
+  {
+   "i": 47,
+   "w": "machines",
+   "start": 18.04,
+   "end": 18.42,
+   "p": 0.988
+  },
+  {
+   "i": 48,
+   "w": "can",
+   "start": 18.42,
+   "end": 18.7,
+   "p": 0.999
+  },
+  {
+   "i": 49,
+   "w": "make",
+   "start": 18.7,
+   "end": 18.88,
+   "p": 0.997
+  },
+  {
+   "i": 50,
+   "w": "it",
+   "start": 18.88,
+   "end": 19.22,
+   "p": 0.999
+  },
+  {
+   "i": 51,
+   "w": "and",
+   "start": 19.22,
+   "end": 19.58,
+   "p": 0.755
+  },
+  {
+   "i": 52,
+   "w": "drafts",
+   "start": 19.58,
+   "end": 20.06,
+   "p": 0.967
+  },
+  {
+   "i": 53,
+   "w": "the",
+   "start": 20.06,
+   "end": 20.18,
+   "p": 0.997
+  },
+  {
+   "i": 54,
+   "w": "questions",
+   "start": 20.18,
+   "end": 20.5,
+   "p": 0.986
+  },
+  {
+   "i": 55,
+   "w": "for",
+   "start": 20.5,
+   "end": 20.7,
+   "p": 0.998
+  },
+  {
+   "i": 56,
+   "w": "the",
+   "start": 20.7,
+   "end": 20.86,
+   "p": 0.998
+  },
+  {
+   "i": 57,
+   "w": "customer.",
+   "start": 20.86,
+   "end": 21.24,
+   "p": 0.996
+  },
+  {
+   "i": 58,
+   "w": "So",
+   "start": 21.98,
+   "end": 22.14,
+   "p": 0.969
+  },
+  {
+   "i": 59,
+   "w": "you",
+   "start": 22.14,
+   "end": 22.34,
+   "p": 0.789
+  },
+  {
+   "i": 60,
+   "w": "start",
+   "start": 22.34,
+   "end": 22.58,
+   "p": 0.999
+  },
+  {
+   "i": 61,
+   "w": "the",
+   "start": 22.58,
+   "end": 22.82,
+   "p": 0.995
+  },
+  {
+   "i": 62,
+   "w": "quote",
+   "start": 22.82,
+   "end": 22.94,
+   "p": 0.996
+  },
+  {
+   "i": 63,
+   "w": "from",
+   "start": 22.94,
+   "end": 23.14,
+   "p": 0.998
+  },
+  {
+   "i": 64,
+   "w": "a",
+   "start": 23.14,
+   "end": 23.42,
+   "p": 0.999
+  },
+  {
+   "i": 65,
+   "w": "clear",
+   "start": 23.42,
+   "end": 23.6,
+   "p": 0.998
+  },
+  {
+   "i": 66,
+   "w": "request,",
+   "start": 23.6,
+   "end": 24.12,
+   "p": 0.999
+  },
+  {
+   "i": 67,
+   "w": "not",
+   "start": 24.34,
+   "end": 24.6,
+   "p": 0.999
+  },
+  {
+   "i": 68,
+   "w": "a",
+   "start": 24.6,
+   "end": 24.76,
+   "p": 0.999
+  },
+  {
+   "i": 69,
+   "w": "gap.",
+   "start": 24.76,
+   "end": 25.0,
+   "p": 0.986
+  },
+  {
+   "i": 70,
+   "w": "Where",
+   "start": 25.7,
+   "end": 25.9,
+   "p": 0.994
+  },
+  {
+   "i": 71,
+   "w": "would",
+   "start": 25.9,
+   "end": 26.08,
+   "p": 0.993
+  },
+  {
+   "i": 72,
+   "w": "this",
+   "start": 26.08,
+   "end": 26.36,
+   "p": 0.987
+  },
+  {
+   "i": 73,
+   "w": "skill",
+   "start": 26.36,
+   "end": 26.52,
+   "p": 0.996
+  },
+  {
+   "i": 74,
+   "w": "help",
+   "start": 26.52,
+   "end": 26.8,
+   "p": 0.999
+  },
+  {
+   "i": 75,
+   "w": "in",
+   "start": 26.8,
+   "end": 26.94,
+   "p": 0.996
+  },
+  {
+   "i": 76,
+   "w": "your",
+   "start": 26.94,
+   "end": 27.18,
+   "p": 0.999
+  },
+  {
+   "i": 77,
+   "w": "plant?",
+   "start": 27.18,
+   "end": 27.42,
+   "p": 0.914
+  },
+  {
+   "i": 78,
+   "w": "Comment",
+   "start": 27.42,
+   "end": 28.46,
+   "p": 0.511
+  },
+  {
+   "i": 79,
+   "w": "skill",
+   "start": 28.46,
+   "end": 28.9,
+   "p": 0.272
+  },
+  {
+   "i": 80,
+   "w": "for",
+   "start": 28.9,
+   "end": 29.16,
+   "p": 0.985
+  },
+  {
+   "i": 81,
+   "w": "the",
+   "start": 29.16,
+   "end": 29.32,
+   "p": 0.994
+  },
+  {
+   "i": 82,
+   "w": "link",
+   "start": 29.32,
+   "end": 29.58,
+   "p": 0.997
+  },
+  {
+   "i": 83,
+   "w": "and",
+   "start": 29.58,
+   "end": 30.26,
+   "p": 0.809
+  },
+  {
+   "i": 84,
+   "w": "follow",
+   "start": 30.26,
+   "end": 30.48,
+   "p": 0.991
+  },
+  {
+   "i": 85,
+   "w": "for",
+   "start": 30.48,
+   "end": 30.7,
+   "p": 0.99
+  },
+  {
+   "i": 86,
+   "w": "the",
+   "start": 30.7,
+   "end": 30.78,
+   "p": 0.999
+  },
+  {
+   "i": 87,
+   "w": "next",
+   "start": 30.78,
+   "end": 31.04,
+   "p": 0.999
+  },
+  {
+   "i": 88,
+   "w": "one.",
+   "start": 31.04,
+   "end": 31.28,
+   "p": 0.995
+  }
+ ]
+}

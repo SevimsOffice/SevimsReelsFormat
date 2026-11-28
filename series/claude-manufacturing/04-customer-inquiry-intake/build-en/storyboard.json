@@ -231,8 +231,8 @@
         "e": "end",
         "o": 0.3
       },
-      "kicker": "EPISODE 04/17",
-      "title": "Customer Inquiry Intake",
+      "kicker": "EPISODE 04/17 \u00b7 CUSTOMER",
+      "title": "Inquiry Intake",
       "dept": "SALES & ESTIMATING",
       "name": "Sevim",
       "role": "Industrial engineer \u00b7 AI trainer & consultant",
@@ -309,18 +309,18 @@
         "o": -0.1
       },
       "to": {
-        "w": 119,
+        "w": 121,
         "e": "end",
-        "o": 0.2
+        "o": 0.3
       },
       "title": "customer-inquiry-intake",
       "lines": [
         {
           "text": "open rfq_bracket.pdf",
           "at": {
-            "w": 110,
+            "w": 108,
             "e": "start",
-            "o": 0
+            "o": 0.3
           }
         },
         {
@@ -398,7 +398,7 @@
       "from": {
         "w": 122,
         "e": "start",
-        "o": -0.1
+        "o": 0.1
       },
       "to": {
         "w": 127,
@@ -554,9 +554,9 @@
         "o": -0.1
       },
       "to": {
-        "w": 142,
-        "e": "end",
-        "o": 0.4
+        "w": 143,
+        "e": "start",
+        "o": -0.1
       },
       "kicker": "QUESTIONS FOR THE CUSTOMER \u00b7 DRAFT",
       "items": [

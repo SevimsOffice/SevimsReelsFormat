@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generates NN-slug/script.tr.md, script.en.md and NEEDED.md for the 12 atomic skills.
+"""Generates NN-slug/script.tr.md, script.en.md and NEEDED.md for all 17 episodes (12 skills + 5 chains).
 Source of truth for the series scripts; edit here, then run: python3 episodes.py"""
 import json, os
 
@@ -111,6 +111,58 @@ EP = [
   prompt_tr="Üç braket alternatifini maliyet, ağırlık ve üretilebilirliğe göre karşılaştıran bir trade study raporu yaz.",
   prompt_en="Write a trade study comparing the three bracket alternatives on cost, weight and manufacturability.",
   files=[], needed=["(opsiyonel) Design Space Explore bölümündeki Fusion alternatiflerinin görüntüsü"]),
+
+ # ---------- Chains (13-17): several skills run in order, with human approval gates ----------
+ dict(no=13, slug="rfq-to-quote", name="RFQ to Quote (chain)", dept_tr="Satış ve teklif", dept_en="Sales & quoting",
+  chain=["customer-inquiry-intake", "quote-build"],
+  thumb_tr="Teklif talebinden teklife tek akışta", thumb_en="From RFQ to quote in one flow",
+  hook_tr="Müşteri talebi geldi. Teklif ne zaman çıkacak: yarın mı, gelecek hafta mı?",
+  hook_en="An RFQ just landed. When does the quote go out: tomorrow, or next week?",
+  body_tr="RFQ to Quote, ilk zincirimiz: birden fazla skill'i sırayla çalıştırır. Önce talebi ve çizimi okur, eksikleri ve müşteriye sorulacak soruları çıkarır, teklif verip vermemeyi önerir. Müşteri cevap verene kadar bekler. Sonra geçmiş maliyetlere ve rotalara bakar, her operasyonun makine saatini nereden aldığını yazar ve teklifi hazırlar. Yolda dört onay noktası var; her birinde karar sizin.",
+  body_en="RFQ to Quote is our first chain: it runs several skills in order. First it reads the inquiry and the drawing, lists what's missing and the questions for the customer, and suggests bid or no-bid. It waits while the customer answers. Then it pulls cost history and routings, shows where every machine hour comes from, and drafts the quote. There are four approval gates on the way; at each one, you decide.",
+  prompt_tr="Ekteki müşteri talebini RFQ'dan teklife kadar zincir olarak çalıştır: önce eksikleri ve soruları çıkar, sonra geçmiş işlere göre teklif taslağı hazırla.",
+  prompt_en="Run the attached customer inquiry through the RFQ-to-quote chain: first list what's missing and the questions, then draft a quote from past jobs.",
+  files=["rfq-musteri-maili.md|rfq-customer-email.md", "gecmis-isler.csv"], needed=["(opsiyonel) zincirin onay noktasında durduğu anın ekran görüntüsü"]),
+ dict(no=14, slug="inspection-to-capa", name="Inspection to CAPA (chain)", dept_tr="Kalite", dept_en="Quality",
+  chain=["ncr-writeup", "root-cause-capa"],
+  thumb_tr="Hatalı parçadan 8D'ye tek akışta", thumb_en="From a failed part to the 8D, in one flow",
+  hook_tr="Hatalı parça bulundu. 8D raporu müşteriye ne zaman gidecek?",
+  hook_en="A bad part was found. When does the 8D reach the customer?",
+  body_tr="Inspection to CAPA zinciri kalite sürecini baştan sona yürütür. Uygunsuzluğu ihlal ettiği gereksinime dayanarak yazar ve bunun daha önce olup olmadığına, son düzeltmenin tutup tutmadığına bakar. Sensör ve ölçüm verisini tek bir zaman çizelgesine koyar, olası kök nedenleri lehte ve aleyhte kanıtlarıyla sıralar ve 8D taslağını çıkarır. Müşteriye gidecek paketi de hazırlar; neyin karartıldığını size gösterir. Son imza kalite ekibinin.",
+  body_en="The Inspection to CAPA chain runs the quality process end to end. It writes the nonconformance against the requirement it breaks, and checks whether this happened before and whether the last fix held. It puts sensor and inspection data on one timeline, ranks candidate root causes with the evidence for and against, and drafts the 8D. It also builds the customer pack and shows you exactly what was redacted. The quality team signs off.",
+  prompt_tr="Ekteki ölçümler ve bakım kayıtlarıyla inspection-to-CAPA zincirini çalıştır: NCR yaz, kök nedenleri kanıtlarıyla sırala ve 8D taslağı hazırla.",
+  prompt_en="Run the inspection-to-CAPA chain on the attached measurements and maintenance log: write the NCR, rank root causes with evidence, and draft the 8D.",
+  files=["ncr-olcum.csv", "bakim-kayitlari.csv"], needed=[]),
+ dict(no=15, slug="morning-plant-pulse", name="Morning Plant Pulse (chain)", dept_tr="Üretim / operasyon", dept_en="Production & operations",
+  chain=["data-consolidate", "daily-production-report"],
+  thumb_tr="Sabah raporu siz gelmeden hazır", thumb_en="The morning report, ready before you are",
+  hook_tr="Üretim toplantısına beş dakika kaldı. Dünün rakamları hâlâ Excel'de mi?",
+  hook_en="Production meeting in five minutes. Are yesterday's numbers still in Excel?",
+  body_tr="Morning Plant Pulse zinciri gece çalışır. Planlama, üretim ve bakım dışa aktarımlarını birleştirir, eşleşmeyen kayıtları işaretler. Sonra plana göre üretimi, üç bileşeniyle OEE'yi, duruşları hem süreye hem sıklığa göre, kayıpları da parasal karşılığıyla hesaplar. Bugün karar gerektiren istisnaları listeler ve 14 ve 30 günlük trendle bir operasyon panosunu günceller. Siz geldiğinizde rapor hazırdır; kararları toplantıda siz verirsiniz.",
+  body_en="The Morning Plant Pulse chain runs overnight. It joins the planning, production and maintenance exports and flags the records that don't match. Then it computes output against plan, OEE with its three components, downtime ranked by minutes and by frequency, and the losses in money. It lists the exceptions that need a decision today and updates an operations dashboard with 14 and 30 day trends. The report is waiting when you arrive; the decisions are yours in the meeting.",
+  prompt_tr="Ekteki vardiya ve bakım dosyalarıyla morning plant pulse zincirini çalıştır: dünün OEE'si, duruşlar ve bugün karar gerektiren istisnalar.",
+  prompt_en="Run the morning plant pulse chain on the attached shift and maintenance files: yesterday's OEE, downtime, and today's exceptions.",
+  files=["uretim-vardiya.csv", "bakim-kayitlari.csv"], needed=["(opsiyonel) zamanlanmış görev ekranı (gece çalışma ayarı)"]),
+ dict(no=16, slug="breakdown-to-next-report", name="Breakdown to Next Report (chain)", dept_tr="Bakım", dept_en="Maintenance",
+  chain=["breakdown-diagnosis", "daily-production-report"],
+  thumb_tr="Makine durdu: teşhisten sabah raporuna", thumb_en="Machine down: from diagnosis to tomorrow's report",
+  hook_tr="Makine gece durdu. Nedeni sabah raporunda yazacak mı?",
+  hook_en="A machine stopped overnight. Will the cause be in the morning report?",
+  body_tr="Breakdown to Next Report zinciri arızadan rapora kadar gider. Duruştan önceki sensör verisini, makinenin bakım geçmişini ve teknisyenlerin serbest notlarını, fotoğrafları ve üretici kılavuzunu birlikte okur. Bir güvenlik riski varsa önce onu söyler. Olası nedenleri, birbirinden ayırmanın en ucuz testiyle birlikte sıralar. Sonra teşhisi ve duruş süresini ertesi sabahın üretim raporuna işler. Tamiri yine ekibiniz yapar.",
+  body_en="The Breakdown to Next Report chain goes from the failure to the report. It reads the sensor window before the stop, the machine's maintenance history and the technicians' free-text notes, the photos, and the manufacturer's manual together. If there's a safety risk, it says so first. It ranks the likely causes with the cheapest test to tell them apart. Then it puts the diagnosis and the downtime into the next morning's production report. Your team still does the repair.",
+  prompt_tr="CNC-3 gece durdu. Ekteki bakım kayıtlarıyla breakdown zincirini çalıştır: olası nedenler, ayırt edici test ve sabah raporuna girecek duruş kaydı.",
+  prompt_en="CNC-3 stopped overnight. Run the breakdown chain with the attached maintenance log: likely causes, the test that tells them apart, and the downtime entry for the morning report.",
+  files=["bakim-kayitlari.csv"], needed=["(opsiyonel) bir makine/arıza fotoğrafı (kurgusal ya da izinli)"]),
+ dict(no=17, slug="supplier-escape-to-alternate-source", name="Supplier Escape to Alternate Source (chain)", dept_tr="Tedarik ve kalite", dept_en="Supply chain & quality",
+  chain=["ncr-writeup", "root-cause-capa", "supplier-quote-request"],
+  thumb_tr="Hata tedarikçiden: yeni kaynağa tek akışta", thumb_en="Supplier caused it: to a new source, in one flow",
+  hook_tr="Hatanın kaynağı tedarikçi çıktı. Alternatif tedarikçiyi ne kadar sürede bulursunuz?",
+  hook_en="The defect came from a supplier. How fast can you find an alternate?",
+  body_tr="Supplier Escape to Alternate Source zinciri kalite ile satın almayı birleştirir. Uygunsuzluğu ve sınırlama adımlarını yazar, kök nedenin süreçte değil tedarikçide olduğunu kanıtla ortaya koyar ve düzeltici faaliyeti kaydeder. Sonra yeni tedarikçiler için teklif paketini hazırlar; cevap formatı öyle tanımlıdır ki gelen teklifler yan yana karşılaştırılabilir. Tedarikçiyi seçen alıcıdır.",
+  body_en="The Supplier Escape to Alternate Source chain connects quality and purchasing. It writes the nonconformance and its containment, shows with evidence that the root cause is the supplier and not your process, and records the corrective action. Then it builds the sourcing package for new suppliers, with a response format that makes the returned bids comparable side by side. The buyer picks the supplier.",
+  prompt_tr="Ekteki ölçümlere göre hata tedarikçi malzemesinden. Supplier escape zincirini çalıştır: NCR, tedarikçi kök nedeni ve onaylı tedarikçi listesinden alternatif kaynak için teklif paketi.",
+  prompt_en="The defect in the attached measurements traces to supplier material. Run the supplier escape chain: NCR, supplier root cause, and an RFQ package for an alternate from the approved supplier list.",
+  files=["ncr-olcum.csv", "tedarikci-listesi.csv"], needed=[]),
 ]
 
 CTA_TR = "Bu skill sizin fabrikanızda nerede işe yarar? Yorumlara yazın; serinin devamı için takip edin."
@@ -132,7 +184,7 @@ for ep in EP:
         tr = lang == "tr"
         md = f"""# {'Bölüm' if tr else 'Episode'} {ep['no']:02d}/17 · {ep['name']} ({'Türkçe' if tr else 'English'})
 
-{'Departman' if tr else 'Department'}: {L('dept')} · Skill: `{ep['slug']}`
+{'Departman' if tr else 'Department'}: {L('dept')} · {'Zincir' if ep.get('chain') and tr else 'Chain' if ep.get('chain') else 'Skill'}: `{ep['slug']}`{(' (' + ' → '.join(ep['chain']) + ')') if ep.get('chain') else ''}
 
 ## {'Thumbnail yazısı (başın üstünde)' if tr else 'Thumbnail text (above the head)'}
 **{L('thumb')}**
@@ -173,8 +225,7 @@ for ep in EP:
 
 json.dump({"series": "claude-for-manufacturing", "total": 17, "avatar_look": {"name": "Sevim -- 12", "id": "2299a2b6fe7d460f92ebe1bd0e6acb0f"},
            "order": "12 atomic skills first, then 5 chains",
-           "episodes": [{k: ep[k] for k in ("no", "slug", "name", "dept_tr", "dept_en", "thumb_tr", "thumb_en")} for ep in EP],
-           "chains_next": ["rfq-to-quote", "inspection-to-capa", "morning-plant-pulse", "breakdown-to-next-report", "supplier-escape-to-alternate-source"]},
+           "episodes": [{**{k: ep[k] for k in ("no", "slug", "name", "dept_tr", "dept_en", "thumb_tr", "thumb_en")}, **({"chain": ep["chain"]} if ep.get("chain") else {})} for ep in EP]},
           open("series.json", "w"), indent=2, ensure_ascii=False)
 # Word counts (for 45-60 s target incl. hook+cta, excluding standard segments)
 for ep in EP:

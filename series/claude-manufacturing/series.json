@@ -114,13 +114,72 @@
       "dept_en": "Engineering",
       "thumb_tr": "Hangi tasarım gerçekten daha iyi?",
       "thumb_en": "Which design is actually better?"
+    },
+    {
+      "no": 13,
+      "slug": "rfq-to-quote",
+      "name": "RFQ to Quote (chain)",
+      "dept_tr": "Satış ve teklif",
+      "dept_en": "Sales & quoting",
+      "thumb_tr": "Teklif talebinden teklife tek akışta",
+      "thumb_en": "From RFQ to quote in one flow",
+      "chain": [
+        "customer-inquiry-intake",
+        "quote-build"
+      ]
+    },
+    {
+      "no": 14,
+      "slug": "inspection-to-capa",
+      "name": "Inspection to CAPA (chain)",
+      "dept_tr": "Kalite",
+      "dept_en": "Quality",
+      "thumb_tr": "Hatalı parçadan 8D'ye tek akışta",
+      "thumb_en": "From a failed part to the 8D, in one flow",
+      "chain": [
+        "ncr-writeup",
+        "root-cause-capa"
+      ]
+    },
+    {
+      "no": 15,
+      "slug": "morning-plant-pulse",
+      "name": "Morning Plant Pulse (chain)",
+      "dept_tr": "Üretim / operasyon",
+      "dept_en": "Production & operations",
+      "thumb_tr": "Sabah raporu siz gelmeden hazır",
+      "thumb_en": "The morning report, ready before you are",
+      "chain": [
+        "data-consolidate",
+        "daily-production-report"
+      ]
+    },
+    {
+      "no": 16,
+      "slug": "breakdown-to-next-report",
+      "name": "Breakdown to Next Report (chain)",
+      "dept_tr": "Bakım",
+      "dept_en": "Maintenance",
+      "thumb_tr": "Makine durdu: teşhisten sabah raporuna",
+      "thumb_en": "Machine down: from diagnosis to tomorrow's report",
+      "chain": [
+        "breakdown-diagnosis",
+        "daily-production-report"
+      ]
+    },
+    {
+      "no": 17,
+      "slug": "supplier-escape-to-alternate-source",
+      "name": "Supplier Escape to Alternate Source (chain)",
+      "dept_tr": "Tedarik ve kalite",
+      "dept_en": "Supply chain & quality",
+      "thumb_tr": "Hata tedarikçiden: yeni kaynağa tek akışta",
+      "thumb_en": "Supplier caused it: to a new source, in one flow",
+      "chain": [
+        "ncr-writeup",
+        "root-cause-capa",
+        "supplier-quote-request"
+      ]
     }
-  ],
-  "chains_next": [
-    "rfq-to-quote",
-    "inspection-to-capa",
-    "morning-plant-pulse",
-    "breakdown-to-next-report",
-    "supplier-escape-to-alternate-source"
   ]
 }

@@ -1,0 +1,579 @@
+{
+  "video_id": "ep06-ncr-writeup-en",
+  "topic": "Claude for Manufacturing \u00b7 06/17 NCR Write-up (EN)",
+  "segments": [
+    {
+      "avatar": "assets/avatar6.webm",
+      "voice": "assets/voice6.wav",
+      "words": "words6.json",
+      "from": 0,
+      "to": 4.3
+    },
+    {
+      "avatar": "../../01-onboarding/build-en/assets/avatar.webm",
+      "voice": "../../01-onboarding/build-en/assets/voice.wav",
+      "words": "../../01-onboarding/build-en/words.json",
+      "from": 6.0,
+      "to": 37.65
+    },
+    {
+      "avatar": "assets/avatar6.webm",
+      "voice": "assets/voice6.wav",
+      "words": "words6.json",
+      "from": 4.3,
+      "to": 29.76
+    }
+  ],
+  "words_file": "words.timeline.json",
+  "avatar": {
+    "kind": "video",
+    "y": 0
+  },
+  "tail_hold_sec": 0.2,
+  "palette": "../../../../style/palette-noir.json",
+  "captions": {
+    "max_words": 3,
+    "off": [
+      [
+        0,
+        11
+      ]
+    ],
+    "low": [
+      [
+        43,
+        96
+      ]
+    ],
+    "low_y": 1290
+  },
+  "camera": [
+    {
+      "type": "cut",
+      "at": {
+        "w": 5,
+        "e": "start",
+        "o": 0
+      },
+      "scale": 1.12
+    },
+    {
+      "type": "ease",
+      "at": {
+        "w": 12,
+        "e": "start",
+        "o": -0.1
+      },
+      "scale": 1.0,
+      "dur": 0.5
+    },
+    {
+      "type": "cut",
+      "at": {
+        "w": 21,
+        "e": "start",
+        "o": 0
+      },
+      "scale": 1.08
+    },
+    {
+      "type": "ease",
+      "at": {
+        "w": 27,
+        "e": "start",
+        "o": -0.1
+      },
+      "scale": 1.0,
+      "dur": 0.5
+    },
+    {
+      "type": "ease",
+      "at": {
+        "w": 43,
+        "e": "start",
+        "o": -0.35
+      },
+      "scale": 0.42,
+      "x": 330,
+      "y": 520,
+      "dur": 0.5
+    },
+    {
+      "type": "ease",
+      "at": {
+        "w": 97,
+        "e": "start",
+        "o": -0.35
+      },
+      "scale": 1.0,
+      "x": 0,
+      "y": 0,
+      "dur": 0.5
+    },
+    {
+      "type": "cut",
+      "at": {
+        "w": 121,
+        "e": "start",
+        "o": 0
+      },
+      "scale": 1.08
+    },
+    {
+      "type": "ease",
+      "at": {
+        "w": 130,
+        "e": "start",
+        "o": -0.1
+      },
+      "scale": 1.0,
+      "dur": 0.5
+    },
+    {
+      "type": "cut",
+      "at": {
+        "w": 137,
+        "e": "start",
+        "o": 0
+      },
+      "scale": 1.1
+    },
+    {
+      "type": "ease",
+      "at": {
+        "w": 143,
+        "e": "start",
+        "o": -0.1
+      },
+      "scale": 1.0,
+      "dur": 0.5
+    },
+    {
+      "type": "cut",
+      "at": {
+        "w": 151,
+        "e": "start",
+        "o": 0
+      },
+      "scale": 1.12
+    }
+  ],
+  "events": [
+    {
+      "id": "hook",
+      "fx": "title.hook",
+      "from": 0,
+      "to": {
+        "w": 11,
+        "e": "end",
+        "o": 0.25
+      },
+      "lines": [
+        "A part failed.",
+        "Report time?"
+      ],
+      "accent_word": "failed",
+      "bg_photo": "factory-floor.jpg",
+      "sfx": [
+        [
+          "impact",
+          0
+        ],
+        [
+          "stamp",
+          {
+            "w": 3,
+            "e": "start",
+            "o": 0
+          }
+        ]
+      ]
+    },
+    {
+      "id": "episode",
+      "fx": "badge.episode",
+      "from": {
+        "w": 12,
+        "e": "start",
+        "o": -0.1
+      },
+      "to": {
+        "w": 42,
+        "e": "end",
+        "o": 0.3
+      },
+      "kicker": "EPISODE 06/17",
+      "title": "NCR Write-up",
+      "dept": "QUALITY",
+      "name": "Sevim",
+      "role": "Industrial engineer \u00b7 AI trainer & consultant",
+      "name_at": {
+        "w": 16,
+        "e": "start",
+        "o": 0
+      },
+      "sfx": [
+        [
+          "paper",
+          {
+            "w": 12,
+            "e": "start",
+            "o": -0.1
+          }
+        ],
+        [
+          "tick",
+          {
+            "w": 16,
+            "e": "start",
+            "o": 0
+          }
+        ]
+      ]
+    },
+    {
+      "id": "screen",
+      "fx": "screen.recording",
+      "from": {
+        "w": 43,
+        "e": "start",
+        "o": -0.3
+      },
+      "to": {
+        "w": 96,
+        "e": "end",
+        "o": 0.2
+      },
+      "src": "screen.mp4",
+      "rate": 1.06,
+      "tag": "WHERE TO START",
+      "zooms": [
+        {
+          "at": {
+            "w": 72,
+            "e": "start",
+            "o": -0.2
+          },
+          "scale": 1.45,
+          "ox": 540,
+          "oy": 960,
+          "dur": 0.5
+        }
+      ],
+      "sfx": [
+        [
+          "whoosh",
+          {
+            "w": 43,
+            "e": "start",
+            "o": -0.3
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ncr",
+      "fx": "doc.ncr",
+      "from": {
+        "w": 97,
+        "e": "start",
+        "o": -0.1
+      },
+      "to": {
+        "w": 120,
+        "e": "end",
+        "o": 0.35
+      },
+      "header": "NONCONFORMANCE REPORT",
+      "ref": "NCR-2026-0141 \u00b7 EXAMPLE",
+      "stamp": {
+        "text": "FAILED INSPECTION",
+        "at": {
+          "w": 98,
+          "e": "start",
+          "o": 0
+        }
+      },
+      "rows": [
+        {
+          "label": "Feature",
+          "value": "\u00d812.00 bore",
+          "at": {
+            "w": 111,
+            "e": "start",
+            "o": 0
+          }
+        },
+        {
+          "label": "Requirement",
+          "value": "\u00b10.02 \u00b7 DWG 4471 rev C",
+          "at": {
+            "w": 113,
+            "e": "start",
+            "o": 0
+          }
+        },
+        {
+          "label": "Measured",
+          "value": "\u00d812.05 \u00b7 out by 0.03",
+          "at": {
+            "w": 116,
+            "e": "start",
+            "o": 0
+          }
+        }
+      ],
+      "causes_title": "Suspect scope",
+      "causes_at": {
+        "w": 117,
+        "e": "start",
+        "o": 0
+      },
+      "causes": [
+        "Lot L-5521",
+        "Machine CNC-3"
+      ],
+      "stamp2": {
+        "text": "DRAFT \u00b7 FOR REVIEW",
+        "at": {
+          "w": 120,
+          "e": "start",
+          "o": 0.3
+        }
+      },
+      "sfx": [
+        [
+          "paper",
+          {
+            "w": 97,
+            "e": "start",
+            "o": -0.1
+          }
+        ],
+        [
+          "stamp",
+          {
+            "w": 98,
+            "e": "start",
+            "o": 0
+          }
+        ],
+        [
+          "tick",
+          {
+            "w": 111,
+            "e": "start",
+            "o": 0
+          }
+        ],
+        [
+          "tick",
+          {
+            "w": 113,
+            "e": "start",
+            "o": 0
+          }
+        ],
+        [
+          "tick",
+          {
+            "w": 116,
+            "e": "start",
+            "o": 0
+          }
+        ],
+        [
+          "tick",
+          {
+            "w": 117,
+            "e": "start",
+            "o": 0
+          }
+        ],
+        [
+          "stamp",
+          {
+            "w": 120,
+            "e": "start",
+            "o": 0.3
+          }
+        ]
+      ]
+    },
+    {
+      "id": "history",
+      "fx": "table.rows",
+      "from": {
+        "w": 121,
+        "e": "start",
+        "o": -0.1
+      },
+      "to": {
+        "w": 129,
+        "e": "end",
+        "o": 0.35
+      },
+      "kicker": "SAME DEFECT \u00b7 HISTORY \u00b7 EXAMPLE",
+      "cols": [
+        "NCR",
+        "DATE",
+        "LOT",
+        "FIX",
+        "HELD?"
+      ],
+      "rows": [
+        [
+          "0098",
+          "03-14",
+          "L-4410",
+          "re-shim",
+          "!NO"
+        ],
+        [
+          "0117",
+          "07-02",
+          "L-4870",
+          "new insert",
+          "!NO"
+        ],
+        [
+          "0141",
+          "11-26",
+          "L-5521",
+          "\u2014",
+          "\u2014"
+        ]
+      ],
+      "highlight": [
+        {
+          "col": 4,
+          "at": {
+            "w": 128,
+            "e": "start",
+            "o": 0
+          }
+        }
+      ],
+      "sfx": [
+        [
+          "tick",
+          {
+            "w": 123,
+            "e": "start",
+            "o": 0
+          }
+        ],
+        [
+          "tick",
+          {
+            "w": 128,
+            "e": "start",
+            "o": 0
+          }
+        ]
+      ]
+    },
+    {
+      "id": "sign",
+      "fx": "card.signature",
+      "from": {
+        "w": 130,
+        "e": "start",
+        "o": -0.05
+      },
+      "to": {
+        "w": 136,
+        "e": "end",
+        "o": 0.4
+      },
+      "label": "Quality engineer",
+      "line": "Reviewed, edited & signed",
+      "sign_at": {
+        "w": 135,
+        "e": "start",
+        "o": 0
+      },
+      "sfx": [
+        [
+          "pen",
+          {
+            "w": 135,
+            "e": "start",
+            "o": 0
+          }
+        ]
+      ]
+    },
+    {
+      "id": "fix",
+      "fx": "text.strike_affirm",
+      "from": {
+        "w": 137,
+        "e": "start",
+        "o": -0.05
+      },
+      "to": {
+        "w": 142,
+        "e": "end",
+        "o": 0.4
+      },
+      "strike": "Writing",
+      "strike_at": {
+        "w": 139,
+        "e": "start",
+        "o": 0
+      },
+      "affirm": "Fixing",
+      "affirm_at": {
+        "w": 142,
+        "e": "start",
+        "o": 0
+      },
+      "sfx": [
+        [
+          "slash",
+          {
+            "w": 139,
+            "e": "start",
+            "o": 0
+          }
+        ],
+        [
+          "tick",
+          {
+            "w": 142,
+            "e": "start",
+            "o": 0
+          }
+        ]
+      ]
+    },
+    {
+      "id": "cta",
+      "fx": "cta.comment",
+      "from": {
+        "w": 143,
+        "e": "start",
+        "o": -0.05
+      },
+      "to": "end",
+      "line": "Want the link?",
+      "word": "SKILL",
+      "word_at": {
+        "w": 151,
+        "e": "start",
+        "o": 0
+      },
+      "sfx": [
+        [
+          "impact",
+          {
+            "w": 151,
+            "e": "start",
+            "o": 0
+          }
+        ]
+      ]
+    }
+  ]
+}

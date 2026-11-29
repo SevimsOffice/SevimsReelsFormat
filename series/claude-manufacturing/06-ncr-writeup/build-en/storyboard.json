@@ -489,7 +489,7 @@
       "label": "Quality engineer",
       "line": "Reviewed, edited & signed",
       "sign_at": {
-        "w": 135,
+        "w": 136,
         "e": "start",
         "o": 0
       },
@@ -497,7 +497,7 @@
         [
           "pen",
           {
-            "w": 135,
+            "w": 136,
             "e": "start",
             "o": 0
           }

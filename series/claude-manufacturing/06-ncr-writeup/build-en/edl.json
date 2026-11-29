@@ -1,0 +1,1578 @@
+{
+ "video_id": "ep06-ncr-writeup-en",
+ "duration": 61.41,
+ "fps": 30,
+ "camera": [
+  {
+   "type": "cut",
+   "at": 2.54,
+   "scale": 1.12
+  },
+  {
+   "type": "ease",
+   "at": 4.26,
+   "scale": 1,
+   "dur": 0.5
+  },
+  {
+   "type": "cut",
+   "at": 6.56,
+   "scale": 1.08
+  },
+  {
+   "type": "ease",
+   "at": 9.32,
+   "scale": 1,
+   "dur": 0.5
+  },
+  {
+   "type": "ease",
+   "at": 14.33,
+   "scale": 0.42,
+   "x": 330,
+   "y": 520,
+   "dur": 0.5
+  },
+  {
+   "type": "ease",
+   "at": 35.76,
+   "scale": 1,
+   "x": 0,
+   "y": 0,
+   "dur": 0.5
+  },
+  {
+   "type": "cut",
+   "at": 45.77,
+   "scale": 1.08
+  },
+  {
+   "type": "ease",
+   "at": 48.89,
+   "scale": 1,
+   "dur": 0.5
+  },
+  {
+   "type": "cut",
+   "at": 52.93,
+   "scale": 1.1
+  },
+  {
+   "type": "ease",
+   "at": 55.71,
+   "scale": 1,
+   "dur": 0.5
+  },
+  {
+   "type": "cut",
+   "at": 58.25,
+   "scale": 1.12
+  }
+ ],
+ "events": [
+  {
+   "id": "hook",
+   "fx": "title.hook",
+   "from": 0,
+   "to": 4.41,
+   "lines": [
+    "A part failed.",
+    "Report time?"
+   ],
+   "accent_word": "failed",
+   "bg_photo": "factory-floor.jpg",
+   "sfx": [
+    [
+     "impact",
+     0
+    ],
+    [
+     "stamp",
+     1.08
+    ]
+   ]
+  },
+  {
+   "id": "episode",
+   "fx": "badge.episode",
+   "from": 4.26,
+   "to": 14.62,
+   "kicker": "EPISODE 06/17",
+   "title": "NCR Write-up",
+   "dept": "QUALITY",
+   "name": "Sevim",
+   "role": "Industrial engineer · AI trainer & consultant",
+   "name_at": 5.54,
+   "sfx": [
+    [
+     "paper",
+     4.26
+    ],
+    [
+     "tick",
+     5.54
+    ]
+   ]
+  },
+  {
+   "id": "screen",
+   "fx": "screen.recording",
+   "from": 14.38,
+   "to": 36.08,
+   "src": "screen.mp4",
+   "rate": 1.06,
+   "tag": "WHERE TO START",
+   "zooms": [
+    {
+     "at": 26.06,
+     "scale": 1.45,
+     "ox": 540,
+     "oy": 960,
+     "dur": 0.5
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     14.38
+    ]
+   ]
+  },
+  {
+   "id": "ncr",
+   "fx": "doc.ncr",
+   "from": 36.01,
+   "to": 45.62,
+   "header": "NONCONFORMANCE REPORT",
+   "ref": "NCR-2026-0141 · EXAMPLE",
+   "stamp": {
+    "text": "FAILED INSPECTION",
+    "at": 36.39
+   },
+   "rows": [
+    {
+     "label": "Feature",
+     "value": "Ø12.00 bore",
+     "at": 41.09
+    },
+    {
+     "label": "Requirement",
+     "value": "±0.02 · DWG 4471 rev C",
+     "at": 42.11
+    },
+    {
+     "label": "Measured",
+     "value": "Ø12.05 · out by 0.03",
+     "at": 43.53
+    }
+   ],
+   "causes_title": "Suspect scope",
+   "causes_at": 44.13,
+   "causes": [
+    "Lot L-5521",
+    "Machine CNC-3"
+   ],
+   "stamp2": {
+    "text": "DRAFT · FOR REVIEW",
+    "at": 45.25
+   },
+   "sfx": [
+    [
+     "paper",
+     36.01
+    ],
+    [
+     "stamp",
+     36.39
+    ],
+    [
+     "tick",
+     41.09
+    ],
+    [
+     "tick",
+     42.11
+    ],
+    [
+     "tick",
+     43.53
+    ],
+    [
+     "tick",
+     44.13
+    ],
+    [
+     "stamp",
+     45.25
+    ]
+   ]
+  },
+  {
+   "id": "history",
+   "fx": "table.rows",
+   "from": 45.67,
+   "to": 48.94,
+   "kicker": "SAME DEFECT · HISTORY · EXAMPLE",
+   "cols": [
+    "NCR",
+    "DATE",
+    "LOT",
+    "FIX",
+    "HELD?"
+   ],
+   "rows": [
+    [
+     "0098",
+     "03-14",
+     "L-4410",
+     "re-shim",
+     "!NO"
+    ],
+    [
+     "0117",
+     "07-02",
+     "L-4870",
+     "new insert",
+     "!NO"
+    ],
+    [
+     "0141",
+     "11-26",
+     "L-5521",
+     "—",
+     "—"
+    ]
+   ],
+   "highlight": [
+    {
+     "col": 4,
+     "at": 47.71
+    }
+   ],
+   "sfx": [
+    [
+     "tick",
+     46.31
+    ],
+    [
+     "tick",
+     47.71
+    ]
+   ]
+  },
+  {
+   "id": "sign",
+   "fx": "card.signature",
+   "from": 48.94,
+   "to": 52.73,
+   "label": "Quality engineer",
+   "line": "Reviewed, edited & signed",
+   "sign_at": 51.81,
+   "sfx": [
+    [
+     "pen",
+     51.81
+    ]
+   ]
+  },
+  {
+   "id": "fix",
+   "fx": "text.strike_affirm",
+   "from": 52.88,
+   "to": 55.61,
+   "strike": "Writing",
+   "strike_at": 53.51,
+   "affirm": "Fixing",
+   "affirm_at": 54.83,
+   "sfx": [
+    [
+     "slash",
+     53.51
+    ],
+    [
+     "tick",
+     54.83
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "fx": "cta.comment",
+   "from": 55.76,
+   "to": 61.41,
+   "line": "Want the link?",
+   "word": "SKILL",
+   "word_at": 58.25,
+   "sfx": [
+    [
+     "impact",
+     58.25
+    ]
+   ]
+  }
+ ],
+ "captions": [
+  {
+   "id": "cap0",
+   "start": 4.3,
+   "end": 4.92,
+   "words": [
+    {
+     "text": "Hi,",
+     "start": 4.36,
+     "end": 4.68
+    }
+   ]
+  },
+  {
+   "id": "cap1",
+   "start": 4.92,
+   "end": 5.48,
+   "words": [
+    {
+     "text": "my",
+     "start": 4.98,
+     "end": 5.18
+    },
+    {
+     "text": "name",
+     "start": 5.18,
+     "end": 5.34
+    },
+    {
+     "text": "is",
+     "start": 5.34,
+     "end": 5.54
+    }
+   ]
+  },
+  {
+   "id": "cap2",
+   "start": 5.48,
+   "end": 6,
+   "words": [
+    {
+     "text": "Sevim,",
+     "start": 5.54,
+     "end": 5.84
+    }
+   ]
+  },
+  {
+   "id": "cap3",
+   "start": 6,
+   "end": 6.32,
+   "words": [
+    {
+     "text": "and",
+     "start": 6.06,
+     "end": 6.08
+    },
+    {
+     "text": "I",
+     "start": 6.08,
+     "end": 6.22
+    },
+    {
+     "text": "am",
+     "start": 6.22,
+     "end": 6.38
+    }
+   ]
+  },
+  {
+   "id": "cap4",
+   "start": 6.32,
+   "end": 7.62,
+   "words": [
+    {
+     "text": "an",
+     "start": 6.38,
+     "end": 6.56
+    },
+    {
+     "text": "industrial",
+     "start": 6.56,
+     "end": 7
+    },
+    {
+     "text": "engineer,",
+     "start": 7,
+     "end": 7.44
+    }
+   ]
+  },
+  {
+   "id": "cap5",
+   "start": 7.62,
+   "end": 8.34,
+   "words": [
+    {
+     "text": "AI",
+     "start": 7.68,
+     "end": 7.92
+    },
+    {
+     "text": "trainer",
+     "start": 7.92,
+     "end": 8.16
+    },
+    {
+     "text": "and",
+     "start": 8.16,
+     "end": 8.4
+    }
+   ]
+  },
+  {
+   "id": "cap6",
+   "start": 8.34,
+   "end": 9.2,
+   "words": [
+    {
+     "text": "consultant.",
+     "start": 8.4,
+     "end": 8.9
+    }
+   ]
+  },
+  {
+   "id": "cap7",
+   "start": 9.36,
+   "end": 10.2,
+   "words": [
+    {
+     "text": "In",
+     "start": 9.42,
+     "end": 9.62
+    },
+    {
+     "text": "this",
+     "start": 9.62,
+     "end": 9.88
+    },
+    {
+     "text": "series,",
+     "start": 9.88,
+     "end": 10.18
+    }
+   ]
+  },
+  {
+   "id": "cap8",
+   "start": 10.2,
+   "end": 10.92,
+   "words": [
+    {
+     "text": "I'm",
+     "start": 10.26,
+     "end": 10.44
+    },
+    {
+     "text": "walking",
+     "start": 10.44,
+     "end": 10.72
+    },
+    {
+     "text": "through",
+     "start": 10.72,
+     "end": 10.98
+    }
+   ]
+  },
+  {
+   "id": "cap9",
+   "start": 10.92,
+   "end": 11.94,
+   "words": [
+    {
+     "text": "the",
+     "start": 10.98,
+     "end": 11.2
+    },
+    {
+     "text": "17",
+     "start": 11.2,
+     "end": 11.6
+    },
+    {
+     "text": "skills",
+     "start": 11.6,
+     "end": 12
+    }
+   ]
+  },
+  {
+   "id": "cap10",
+   "start": 11.94,
+   "end": 12.78,
+   "words": [
+    {
+     "text": "Claude",
+     "start": 12,
+     "end": 12.4
+    },
+    {
+     "text": "built",
+     "start": 12.4,
+     "end": 12.6
+    },
+    {
+     "text": "for",
+     "start": 12.6,
+     "end": 12.84
+    }
+   ]
+  },
+  {
+   "id": "cap11",
+   "start": 12.78,
+   "end": 13.6,
+   "words": [
+    {
+     "text": "factories,",
+     "start": 12.84,
+     "end": 13.3
+    }
+   ]
+  },
+  {
+   "id": "cap12",
+   "start": 13.62,
+   "end": 14.62,
+   "words": [
+    {
+     "text": "one",
+     "start": 13.68,
+     "end": 13.8
+    },
+    {
+     "text": "by",
+     "start": 13.8,
+     "end": 14.04
+    },
+    {
+     "text": "one.",
+     "start": 14.04,
+     "end": 14.32
+    }
+   ]
+  },
+  {
+   "id": "cap13",
+   "start": 14.62,
+   "end": 15.44,
+   "words": [
+    {
+     "text": "To",
+     "start": 14.68,
+     "end": 14.94
+    },
+    {
+     "text": "start,",
+     "start": 14.94,
+     "end": 15.28
+    }
+   ]
+  },
+  {
+   "id": "cap14",
+   "start": 15.44,
+   "end": 16.64,
+   "words": [
+    {
+     "text": "open",
+     "start": 15.5,
+     "end": 15.84
+    },
+    {
+     "text": "Customize",
+     "start": 15.84,
+     "end": 16.52
+    },
+    {
+     "text": "in",
+     "start": 16.52,
+     "end": 16.7
+    }
+   ]
+  },
+  {
+   "id": "cap15",
+   "start": 16.64,
+   "end": 18,
+   "words": [
+    {
+     "text": "Claude's",
+     "start": 16.7,
+     "end": 17.18
+    },
+    {
+     "text": "left",
+     "start": 17.18,
+     "end": 17.34
+    },
+    {
+     "text": "sidebar,",
+     "start": 17.34,
+     "end": 17.94
+    }
+   ]
+  },
+  {
+   "id": "cap16",
+   "start": 18,
+   "end": 19.32,
+   "words": [
+    {
+     "text": "then",
+     "start": 18.06,
+     "end": 18.34
+    },
+    {
+     "text": "Plugins.",
+     "start": 18.34,
+     "end": 19.02
+    }
+   ]
+  },
+  {
+   "id": "cap17",
+   "start": 19.52,
+   "end": 20.36,
+   "words": [
+    {
+     "text": "Find",
+     "start": 19.58,
+     "end": 19.88
+    },
+    {
+     "text": "Claude",
+     "start": 19.88,
+     "end": 20.18
+    },
+    {
+     "text": "for",
+     "start": 20.18,
+     "end": 20.42
+    }
+   ]
+  },
+  {
+   "id": "cap18",
+   "start": 20.36,
+   "end": 21.66,
+   "words": [
+    {
+     "text": "manufacturing",
+     "start": 20.42,
+     "end": 21.14
+    },
+    {
+     "text": "and",
+     "start": 21.14,
+     "end": 21.5
+    },
+    {
+     "text": "add",
+     "start": 21.5,
+     "end": 21.72
+    }
+   ]
+  },
+  {
+   "id": "cap19",
+   "start": 21.66,
+   "end": 22.3,
+   "words": [
+    {
+     "text": "it.",
+     "start": 21.72,
+     "end": 22.02
+    }
+   ]
+  },
+  {
+   "id": "cap20",
+   "start": 22.3,
+   "end": 22.92,
+   "words": [
+    {
+     "text": "On",
+     "start": 22.36,
+     "end": 22.56
+    },
+    {
+     "text": "a",
+     "start": 22.56,
+     "end": 22.7
+    },
+    {
+     "text": "company",
+     "start": 22.7,
+     "end": 22.98
+    }
+   ]
+  },
+  {
+   "id": "cap21",
+   "start": 22.92,
+   "end": 23.76,
+   "words": [
+    {
+     "text": "account,",
+     "start": 22.98,
+     "end": 23.46
+    }
+   ]
+  },
+  {
+   "id": "cap22",
+   "start": 23.82,
+   "end": 24.6,
+   "words": [
+    {
+     "text": "your",
+     "start": 23.88,
+     "end": 24.04
+    },
+    {
+     "text": "admin",
+     "start": 24.04,
+     "end": 24.36
+    },
+    {
+     "text": "turns",
+     "start": 24.36,
+     "end": 24.66
+    }
+   ]
+  },
+  {
+   "id": "cap23",
+   "start": 24.6,
+   "end": 25.22,
+   "words": [
+    {
+     "text": "it",
+     "start": 24.66,
+     "end": 24.88
+    },
+    {
+     "text": "on",
+     "start": 24.88,
+     "end": 25
+    },
+    {
+     "text": "in",
+     "start": 25,
+     "end": 25.28
+    }
+   ]
+  },
+  {
+   "id": "cap24",
+   "start": 25.22,
+   "end": 26.2,
+   "words": [
+    {
+     "text": "organization",
+     "start": 25.28,
+     "end": 25.8
+    },
+    {
+     "text": "settings.",
+     "start": 25.8,
+     "end": 26.26
+    }
+   ]
+  },
+  {
+   "id": "cap25",
+   "start": 26.2,
+   "end": 27.9,
+   "words": [
+    {
+     "text": "Then",
+     "start": 26.26,
+     "end": 26.86
+    },
+    {
+     "text": "type",
+     "start": 26.86,
+     "end": 27.52
+    },
+    {
+     "text": "set",
+     "start": 27.52,
+     "end": 27.96
+    }
+   ]
+  },
+  {
+   "id": "cap26",
+   "start": 27.9,
+   "end": 28.6,
+   "words": [
+    {
+     "text": "us",
+     "start": 27.96,
+     "end": 28.18
+    },
+    {
+     "text": "up",
+     "start": 28.18,
+     "end": 28.5
+    },
+    {
+     "text": "in",
+     "start": 28.5,
+     "end": 28.66
+    }
+   ]
+  },
+  {
+   "id": "cap27",
+   "start": 28.6,
+   "end": 29.36,
+   "words": [
+    {
+     "text": "a",
+     "start": 28.66,
+     "end": 28.9
+    },
+    {
+     "text": "chat",
+     "start": 28.9,
+     "end": 29.1
+    },
+    {
+     "text": "Claude",
+     "start": 29.1,
+     "end": 29.42
+    }
+   ]
+  },
+  {
+   "id": "cap28",
+   "start": 29.36,
+   "end": 31.2,
+   "words": [
+    {
+     "text": "asks",
+     "start": 29.42,
+     "end": 29.82
+    },
+    {
+     "text": "which",
+     "start": 29.82,
+     "end": 30.16
+    },
+    {
+     "text": "ERP,",
+     "start": 30.16,
+     "end": 31.08
+    }
+   ]
+  },
+  {
+   "id": "cap29",
+   "start": 31.2,
+   "end": 31.8,
+   "words": [
+    {
+     "text": "CAD,",
+     "start": 31.26,
+     "end": 31.5
+    }
+   ]
+  },
+  {
+   "id": "cap30",
+   "start": 31.8,
+   "end": 32.66,
+   "words": [
+    {
+     "text": "and",
+     "start": 31.86,
+     "end": 32.08
+    },
+    {
+     "text": "maintenance",
+     "start": 32.08,
+     "end": 32.38
+    },
+    {
+     "text": "systems",
+     "start": 32.38,
+     "end": 32.72
+    }
+   ]
+  },
+  {
+   "id": "cap31",
+   "start": 32.66,
+   "end": 33.6,
+   "words": [
+    {
+     "text": "you",
+     "start": 32.72,
+     "end": 32.98
+    },
+    {
+     "text": "use.",
+     "start": 32.98,
+     "end": 33.3
+    }
+   ]
+  },
+  {
+   "id": "cap32",
+   "start": 33.9,
+   "end": 34.62,
+   "words": [
+    {
+     "text": "After",
+     "start": 33.96,
+     "end": 34
+    },
+    {
+     "text": "that,",
+     "start": 34,
+     "end": 34.46
+    }
+   ]
+  },
+  {
+   "id": "cap33",
+   "start": 34.62,
+   "end": 35.38,
+   "words": [
+    {
+     "text": "just",
+     "start": 34.68,
+     "end": 34.92
+    },
+    {
+     "text": "describe",
+     "start": 34.92,
+     "end": 35.26
+    },
+    {
+     "text": "what",
+     "start": 35.26,
+     "end": 35.44
+    }
+   ]
+  },
+  {
+   "id": "cap34",
+   "start": 35.38,
+   "end": 36.05,
+   "words": [
+    {
+     "text": "you",
+     "start": 35.44,
+     "end": 35.62
+    },
+    {
+     "text": "need.",
+     "start": 35.62,
+     "end": 35.88
+    }
+   ]
+  },
+  {
+   "id": "cap35",
+   "start": 36.05,
+   "end": 37.07,
+   "words": [
+    {
+     "text": "The",
+     "start": 36.11,
+     "end": 36.39
+    },
+    {
+     "text": "NCR",
+     "start": 36.39,
+     "end": 36.81
+    },
+    {
+     "text": "write",
+     "start": 36.81,
+     "end": 37.13
+    }
+   ]
+  },
+  {
+   "id": "cap36",
+   "start": 37.07,
+   "end": 38.31,
+   "words": [
+    {
+     "text": "-up",
+     "start": 37.13,
+     "end": 37.29
+    },
+    {
+     "text": "skill",
+     "start": 37.29,
+     "end": 37.65
+    },
+    {
+     "text": "drafts",
+     "start": 37.65,
+     "end": 38.37
+    }
+   ]
+  },
+  {
+   "id": "cap37",
+   "start": 38.31,
+   "end": 39.17,
+   "words": [
+    {
+     "text": "the",
+     "start": 38.37,
+     "end": 38.47
+    },
+    {
+     "text": "non",
+     "start": 38.47,
+     "end": 38.71
+    },
+    {
+     "text": "-conformance",
+     "start": 38.71,
+     "end": 39.23
+    }
+   ]
+  },
+  {
+   "id": "cap38",
+   "start": 39.17,
+   "end": 39.93,
+   "words": [
+    {
+     "text": "report",
+     "start": 39.23,
+     "end": 39.55
+    },
+    {
+     "text": "from",
+     "start": 39.55,
+     "end": 39.75
+    },
+    {
+     "text": "your",
+     "start": 39.75,
+     "end": 39.99
+    }
+   ]
+  },
+  {
+   "id": "cap39",
+   "start": 39.93,
+   "end": 40.71,
+   "words": [
+    {
+     "text": "measurements.",
+     "start": 39.99,
+     "end": 40.41
+    }
+   ]
+  },
+  {
+   "id": "cap40",
+   "start": 40.81,
+   "end": 41.79,
+   "words": [
+    {
+     "text": "Which",
+     "start": 40.87,
+     "end": 41.09
+    },
+    {
+     "text": "feature,",
+     "start": 41.09,
+     "end": 41.59
+    }
+   ]
+  },
+  {
+   "id": "cap41",
+   "start": 41.79,
+   "end": 42.97,
+   "words": [
+    {
+     "text": "which",
+     "start": 41.85,
+     "end": 42.11
+    },
+    {
+     "text": "requirement,",
+     "start": 42.11,
+     "end": 42.73
+    }
+   ]
+  },
+  {
+   "id": "cap42",
+   "start": 42.97,
+   "end": 44.07,
+   "words": [
+    {
+     "text": "what",
+     "start": 43.03,
+     "end": 43.23
+    },
+    {
+     "text": "was",
+     "start": 43.23,
+     "end": 43.53
+    },
+    {
+     "text": "measured,",
+     "start": 43.53,
+     "end": 43.93
+    }
+   ]
+  },
+  {
+   "id": "cap43",
+   "start": 44.07,
+   "end": 44.89,
+   "words": [
+    {
+     "text": "which",
+     "start": 44.13,
+     "end": 44.41
+    },
+    {
+     "text": "lot",
+     "start": 44.41,
+     "end": 44.69
+    },
+    {
+     "text": "and",
+     "start": 44.69,
+     "end": 44.95
+    }
+   ]
+  },
+  {
+   "id": "cap44",
+   "start": 44.89,
+   "end": 45.57,
+   "words": [
+    {
+     "text": "machine.",
+     "start": 44.95,
+     "end": 45.27
+    }
+   ]
+  },
+  {
+   "id": "cap45",
+   "start": 45.71,
+   "end": 46.53,
+   "words": [
+    {
+     "text": "It",
+     "start": 45.77,
+     "end": 46.01
+    },
+    {
+     "text": "also",
+     "start": 46.01,
+     "end": 46.31
+    },
+    {
+     "text": "checks",
+     "start": 46.31,
+     "end": 46.59
+    }
+   ]
+  },
+  {
+   "id": "cap46",
+   "start": 46.53,
+   "end": 47.31,
+   "words": [
+    {
+     "text": "whether",
+     "start": 46.59,
+     "end": 46.85
+    },
+    {
+     "text": "the",
+     "start": 46.85,
+     "end": 47.13
+    },
+    {
+     "text": "same",
+     "start": 47.13,
+     "end": 47.37
+    }
+   ]
+  },
+  {
+   "id": "cap47",
+   "start": 47.31,
+   "end": 48.89,
+   "words": [
+    {
+     "text": "defect",
+     "start": 47.37,
+     "end": 47.71
+    },
+    {
+     "text": "happened",
+     "start": 47.71,
+     "end": 48.07
+    },
+    {
+     "text": "before.",
+     "start": 48.07,
+     "end": 48.59
+    }
+   ]
+  },
+  {
+   "id": "cap48",
+   "start": 48.93,
+   "end": 50.01,
+   "words": [
+    {
+     "text": "Your",
+     "start": 48.99,
+     "end": 49.29
+    },
+    {
+     "text": "quality",
+     "start": 49.29,
+     "end": 49.67
+    },
+    {
+     "text": "engineer",
+     "start": 49.67,
+     "end": 50.07
+    }
+   ]
+  },
+  {
+   "id": "cap49",
+   "start": 50.01,
+   "end": 51.05,
+   "words": [
+    {
+     "text": "reviews,",
+     "start": 50.07,
+     "end": 50.75
+    }
+   ]
+  },
+  {
+   "id": "cap50",
+   "start": 51.13,
+   "end": 52.63,
+   "words": [
+    {
+     "text": "edits",
+     "start": 51.19,
+     "end": 51.43
+    },
+    {
+     "text": "and",
+     "start": 51.43,
+     "end": 51.81
+    },
+    {
+     "text": "signs.",
+     "start": 51.81,
+     "end": 52.33
+    }
+   ]
+  },
+  {
+   "id": "cap51",
+   "start": 52.87,
+   "end": 54.15,
+   "words": [
+    {
+     "text": "Less",
+     "start": 52.93,
+     "end": 53.21
+    },
+    {
+     "text": "time",
+     "start": 53.21,
+     "end": 53.51
+    },
+    {
+     "text": "writing,",
+     "start": 53.51,
+     "end": 53.93
+    }
+   ]
+  },
+  {
+   "id": "cap52",
+   "start": 54.15,
+   "end": 55.51,
+   "words": [
+    {
+     "text": "more",
+     "start": 54.21,
+     "end": 54.51
+    },
+    {
+     "text": "time",
+     "start": 54.51,
+     "end": 54.83
+    },
+    {
+     "text": "fixing.",
+     "start": 54.83,
+     "end": 55.21
+    }
+   ]
+  },
+  {
+   "id": "cap53",
+   "start": 55.75,
+   "end": 56.45,
+   "words": [
+    {
+     "text": "Where",
+     "start": 55.81,
+     "end": 56.05
+    },
+    {
+     "text": "would",
+     "start": 56.05,
+     "end": 56.21
+    },
+    {
+     "text": "this",
+     "start": 56.21,
+     "end": 56.51
+    }
+   ]
+  },
+  {
+   "id": "cap54",
+   "start": 56.45,
+   "end": 57.05,
+   "words": [
+    {
+     "text": "skill",
+     "start": 56.51,
+     "end": 56.67
+    },
+    {
+     "text": "help",
+     "start": 56.67,
+     "end": 56.95
+    },
+    {
+     "text": "in",
+     "start": 56.95,
+     "end": 57.11
+    }
+   ]
+  },
+  {
+   "id": "cap55",
+   "start": 57.05,
+   "end": 57.93,
+   "words": [
+    {
+     "text": "your",
+     "start": 57.11,
+     "end": 57.39
+    },
+    {
+     "text": "plant?",
+     "start": 57.39,
+     "end": 57.63
+    }
+   ]
+  },
+  {
+   "id": "cap56",
+   "start": 58.19,
+   "end": 59.17,
+   "words": [
+    {
+     "text": "Comment",
+     "start": 58.25,
+     "end": 58.65
+    },
+    {
+     "text": "skill",
+     "start": 58.65,
+     "end": 59.01
+    },
+    {
+     "text": "for",
+     "start": 59.01,
+     "end": 59.23
+    }
+   ]
+  },
+  {
+   "id": "cap57",
+   "start": 59.17,
+   "end": 59.89,
+   "words": [
+    {
+     "text": "the",
+     "start": 59.23,
+     "end": 59.43
+    },
+    {
+     "text": "link",
+     "start": 59.43,
+     "end": 59.65
+    },
+    {
+     "text": "and",
+     "start": 59.65,
+     "end": 59.95
+    }
+   ]
+  },
+  {
+   "id": "cap58",
+   "start": 59.89,
+   "end": 60.49,
+   "words": [
+    {
+     "text": "follow",
+     "start": 59.95,
+     "end": 60.25
+    },
+    {
+     "text": "for",
+     "start": 60.25,
+     "end": 60.43
+    },
+    {
+     "text": "the",
+     "start": 60.43,
+     "end": 60.55
+    }
+   ]
+  },
+  {
+   "id": "cap59",
+   "start": 60.49,
+   "end": 61.36,
+   "words": [
+    {
+     "text": "next",
+     "start": 60.55,
+     "end": 60.81
+    },
+    {
+     "text": "one.",
+     "start": 60.81,
+     "end": 61.09
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "name": "impact",
+   "t": 0,
+   "ev": "hook"
+  },
+  {
+   "name": "stamp",
+   "t": 1.08,
+   "ev": "hook"
+  },
+  {
+   "name": "paper",
+   "t": 4.26,
+   "ev": "episode"
+  },
+  {
+   "name": "tick",
+   "t": 5.54,
+   "ev": "episode"
+  },
+  {
+   "name": "whoosh",
+   "t": 14.38,
+   "ev": "screen"
+  },
+  {
+   "name": "paper",
+   "t": 36.01,
+   "ev": "ncr"
+  },
+  {
+   "name": "stamp",
+   "t": 36.39,
+   "ev": "ncr"
+  },
+  {
+   "name": "tick",
+   "t": 41.09,
+   "ev": "ncr"
+  },
+  {
+   "name": "tick",
+   "t": 42.11,
+   "ev": "ncr"
+  },
+  {
+   "name": "tick",
+   "t": 43.53,
+   "ev": "ncr"
+  },
+  {
+   "name": "tick",
+   "t": 44.13,
+   "ev": "ncr"
+  },
+  {
+   "name": "stamp",
+   "t": 45.25,
+   "ev": "ncr"
+  },
+  {
+   "name": "tick",
+   "t": 46.31,
+   "ev": "history"
+  },
+  {
+   "name": "tick",
+   "t": 47.71,
+   "ev": "history"
+  },
+  {
+   "name": "pen",
+   "t": 51.81,
+   "ev": "sign"
+  },
+  {
+   "name": "slash",
+   "t": 53.51,
+   "ev": "fix"
+  },
+  {
+   "name": "tick",
+   "t": 54.83,
+   "ev": "fix"
+  },
+  {
+   "name": "impact",
+   "t": 58.25,
+   "ev": "cta"
+  }
+ ]
+}

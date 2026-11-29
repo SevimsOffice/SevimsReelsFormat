@@ -668,7 +668,7 @@ const FX = {
     .it-l em { color: ${C.crimson_rouge}; }`;
     const body = `    <div id="it-card" class="clip" data-start="0" data-duration="${len}"><div id="it-k">${esc(e.kicker)}</div>${e.lines.map((l, i) => `<div class="it-l" id="it-l${i}">${esc(l.text).replace(/\*(.+?)\*/g, "<em>$1</em>")}</div>`).join("")}</div>`;
     let js = `    tl.fromTo("#it-card", { opacity: 0, scale: 1.06 }, { opacity: 1, scale: 1, duration: 0.3, ease: "power2.out" }, 0);\n`;
-    e.lines.forEach((l, i) => { js += `    tl.fromTo("#it-l${i}", { opacity: 0, letterSpacing: "0.12em" }, { opacity: 1, letterSpacing: "0em", duration: 0.45, ease: "expo.out" }, ${r3(L(l.at))});\n`; });
+    e.lines.forEach((l, i) => { js += `    tl.fromTo("#it-l${i}", { opacity: 0, scale: 1.12, filter: "blur(6px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.45, ease: "expo.out" }, ${r3(L(l.at))});\n`; });
     js += leave("#it-card", len);
     return [css, body, js];
   },

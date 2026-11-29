@@ -1,0 +1,23 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; font-family: 'EB Garamond', serif; color: #F0EBD4; }
+    #it-card { position: absolute; left: 110px; width: 788px; top: 300px; padding: 40px 40px 44px; background: #0C0C0E; text-align: center;
+               border: 3px solid #F0EBD4; outline: 1.5px solid #F0EBD4AA; outline-offset: -14px; box-shadow: 0 30px 80px rgba(0,0,0,.7); }
+    #it-k { font-family: 'IBM Plex Mono', monospace; font-size: 24px; letter-spacing: .3em; color: #F0EBD4AA; }
+    #it-k::before, #it-k::after { content: " ◆ "; color: #C41E3A; }
+    .it-l { font-family: 'Playfair Display', serif; font-weight: 700; font-style: italic; font-size: 66px; line-height: 1.15; margin-top: 18px; }
+    .it-l em { color: #C41E3A; }
+  </style>
+  <div id="root" data-composition-id="rule" data-width="1080" data-height="1920">
+    <div id="it-card" class="clip" data-start="0" data-duration="4.06"><div id="it-k">THE RULE</div><div class="it-l" id="it-l0">You set the <em>price</em>.</div><div class="it-l" id="it-l1">From <em>evidence</em>, not zero.</div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#it-card", { opacity: 0, scale: 1.06 }, { opacity: 1, scale: 1, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#it-l0", { opacity: 0, scale: 1.12, filter: "blur(6px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.45, ease: "expo.out" }, 0.25);
+    tl.fromTo("#it-l1", { opacity: 0, scale: 1.12, filter: "blur(6px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.45, ease: "expo.out" }, 2.28);
+    tl.to("#it-card", { opacity: 0, filter: "blur(10px)", duration: 0.2, ease: "power2.in" }, 3.85);
+
+    window.__timelines["rule"] = tl;
+  </script>
+</template>

@@ -1,0 +1,18 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; font-family: 'EB Garamond', serif; color: #F0EBD4; }
+    #ir { position: absolute; inset: 0; background: #070708; --r: 1600px;
+          -webkit-mask-image: radial-gradient(circle at 540px 1090px, transparent var(--r), #000 calc(var(--r) + 2px));
+          mask-image: radial-gradient(circle at 540px 1090px, transparent var(--r), #000 calc(var(--r) + 2px)); }
+  </style>
+  <div id="root" data-composition-id="iris2" data-width="1080" data-height="1920">
+    <div id="ir" class="clip" data-start="0" data-duration="0.6"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#ir", { "--r": "1600px" }, { "--r": "0px", duration: 0.15, ease: "power2.in" }, 0);
+    tl.to("#ir", { "--r": "1600px", duration: 0.45, ease: "power2.out" }, 0.15);
+
+    window.__timelines["iris2"] = tl;
+  </script>
+</template>

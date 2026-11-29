@@ -155,7 +155,7 @@
         "o": 0.3
       },
       "lines": [
-        "Why does a quote",
+        "Why do quotes",
         "take days?"
       ],
       "accent_word": "days",
@@ -613,9 +613,9 @@
         {
           "text": "You set the *price*.",
           "at": {
-            "w": 140,
+            "w": 138,
             "e": "start",
-            "o": 0
+            "o": 0.15
           }
         },
         {

@@ -17,7 +17,7 @@ if [ "$look" = "film1954" ]; then
   for k in 0 1 2 3 4 5 6 7 8 9; do x=$(( (k*733+90) % 1040 + 10 )); y=$(( (k*541+260) % 1860 + 20 )); p=$(( 11 + k*4 )); c=$([ $((k%3)) = 0 ] && echo "0xF0EBD4@0.55" || echo "black@0.65")
     VF+="drawbox=x=$x:y=$y:w=$(( 3 + k%4 )):h=$(( 3 + k%3 )):color=$c:t=fill:enable='eq(mod(n+$((k*5)),$p),0)',"; done
   VF+="format=yuv420p"
-  ffmpeg -loglevel error -y -i "$in" -filter_complex "[0:v]$VF[v]" -map "[v]" -map 0:a -c:v libx264 -crf 16 -preset medium -c:a aac -b:a 192k -ar 48000 -af "$AF" -movflags +faststart "$out"
+  ffmpeg -loglevel error -y -i "$in" -filter_complex "[0:v]$VF[v]" -map "[v]" -map 0:a -c:v libx264 -crf 20 -maxrate 14M -bufsize 28M -preset medium -tune grain -c:a aac -b:a 192k -ar 48000 -af "$AF" -movflags +faststart "$out"
 else
   ffmpeg -loglevel error -y -i "$in" -c:v copy -af "$AF" -c:a aac -b:a 192k -ar 48000 "$out"
 fi

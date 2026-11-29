@@ -1,0 +1,685 @@
+{
+  "video_id": "ep05-quote-build-en",
+  "topic": "Claude for Manufacturing \u00b7 05/17 Quote Build (EN) \u00b7 1954 film look",
+  "look": "film1954",
+  "ambience": {
+    "name": "projector",
+    "vol": 0.06
+  },
+  "segments": [
+    {
+      "avatar": "assets/avatar5.webm",
+      "voice": "assets/voice5.wav",
+      "words": "words5.json",
+      "from": 0,
+      "to": 5.25
+    },
+    {
+      "avatar": "../../01-onboarding/build-en/assets/avatar.webm",
+      "voice": "../../01-onboarding/build-en/assets/voice.wav",
+      "words": "../../01-onboarding/build-en/words.json",
+      "from": 6.0,
+      "to": 37.65
+    },
+    {
+      "avatar": "assets/avatar5.webm",
+      "voice": "assets/voice5.wav",
+      "words": "words5.json",
+      "from": 5.25,
+      "to": 27.53
+    }
+  ],
+  "words_file": "words.timeline.json",
+  "avatar": {
+    "kind": "video",
+    "y": 0
+  },
+  "tail_hold_sec": 0.2,
+  "palette": "../../../../style/palette-noir.json",
+  "captions": {
+    "max_words": 3,
+    "off": [
+      [
+        0,
+        7
+      ]
+    ],
+    "low": [
+      [
+        48,
+        101
+      ]
+    ],
+    "low_y": 1290
+  },
+  "camera": [
+    {
+      "type": "cut",
+      "at": {
+        "w": 3,
+        "e": "start",
+        "o": 0
+      },
+      "scale": 1.1
+    },
+    {
+      "type": "ease",
+      "at": {
+        "w": 8,
+        "e": "start",
+        "o": -0.1
+      },
+      "scale": 1.0,
+      "dur": 0.5
+    },
+    {
+      "type": "cut",
+      "at": {
+        "w": 26,
+        "e": "start",
+        "o": 0
+      },
+      "scale": 1.08
+    },
+    {
+      "type": "ease",
+      "at": {
+        "w": 32,
+        "e": "start",
+        "o": -0.1
+      },
+      "scale": 1.0,
+      "dur": 0.5
+    },
+    {
+      "type": "ease",
+      "at": {
+        "w": 48,
+        "e": "start",
+        "o": -0.35
+      },
+      "scale": 0.42,
+      "x": 330,
+      "y": 520,
+      "dur": 0.5
+    },
+    {
+      "type": "ease",
+      "at": {
+        "w": 102,
+        "e": "start",
+        "o": -0.3
+      },
+      "scale": 1.0,
+      "x": 0,
+      "y": 0,
+      "dur": 0.01
+    },
+    {
+      "type": "cut",
+      "at": {
+        "w": 138,
+        "e": "start",
+        "o": 0
+      },
+      "scale": 1.1
+    },
+    {
+      "type": "ease",
+      "at": {
+        "w": 151,
+        "e": "start",
+        "o": -0.1
+      },
+      "scale": 1.0,
+      "dur": 0.5
+    },
+    {
+      "type": "cut",
+      "at": {
+        "w": 159,
+        "e": "start",
+        "o": 0
+      },
+      "scale": 1.12
+    }
+  ],
+  "events": [
+    {
+      "id": "hook",
+      "fx": "title.hook",
+      "from": 0,
+      "to": {
+        "w": 7,
+        "e": "end",
+        "o": 0.3
+      },
+      "lines": [
+        "Why does a quote",
+        "take days?"
+      ],
+      "accent_word": "days",
+      "sfx": [
+        [
+          "impact",
+          0
+        ]
+      ]
+    },
+    {
+      "id": "jobs",
+      "fx": "fly.converge",
+      "from": {
+        "w": 8,
+        "e": "start",
+        "o": -0.1
+      },
+      "to": {
+        "w": 16,
+        "e": "end",
+        "o": 0.0
+      },
+      "items": [
+        "JOB 3920",
+        "JOB 4471",
+        "JOB 5108",
+        "JOB 2207",
+        "JOB 6614",
+        "JOB 1189"
+      ],
+      "snap_at": {
+        "w": 15,
+        "e": "start",
+        "o": 0
+      },
+      "target": "PAST JOBS",
+      "target_sub": "quote-build",
+      "sfx": [
+        [
+          "whoosh",
+          {
+            "w": 8,
+            "e": "start",
+            "o": -0.1
+          }
+        ],
+        [
+          "impact",
+          {
+            "w": 15,
+            "e": "start",
+            "o": 0
+          }
+        ]
+      ]
+    },
+    {
+      "id": "iris1",
+      "fx": "trans.iris",
+      "from": {
+        "w": 16,
+        "e": "end",
+        "o": -0.2
+      },
+      "to": {
+        "w": 17,
+        "e": "start",
+        "o": 0.25
+      },
+      "at": 5.25,
+      "sfx": [
+        [
+          "iris",
+          {
+            "w": 16,
+            "e": "end",
+            "o": -0.2
+          }
+        ]
+      ]
+    },
+    {
+      "id": "episode",
+      "fx": "badge.episode",
+      "from": {
+        "w": 17,
+        "e": "start",
+        "o": -0.1
+      },
+      "to": {
+        "w": 47,
+        "e": "end",
+        "o": 0.3
+      },
+      "kicker": "EPISODE 05/17",
+      "title": "Quote Build",
+      "dept": "SALES & ESTIMATING",
+      "name": "Sevim",
+      "role": "Industrial engineer \u00b7 AI trainer & consultant",
+      "name_at": {
+        "w": 21,
+        "e": "start",
+        "o": 0
+      },
+      "sfx": [
+        [
+          "paper",
+          {
+            "w": 17,
+            "e": "start",
+            "o": -0.1
+          }
+        ],
+        [
+          "tick",
+          {
+            "w": 21,
+            "e": "start",
+            "o": 0
+          }
+        ]
+      ]
+    },
+    {
+      "id": "screen",
+      "fx": "screen.recording",
+      "from": {
+        "w": 48,
+        "e": "start",
+        "o": -0.3
+      },
+      "to": {
+        "w": 101,
+        "e": "end",
+        "o": 0.2
+      },
+      "src": "screen.mp4",
+      "rate": 1.06,
+      "tag": "WHERE TO START",
+      "zooms": [
+        {
+          "at": {
+            "w": 77,
+            "e": "start",
+            "o": -0.2
+          },
+          "scale": 1.45,
+          "ox": 540,
+          "oy": 960,
+          "dur": 0.5
+        }
+      ],
+      "sfx": [
+        [
+          "whoosh",
+          {
+            "w": 48,
+            "e": "start",
+            "o": -0.3
+          }
+        ]
+      ]
+    },
+    {
+      "id": "iris2",
+      "fx": "trans.iris",
+      "from": {
+        "w": 101,
+        "e": "end",
+        "o": -0.1
+      },
+      "to": {
+        "w": 102,
+        "e": "start",
+        "o": 0.2
+      },
+      "at": {
+        "w": 102,
+        "e": "start",
+        "o": -0.25
+      },
+      "sfx": [
+        [
+          "iris",
+          {
+            "w": 101,
+            "e": "end",
+            "o": -0.1
+          }
+        ]
+      ]
+    },
+    {
+      "id": "quoteword",
+      "fx": "text.behind_subject",
+      "from": {
+        "w": 102,
+        "e": "start",
+        "o": -0.05
+      },
+      "to": {
+        "w": 110,
+        "e": "end",
+        "o": 0.4
+      },
+      "text": "QUOTE",
+      "at": {
+        "w": 103,
+        "e": "start",
+        "o": 0
+      },
+      "sfx": [
+        [
+          "whoosh",
+          {
+            "w": 103,
+            "e": "start",
+            "o": -0.1
+          }
+        ]
+      ]
+    },
+    {
+      "id": "cards",
+      "fx": "cards.punch",
+      "from": {
+        "w": 111,
+        "e": "start",
+        "o": -0.1
+      },
+      "to": {
+        "w": 122,
+        "e": "end",
+        "o": 0.35
+      },
+      "title": "JOB 4471 \u00b7 BRACKET \u00b7 500 PCS",
+      "rows": [
+        {
+          "text": "MATERIAL ..... $18.40/pc",
+          "at": {
+            "w": 115,
+            "e": "start",
+            "o": 0
+          }
+        },
+        {
+          "text": "MACHINING .... 0.8 h/pc",
+          "at": {
+            "w": 117,
+            "e": "start",
+            "o": 0
+          }
+        },
+        {
+          "text": "ACTUAL TOTAL . $61.20/pc",
+          "at": {
+            "w": 120,
+            "e": "start",
+            "o": 0
+          }
+        }
+      ],
+      "sfx": [
+        [
+          "whoosh",
+          {
+            "w": 111,
+            "e": "start",
+            "o": -0.1
+          }
+        ],
+        [
+          "paper",
+          {
+            "w": 112,
+            "e": "start",
+            "o": 0
+          }
+        ],
+        [
+          "type",
+          {
+            "w": 115,
+            "e": "start",
+            "o": 0
+          }
+        ],
+        [
+          "type",
+          {
+            "w": 117,
+            "e": "start",
+            "o": 0
+          }
+        ],
+        [
+          "type",
+          {
+            "w": 120,
+            "e": "start",
+            "o": 0
+          }
+        ]
+      ]
+    },
+    {
+      "id": "quote",
+      "fx": "sheet.quote",
+      "from": {
+        "w": 123,
+        "e": "start",
+        "o": -0.1
+      },
+      "to": {
+        "w": 137,
+        "e": "end",
+        "o": 0.4
+      },
+      "header": "QUOTATION  No. 54-0517",
+      "sub": "NEW JOB \u00b7 BRACKET \u00b7 500 PCS \u00b7 EXAMPLE",
+      "rows": [
+        {
+          "text": "Material ........... $ 9,200",
+          "at": {
+            "w": 123,
+            "e": "start",
+            "o": 0.25
+          }
+        },
+        {
+          "text": "Machining .......... $14,300",
+          "at": {
+            "w": 123,
+            "e": "start",
+            "o": 0.7
+          }
+        },
+        {
+          "text": "Setup .............. $ 1,150",
+          "at": {
+            "w": 123,
+            "e": "start",
+            "o": 1.15
+          }
+        },
+        {
+          "text": "Margin ............. $ 4,950",
+          "at": {
+            "w": 123,
+            "e": "start",
+            "o": 1.6
+          }
+        },
+        {
+          "text": "TOTAL .............. $29,600",
+          "at": {
+            "w": 123,
+            "e": "start",
+            "o": 2.1
+          },
+          "total": true
+        }
+      ],
+      "stamp": {
+        "text": "BASED ON JOBS|4471 \u00b7 3920 \u00b7 5108",
+        "at": {
+          "w": 134,
+          "e": "start",
+          "o": 0
+        }
+      },
+      "sfx": [
+        [
+          "paper",
+          {
+            "w": 123,
+            "e": "start",
+            "o": -0.1
+          }
+        ],
+        [
+          "type",
+          {
+            "w": 123,
+            "e": "start",
+            "o": 0.25
+          }
+        ],
+        [
+          "type",
+          {
+            "w": 123,
+            "e": "start",
+            "o": 0.7
+          }
+        ],
+        [
+          "type",
+          {
+            "w": 123,
+            "e": "start",
+            "o": 1.15
+          }
+        ],
+        [
+          "type",
+          {
+            "w": 123,
+            "e": "start",
+            "o": 1.6
+          }
+        ],
+        [
+          "type",
+          {
+            "w": 123,
+            "e": "start",
+            "o": 2.1
+          }
+        ],
+        [
+          "ding",
+          {
+            "w": 123,
+            "e": "start",
+            "o": 2.7
+          }
+        ],
+        [
+          "stamp",
+          {
+            "w": 134,
+            "e": "start",
+            "o": 0
+          }
+        ]
+      ]
+    },
+    {
+      "id": "rule",
+      "fx": "card.intertitle",
+      "from": {
+        "w": 138,
+        "e": "start",
+        "o": -0.1
+      },
+      "to": {
+        "w": 150,
+        "e": "end",
+        "o": 0.4
+      },
+      "kicker": "THE RULE",
+      "lines": [
+        {
+          "text": "You set the *price*.",
+          "at": {
+            "w": 140,
+            "e": "start",
+            "o": 0
+          }
+        },
+        {
+          "text": "From *evidence*, not zero.",
+          "at": {
+            "w": 147,
+            "e": "start",
+            "o": 0
+          }
+        }
+      ],
+      "sfx": [
+        [
+          "impact",
+          {
+            "w": 138,
+            "e": "start",
+            "o": -0.1
+          }
+        ],
+        [
+          "tick",
+          {
+            "w": 140,
+            "e": "start",
+            "o": 0
+          }
+        ],
+        [
+          "tick",
+          {
+            "w": 147,
+            "e": "start",
+            "o": 0
+          }
+        ]
+      ]
+    },
+    {
+      "id": "cta",
+      "fx": "cta.comment",
+      "from": {
+        "w": 151,
+        "e": "start",
+        "o": -0.05
+      },
+      "to": "end",
+      "line": "Want the link?",
+      "word": "SKILL",
+      "word_at": {
+        "w": 159,
+        "e": "start",
+        "o": 0
+      },
+      "sfx": [
+        [
+          "impact",
+          {
+            "w": 159,
+            "e": "start",
+            "o": 0
+          }
+        ]
+      ]
+    }
+  ]
+}

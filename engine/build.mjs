@@ -604,6 +604,87 @@ const FX = {
     return [css, body, js];
   },
 
+  // ---------- 1954 industrial-film set ----------
+  "cards.punch"(e, L, len) {
+    // Three 80-column punch cards fan in (past jobs); the front card's fields type out on their anchors.
+    const ink = C.midnight_ink, paper = "#E9DFC2";
+    const holes = (n, seed) => Array.from({ length: n }, (_, i) => { const x = 40 + ((i * 97 + seed * 53) % 620), y = 70 + ((i * 61 + seed * 29) % 220); return `<i style="left:${x}px;top:${y}px"></i>`; }).join("");
+    const css = `    #pc-wrap { position: absolute; left: ${SAFE.x0 - 20}px; width: ${SW + 40}px; top: ${GY - 10}px; height: 400px; }
+    .pc { position: absolute; left: 50px; top: 40px; width: 700px; height: 330px; background: ${paper}; color: ${ink}; border-radius: 10px;
+          clip-path: polygon(34px 0, 100% 0, 100% 100%, 0 100%, 0 34px); box-shadow: 0 24px 60px rgba(0,0,0,.55);
+          background-image: repeating-linear-gradient(90deg, rgba(60,50,40,.10) 0 1px, transparent 1px 9px); }
+    .pc i { position: absolute; width: 7px; height: 16px; background: ${C.midnight_ink}; border-radius: 1px; }
+    .pc .hd { position: absolute; left: 44px; top: 16px; font-family: ${FONT.mono}; font-size: 24px; letter-spacing: .12em; color: ${C.crimson_rouge}; font-weight: 700; }
+    #pc-2 .hd, #pc-1 .hd { color: #7A6A55; }
+    #pc-rows { position: absolute; left: 44px; top: 64px; right: 30px; font-family: ${FONT.mono}; font-size: 32px; line-height: 1.75; font-weight: 600; }
+    .pc-r { white-space: pre; background: ${paper}E6; display: inline-block; padding: 0 6px; }
+    .pc-c { opacity: 0; }`;
+    const back = [["pc-2", "JOB 3920 · FLANGE", -7, -60, 7], ["pc-1", "JOB 5108 · BRACKET", 5, 70, 11]];
+    const typed = (id, text) => `<div class="pc-r" id="${id}">${[...text].map((c, k) => `<span class="pc-c" id="${id}-${k}">${c === " " ? "&nbsp;" : esc(c)}</span>`).join("")}</div>`;
+    const rows = e.rows.map((r, i) => typed(`pc-r${i}`, r.text)).join("<br>");
+    const body = `    <div id="pc-wrap" class="clip" data-start="0" data-duration="${len}" data-layout-allow-overlap data-layout-allow-overflow>
+      ${back.map(([id, t, , , s]) => `<div class="pc" id="${id}"><div class="hd">${esc(t)}</div>${holes(18, s)}</div>`).join("")}
+      <div class="pc" id="pc-0"><div class="hd">${esc(e.title)}</div>${holes(14, 3)}<div id="pc-rows">${rows}</div></div>
+    </div>`;
+    let js = "";
+    back.forEach(([id, , r, x], i) => { js += `    tl.fromTo("#${id}", { x: ${x * 6}, y: -260, rotation: ${r * 3}, opacity: 0 }, { x: ${x}, y: ${-18 + i * 8}, rotation: ${r}, opacity: 1, duration: 0.5, ease: "expo.out" }, ${r3(0.05 + i * 0.1)});\n`; });
+    js += `    tl.fromTo("#pc-0", { y: 380, rotation: 4, opacity: 0 }, { y: 0, rotation: -1, opacity: 1, duration: 0.5, ease: "expo.out" }, 0.25);\n`;
+    e.rows.forEach((r, i) => { [...r.text].forEach((_, k) => { js += `    tl.set("#pc-r${i}-${k}", { opacity: 1 }, ${r3(L(r.at) + k * 0.028)});\n`; }); });
+    js += leave("#pc-wrap", len);
+    return [css, body, js];
+  },
+
+  "sheet.quote"(e, L, len) {
+    // Typewritten 1950s quotation on cream paper; total underlined, rubber stamp names the past jobs.
+    const css = `    #sq-card { position: absolute; left: ${SAFE.x0 - 20}px; width: ${SW + 40}px; top: ${GY - 20}px; padding: 26px 36px 24px; background: #ECE3C8; color: #1E1C1A;
+               border-radius: 6px; box-shadow: 0 30px 80px rgba(0,0,0,.6); font-family: ${FONT.mono}; }
+    #sq-card::before { content: ""; position: absolute; inset: 10px; border: 1.5px solid #1E1C1A55; pointer-events: none; }
+    #sq-h { font-size: 34px; font-weight: 700; letter-spacing: .08em; } #sq-s { font-size: 22px; color: #5A5245; margin: 4px 0 10px; letter-spacing: .06em; }
+    .sq-r { font-size: 30px; line-height: 1.5; white-space: pre; } .sq-r.tot { font-weight: 700; border-top: 2px solid #1E1C1A; margin-top: 6px; padding-top: 4px; }
+    .sq-c { opacity: 0; }
+    #sq-stamp { position: absolute; right: 26px; bottom: 34px; transform: rotate(-9deg); border: 5px double ${C.crimson_rouge}; color: ${C.crimson_rouge}; padding: 8px 16px;
+                font-family: ${FONT.mono}; font-weight: 700; font-size: 22px; letter-spacing: .1em; text-align: center; line-height: 1.3; background: #ECE3C8CC; }`;
+    const typed = (cls, id, text) => `<div class="${cls}" id="${id}">${[...text].map((c, k) => `<span class="sq-c" id="${id}-${k}">${c === " " ? "&nbsp;" : esc(c)}</span>`).join("")}</div>`;
+    const lines = [{ id: "sq-h", cls: "", text: e.header, at: 0.25 }, ...e.rows.map((r, i) => ({ id: `sq-r${i}`, cls: `sq-r${r.total ? " tot" : ""}`, text: r.text, at: L(r.at) }))];
+    const body = `    <div id="sq-card" class="clip" data-start="0" data-duration="${len}">
+      ${typed("", "sq-h", e.header)}<div id="sq-s">${esc(e.sub)}</div>
+      ${lines.slice(1).map((l) => typed(l.cls, l.id, l.text)).join("")}
+      <div id="sq-stamp">${e.stamp.text.split("|").map(esc).join("<br>")}</div>
+    </div>`;
+    let js = enter("#sq-card");
+    for (const l of lines) [...l.text].forEach((_, k) => { js += `    tl.set("#${l.id}-${k}", { opacity: 1 }, ${r3(l.at + k * 0.022)});\n`; });
+    js += `    tl.fromTo("#sq-stamp", { scale: 2.2, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.18, ease: "power4.in" }, ${r3(L(e.stamp.at))});\n`;
+    js += leave("#sq-card", len);
+    return [css, body, js];
+  },
+
+  "card.intertitle"(e, L, len) {
+    // Silent-era / 1950s newsreel intertitle: black card, double cream rule, ornaments, centered serif lines.
+    const css = `    #it-card { position: absolute; left: ${SAFE.x0 - 10}px; width: ${SW + 20}px; top: ${GY}px; padding: 40px 40px 44px; background: #0C0C0E; text-align: center;
+               border: 3px solid ${C.vintage_cream}; outline: 1.5px solid ${C.vintage_cream}AA; outline-offset: -14px; box-shadow: 0 30px 80px rgba(0,0,0,.7); }
+    #it-k { font-family: ${FONT.mono}; font-size: 24px; letter-spacing: .3em; color: ${C.vintage_cream}AA; }
+    #it-k::before, #it-k::after { content: " ◆ "; color: ${C.crimson_rouge}; }
+    .it-l { font-family: ${FONT.display}; font-weight: 700; font-style: italic; font-size: 66px; line-height: 1.15; margin-top: 18px; }
+    .it-l em { color: ${C.crimson_rouge}; }`;
+    const body = `    <div id="it-card" class="clip" data-start="0" data-duration="${len}"><div id="it-k">${esc(e.kicker)}</div>${e.lines.map((l, i) => `<div class="it-l" id="it-l${i}">${esc(l.text).replace(/\*(.+?)\*/g, "<em>$1</em>")}</div>`).join("")}</div>`;
+    let js = `    tl.fromTo("#it-card", { opacity: 0, scale: 1.06 }, { opacity: 1, scale: 1, duration: 0.3, ease: "power2.out" }, 0);\n`;
+    e.lines.forEach((l, i) => { js += `    tl.fromTo("#it-l${i}", { opacity: 0, letterSpacing: "0.12em" }, { opacity: 1, letterSpacing: "0em", duration: 0.45, ease: "expo.out" }, ${r3(L(l.at))});\n`; });
+    js += leave("#it-card", len);
+    return [css, body, js];
+  },
+
+  "trans.iris"(e, L, len) {
+    // Classic iris-out / iris-in on the speaker's face; hides a take seam.
+    const css = `    #ir { position: absolute; inset: 0; background: #070708; --r: 1600px;
+          -webkit-mask-image: radial-gradient(circle at ${FACE[0]}px ${FACE[1] - 60}px, transparent var(--r), #000 calc(var(--r) + 2px));
+          mask-image: radial-gradient(circle at ${FACE[0]}px ${FACE[1] - 60}px, transparent var(--r), #000 calc(var(--r) + 2px)); }`;
+    const mid = r3(L(e.at));
+    const body = `    <div id="ir" class="clip" data-start="0" data-duration="${len}"></div>`;
+    let js = `    tl.fromTo("#ir", { "--r": "1600px" }, { "--r": "0px", duration: ${mid}, ease: "power2.in" }, 0);\n`;
+    js += `    tl.to("#ir", { "--r": "1600px", duration: ${r3(len - mid)}, ease: "power2.out" }, ${mid});\n`;
+    return [css, body, js];
+  },
+
   "cta.comment"(e, L, len) {
     const css = `    #ct-wrap { position: absolute; left: ${SAFE.x0}px; width: ${SW}px; top: ${GY + 40}px; text-align: center; }
     #ct-line { font-style: italic; font-size: 54px; }
@@ -651,8 +732,8 @@ for (const e of scenes) {
 }
 
 // SFX lanes
-const SFX_LEN = { impact: 0.9, paper: 0.5, tick: 0.06, stamp: 0.35, whoosh: 0.45, pen: 0.6, slash: 0.3 };
-const SFX_VOL = { impact: 0.5, paper: 0.45, tick: 0.5, stamp: 0.55, whoosh: 0.45, pen: 0.35, slash: 0.45 };
+const SFX_LEN = { type: 0.6, ding: 1.2, iris: 0.6, impact: 0.9, paper: 0.5, tick: 0.06, stamp: 0.35, whoosh: 0.45, pen: 0.6, slash: 0.3 };
+const SFX_VOL = { type: 0.4, ding: 0.35, iris: 0.4, impact: 0.5, paper: 0.45, tick: 0.5, stamp: 0.55, whoosh: 0.45, pen: 0.35, slash: 0.45 };
 const lanes = [];
 const sfxTags = sfx.map((s, i) => {
   const len = Math.min(SFX_LEN[s.name] ?? 0.5, D - s.t);
@@ -685,7 +766,7 @@ const avatarTag = SEG.length
   : av.kind === "video"
   ? `<video id="avatar" class="clip" src="assets/avatar.webm" muted playsinline data-start="0" data-duration="${r3(Math.min(D, parseFloat(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", join(JOB, "assets", "avatar.webm")]).toString())))}" data-track-index="0" data-layout-allow-occlusion></video>`
   : `<img id="avatar" class="clip" src="assets/avatar.png" alt="" data-start="0" data-duration="${D}" data-track-index="0" data-layout-allow-occlusion />`;
-const hosts = scenes.map((e) => `      <div id="${e.id}" data-composition-id="${e.id}" data-composition-src="compositions/${e.id}.html" data-start="${e.from}" data-duration="${r3(e.to - e.from)}" data-track-index="${e.fx.startsWith("doc.") ? 3 : 2}" data-track-kind="graphics" data-width="${W}" data-height="${H}" style="z-index:${e.fx.startsWith("doc.") ? 7 : e.fx === "screen.recording" ? 2 : 5}"></div>`).join("\n");
+const hosts = scenes.map((e) => `      <div id="${e.id}" data-composition-id="${e.id}" data-composition-src="compositions/${e.id}.html" data-start="${e.from}" data-duration="${r3(e.to - e.from)}" data-track-index="${e.fx === "trans.iris" ? 1 : e.fx.startsWith("doc.") ? 3 : 2}" data-track-kind="graphics" data-width="${W}" data-height="${H}" style="z-index:${e.fx === "trans.iris" ? 9 : e.fx.startsWith("doc.") ? 7 : e.fx === "screen.recording" ? 2 : 5}"></div>`).join("\n");
 
 const index = `<!doctype html>
 <html lang="en">
@@ -724,6 +805,7 @@ ${SEG.length ? SEG.map((s) => `      <audio id="voice${s.k}" src="assets/${segNa
 ${hosts}
       <div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="${D}" data-track-index="4" data-track-kind="captions" data-width="${W}" data-height="${H}" style="z-index:8"></div>
 ${sfxTags}
+${sb.ambience ? `      <audio id="amb" src="assets/sfx/${sb.ambience.name}.wav" data-start="0" data-duration="${D}" data-volume="${sb.ambience.vol ?? 0.08}" data-track-index="30"></audio>` : ""}
     </div>
     <script>
       window.__timelines = window.__timelines || {};

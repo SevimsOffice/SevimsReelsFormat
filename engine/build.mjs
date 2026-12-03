@@ -772,7 +772,7 @@ for (const c of camera) {
 let behindHtml = "";
 for (const b of behind) {
   const len = r3(b.to - b.from);
-  behindHtml += `        <div id="bh-${b.id}" class="clip bh" data-start="${b.from}" data-duration="${len}" data-layout-allow-overlap><div id="bh-${b.id}-t" class="bh-t">${esc(b.text)}</div></div>\n`;
+  behindHtml += `        <div id="bh-${b.id}" class="clip bh" data-start="${b.from}" data-duration="${len}" data-layout-allow-overlap><div id="bh-${b.id}-t" class="bh-t"${b.top || b.size ? ` style="${b.top ? `top:${b.top}px;` : ""}${b.size ? `font-size:${b.size}px;` : ""}"` : ""}>${esc(b.text)}</div></div>\n`;
   camJs.push(`      tl.fromTo("#bh-${b.id}-t", { opacity: 0, y: 80, filter: "blur(12px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: "expo.out" }, ${b.at});`);
   camJs.push(`      tl.to("#bh-${b.id}-t", { opacity: 0, filter: "blur(10px)", duration: 0.2, ease: "power2.in" }, ${r3(b.to - 0.21)});`);
 }

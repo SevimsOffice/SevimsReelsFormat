@@ -16,6 +16,10 @@
     9
    ],
    [
+    33,
+    36
+   ],
+   [
     45,
     59
    ]
@@ -138,8 +142,8 @@
     "o": 0.1
    },
    "lines": [
-    "Amazon just made",
-    "a major move"
+    "Amazon's",
+    "major move"
    ],
    "accent_word": "major",
    "bg_photo": "8.jpg",
@@ -274,7 +278,9 @@
       "o": 0
      }
     ]
-   ]
+   ],
+   "top": 560,
+   "size": 330
   },
   {
    "id": "demo",

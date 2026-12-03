@@ -27,3 +27,4 @@ series/*/*/build-*/assets/
 series/*/*/build-*/reel/out/
 series/*/*/build-*/reel/assets/
 series/*/*/build-*/render.log
+jobs/*/render.log

@@ -440,8 +440,9 @@ const FX = {
 
   "photo.card"(e, L, len) {
     // Real photo b-roll in a framed card with a slow push; optional crimson stamp on a spoken word.
-    const css = `    #ph-wrap { position: absolute; left: ${SAFE.x0 - 20}px; width: ${SW + 40}px; top: ${GY - 20}px; height: 380px; ${panel} overflow: hidden; }
-    #ph-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform-origin: 50% 55%; }
+    // Optional: h (card height), pos (object-position), pan {from, to} scrolls a tall screenshot inside the card.
+    const css = `    #ph-wrap { position: absolute; left: ${SAFE.x0 - 20}px; width: ${SW + 40}px; top: ${GY - 20}px; height: ${e.h ?? 380}px; ${panel} overflow: hidden; }
+    #ph-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: ${e.pan?.from ?? e.pos ?? "50% 50%"}; transform-origin: 50% 55%; }
     #ph-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(13,14,68,.55) 0%, rgba(26,27,34,0) 35%, rgba(26,27,34,.15) 70%, rgba(26,27,34,.75) 100%); }
     #ph-kicker { position: absolute; left: 30px; top: 26px; font-family: ${FONT.mono}; font-size: 28px; letter-spacing: .16em; color: ${C.vintage_cream}; }
     #ph-stamp { position: absolute; right: 40px; bottom: 44px; border: 6px solid ${C.crimson_rouge}; color: ${C.vintage_cream}; background: ${C.crimson_rouge}CC;
@@ -453,7 +454,8 @@ const FX = {
       ${e.stamp ? `<div id="ph-stamp">${esc(e.stamp.text)}</div>` : ""}
     </div>`;
     let js = enter("#ph-wrap");
-    js += `    tl.fromTo("#ph-img", { scale: 1.02 }, { scale: 1.14, duration: ${r3(len)}, ease: "none" }, 0);\n`;
+    if (e.pan) js += `    tl.fromTo("#ph-img", { objectPosition: "${e.pan.from}" }, { objectPosition: "${e.pan.to}", duration: ${r3(len - 0.5)}, ease: "power1.inOut" }, 0.25);\n`;
+    else js += `    tl.fromTo("#ph-img", { scale: 1.02 }, { scale: 1.14, duration: ${r3(len)}, ease: "none" }, 0);\n`;
     if (e.stamp) js += `    tl.fromTo("#ph-stamp", { opacity: 0, scale: 1.8, rotation: -6 }, { opacity: 1, scale: 1, rotation: -6, duration: 0.16, ease: "power4.in" }, ${r3(L(e.stamp.at))});\n`;
     js += leave("#ph-wrap", len);
     return [css, body, js];
@@ -476,6 +478,23 @@ const FX = {
     // Optional zooms into the recording when the UI gets small: [{at, scale, ox, oy, dur}]
     for (const z of e.zooms ?? []) js += `    tl.to("#sr-vid", { scale: ${z.scale}, transformOrigin: "${z.ox ?? 540}px ${z.oy ?? 960}px", duration: ${z.dur ?? 0.5}, ease: "power2.inOut" }, ${r3(L(z.at))});\n`;
     js += `    tl.to(["#sr-vid", "#sr-bg"], { opacity: 0, duration: 0.25, ease: "power2.in" }, ${r3(len - 0.26)});\n`;
+    return [css, body, js];
+  },
+
+  "broll.cut"(e, L, len) {
+    // Full-frame b-roll cutaway over the speaker (she keeps talking underneath): hard cut in with a light flash and punch, cut out.
+    const css = `    #bc-wrap { position: absolute; inset: 0; background: #000; overflow: hidden; }
+    #bc-vid { position: absolute; inset: 0; width: ${W}px; height: ${H}px; object-fit: cover; }
+    #bc-flash { position: absolute; inset: 0; background: ${C.vintage_cream}; }
+    #bc-tag { position: absolute; left: ${SAFE.x0}px; top: 250px; font-family: ${FONT.mono}; font-size: 28px; letter-spacing: .16em; color: ${C.vintage_cream}; background: ${C.crimson_rouge}; padding: 6px 16px; border-radius: 6px; }`;
+    const body = `    <div id="bc-wrap" data-layout-allow-occlusion>
+      <video id="bc-vid" class="clip" src="assets/broll/${e.src}" muted playsinline data-start="0" data-duration="${len}" data-playback-rate="${e.rate ?? 1}"></video>
+      ${e.tag ? `<div id="bc-tag">${esc(e.tag)}</div>` : ""}
+      <div id="bc-flash"></div>
+    </div>`;
+    let js = `    tl.fromTo("#bc-flash", { opacity: 0.55 }, { opacity: 0, duration: 0.22, ease: "power2.out" }, 0);
+    tl.fromTo("#bc-vid", { scale: 1.08 }, { scale: 1, duration: 0.45, ease: "expo.out" }, 0);\n`;
+    if (e.tag) js += `    tl.fromTo("#bc-tag", { opacity: 0, y: -10 }, { opacity: 1, y: 0, duration: 0.2 }, 0.15);\n`;
     return [css, body, js];
   },
 
@@ -766,7 +785,7 @@ const avatarTag = SEG.length
   : av.kind === "video"
   ? `<video id="avatar" class="clip" src="assets/avatar.webm" muted playsinline data-start="0" data-duration="${r3(Math.min(D, parseFloat(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", join(JOB, "assets", "avatar.webm")]).toString())))}" data-track-index="0" data-layout-allow-occlusion></video>`
   : `<img id="avatar" class="clip" src="assets/avatar.png" alt="" data-start="0" data-duration="${D}" data-track-index="0" data-layout-allow-occlusion />`;
-const hosts = scenes.map((e) => `      <div id="${e.id}" data-composition-id="${e.id}" data-composition-src="compositions/${e.id}.html" data-start="${e.from}" data-duration="${r3(e.to - e.from)}" data-track-index="${e.fx === "trans.iris" ? 1 : e.fx.startsWith("doc.") ? 3 : 2}" data-track-kind="graphics" data-width="${W}" data-height="${H}" style="z-index:${e.fx === "trans.iris" ? 9 : e.fx.startsWith("doc.") ? 7 : e.fx === "screen.recording" ? 2 : 5}"></div>`).join("\n");
+const hosts = scenes.map((e) => `      <div id="${e.id}" data-composition-id="${e.id}" data-composition-src="compositions/${e.id}.html" data-start="${e.from}" data-duration="${r3(e.to - e.from)}" data-track-index="${e.fx === "trans.iris" ? 1 : e.fx.startsWith("doc.") ? 3 : 2}" data-track-kind="graphics" data-width="${W}" data-height="${H}" style="z-index:${e.fx === "trans.iris" ? 9 : e.fx.startsWith("doc.") ? 7 : e.fx === "broll.cut" ? 6 : e.fx === "screen.recording" ? 2 : 5}"></div>`).join("\n");
 
 const index = `<!doctype html>
 <html lang="en">

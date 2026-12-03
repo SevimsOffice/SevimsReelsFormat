@@ -1,0 +1,673 @@
+{
+ "video_id": "amazon-ergo-tr",
+ "topic": "Amazon Ergo open-weight model (TR)",
+ "words_file": "words.json",
+ "avatar": {
+  "kind": "video",
+  "y": 150
+ },
+ "tail_hold_sec": 0.3,
+ "palette": "../../style/palette-noir.json",
+ "labels": {
+  "comment": "Yorumlara"
+ },
+ "captions": {
+  "max_words": 3,
+  "off": [
+   [
+    0,
+    6
+   ],
+   [
+    33,
+    54
+   ]
+  ]
+ },
+ "camera": [
+  {
+   "type": "cut",
+   "at": {
+    "w": 7,
+    "e": "start",
+    "o": 0
+   },
+   "scale": 1.08
+  },
+  {
+   "type": "ease",
+   "at": {
+    "w": 18,
+    "e": "start",
+    "o": -0.1
+   },
+   "scale": 1.0,
+   "dur": 0.5
+  },
+  {
+   "type": "cut",
+   "at": {
+    "w": 40,
+    "e": "start",
+    "o": 0
+   },
+   "scale": 1.1
+  },
+  {
+   "type": "ease",
+   "at": {
+    "w": 55,
+    "e": "start",
+    "o": -0.1
+   },
+   "scale": 1.0,
+   "dur": 0.5
+  },
+  {
+   "type": "cut",
+   "at": {
+    "w": 67,
+    "e": "start",
+    "o": 0
+   },
+   "scale": 1.08
+  },
+  {
+   "type": "cut",
+   "at": {
+    "w": 77,
+    "e": "start",
+    "o": 0
+   },
+   "scale": 1.14
+  },
+  {
+   "type": "ease",
+   "at": {
+    "w": 89,
+    "e": "start",
+    "o": -0.1
+   },
+   "scale": 1.0,
+   "dur": 0.5
+  },
+  {
+   "type": "cut",
+   "at": {
+    "w": 103,
+    "e": "start",
+    "o": 0
+   },
+   "scale": 1.1
+  },
+  {
+   "type": "ease",
+   "at": {
+    "w": 110,
+    "e": "start",
+    "o": -0.1
+   },
+   "scale": 1.0,
+   "dur": 0.5
+  },
+  {
+   "type": "cut",
+   "at": {
+    "w": 116,
+    "e": "start",
+    "o": 0
+   },
+   "scale": 1.12
+  }
+ ],
+ "events": [
+  {
+   "id": "hook",
+   "fx": "title.hook",
+   "from": 0,
+   "to": {
+    "w": 6,
+    "e": "end",
+    "o": 0.05
+   },
+   "lines": [
+    "Amazon",
+    "hamlesini yaptı"
+   ],
+   "accent_word": "hamlesini",
+   "bg_photo": "8.jpg",
+   "sfx": [
+    [
+     "impact",
+     0
+    ],
+    [
+     "whoosh",
+     {
+      "w": 5,
+      "e": "start",
+      "o": -0.1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "openw",
+   "fx": "photo.card",
+   "from": {
+    "w": 7,
+    "e": "start",
+    "o": -0.05
+   },
+   "to": {
+    "w": 17,
+    "e": "end",
+    "o": 0.2
+   },
+   "src": "10.png",
+   "pos": "62% 50%",
+   "h": 400,
+   "kicker": "AMAZON ERGO",
+   "stamp": {
+    "text": "OPEN-WEIGHT",
+    "at": {
+     "w": 9,
+     "e": "start",
+     "o": 0
+    }
+   },
+   "sfx": [
+    [
+     "whoosh",
+     {
+      "w": 7,
+      "e": "start",
+      "o": -0.05
+     }
+    ],
+    [
+     "stamp",
+     {
+      "w": 9,
+      "e": "start",
+      "o": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "stage",
+   "fx": "photo.card",
+   "from": {
+    "w": 18,
+    "e": "start",
+    "o": -0.08
+   },
+   "to": {
+    "w": 24,
+    "e": "end",
+    "o": 0.2
+   },
+   "src": "9.png",
+   "pos": "50% 52%",
+   "h": 400,
+   "kicker": "AWS re:INVENT 2026",
+   "stamp": {
+    "text": "YENİ",
+    "at": {
+     "w": 23,
+     "e": "start",
+     "o": 0
+    }
+   },
+   "sfx": [
+    [
+     "paper",
+     {
+      "w": 18,
+      "e": "start",
+      "o": -0.08
+     }
+    ],
+    [
+     "stamp",
+     {
+      "w": 23,
+      "e": "start",
+      "o": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "demo",
+   "fx": "photo.card",
+   "from": {
+    "w": 25,
+    "e": "start",
+    "o": -0.08
+   },
+   "to": {
+    "w": 32,
+    "e": "end",
+    "o": 0.05
+   },
+   "src": "6.png",
+   "h": 420,
+   "kicker": "YAZILIM · OTONOM AJANLAR",
+   "sfx": [
+    [
+     "whoosh",
+     {
+      "w": 25,
+      "e": "start",
+      "o": -0.08
+     }
+    ]
+   ]
+  },
+  {
+   "id": "trillion",
+   "fx": "broll.cut",
+   "from": {
+    "w": 33,
+    "e": "start",
+    "o": -0.02
+   },
+   "to": {
+    "w": 39,
+    "e": "end",
+    "o": 0.12
+   },
+   "src": "clip1.mp4",
+   "rate": 1.0,
+   "sfx": [
+    [
+     "impact",
+     {
+      "w": 33,
+      "e": "start",
+      "o": -0.02
+     }
+    ]
+   ]
+  },
+  {
+   "id": "hf",
+   "fx": "photo.card",
+   "from": {
+    "w": 40,
+    "e": "start",
+    "o": -0.05
+   },
+   "to": {
+    "w": 49,
+    "e": "end",
+    "o": 0.1
+   },
+   "src": "7.png",
+   "h": 560,
+   "pan": {
+    "from": "50% 0%",
+    "to": "50% 100%"
+   },
+   "kicker": "",
+   "stamp": {
+    "text": "OPEN-WEIGHT",
+    "at": {
+     "w": 43,
+     "e": "start",
+     "o": 0
+    }
+   },
+   "sfx": [
+    [
+     "whoosh",
+     {
+      "w": 40,
+      "e": "start",
+      "o": -0.05
+     }
+    ],
+    [
+     "stamp",
+     {
+      "w": 43,
+      "e": "start",
+      "o": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "free",
+   "fx": "broll.cut",
+   "from": {
+    "w": 50,
+    "e": "start",
+    "o": -0.02
+   },
+   "to": {
+    "w": 54,
+    "e": "end",
+    "o": 0.0
+   },
+   "src": "clip2.mp4",
+   "rate": 1.0,
+   "sfx": [
+    [
+     "impact",
+     {
+      "w": 50,
+      "e": "start",
+      "o": -0.02
+     }
+    ]
+   ]
+  },
+  {
+   "id": "ctx",
+   "fx": "terminal.log",
+   "from": {
+    "w": 55,
+    "e": "start",
+    "o": -0.05
+   },
+   "to": {
+    "w": 66,
+    "e": "end",
+    "o": 0.25
+   },
+   "title": "ergo · context window",
+   "lines": [
+    {
+     "text": "context = 1.000.000 token",
+     "at": {
+      "w": 56,
+      "e": "start",
+      "o": 0
+     }
+    },
+    {
+     "text": "load ./tüm-kod-tabanı/",
+     "at": {
+      "w": 62,
+      "e": "start",
+      "o": 0
+     }
+    },
+    {
+     "text": "tek seferde okundu",
+     "at": {
+      "w": 65,
+      "e": "start",
+      "o": 0
+     },
+     "final": true
+    }
+   ],
+   "sfx": [
+    [
+     "type",
+     {
+      "w": 55,
+      "e": "start",
+      "o": -0.05
+     }
+    ],
+    [
+     "tick",
+     {
+      "w": 56,
+      "e": "start",
+      "o": 0
+     }
+    ],
+    [
+     "tick",
+     {
+      "w": 62,
+      "e": "start",
+      "o": 0
+     }
+    ],
+    [
+     "ding",
+     {
+      "w": 65,
+      "e": "start",
+      "o": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "access",
+   "fx": "logos.saas",
+   "from": {
+    "w": 67,
+    "e": "start",
+    "o": -0.1
+   },
+   "to": {
+    "w": 76,
+    "e": "end",
+    "o": 0.25
+   },
+   "kicker": "ŞİMDİDEN ERİŞİMDE",
+   "apps": [
+    {
+     "name": "Claude Code",
+     "url": "claude.com/claude-code",
+     "logo": "claude.svg",
+     "hero_logo": "claude.svg",
+     "wordmark": "Claude Code",
+     "at": {
+      "w": 67,
+      "e": "start",
+      "o": 0
+     }
+    },
+    {
+     "name": "Kiro",
+     "url": "kiro.dev",
+     "wordmark": "Kiro",
+     "at": {
+      "w": 69,
+      "e": "start",
+      "o": 0
+     }
+    },
+    {
+     "name": "Amazon Bedrock",
+     "url": "aws.amazon.com/bedrock",
+     "wordmark": "Amazon Bedrock",
+     "at": {
+      "w": 71,
+      "e": "start",
+      "o": 0
+     }
+    }
+   ],
+   "sfx": [
+    [
+     "tick",
+     {
+      "w": 67,
+      "e": "start",
+      "o": 0
+     }
+    ],
+    [
+     "tick",
+     {
+      "w": 69,
+      "e": "start",
+      "o": 0
+     }
+    ],
+    [
+     "tick",
+     {
+      "w": 71,
+      "e": "start",
+      "o": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "versus",
+   "fx": "duo.roles",
+   "from": {
+    "w": 77,
+    "e": "start",
+    "o": -0.05
+   },
+   "to": {
+    "w": 88,
+    "e": "end",
+    "o": 0.2
+   },
+   "roles": [
+    {
+     "who": "KAPALI",
+     "does": "OpenAI · Claude",
+     "at": {
+      "w": 80,
+      "e": "start",
+      "o": 0
+     }
+    },
+    {
+     "who": "AÇIK",
+     "does": "Ergo",
+     "at": {
+      "w": 86,
+      "e": "start",
+      "o": 0
+     }
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     {
+      "w": 80,
+      "e": "start",
+      "o": -0.05
+     }
+    ],
+    [
+     "impact",
+     {
+      "w": 86,
+      "e": "start",
+      "o": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "shift",
+   "fx": "text.strike_affirm",
+   "from": {
+    "w": 89,
+    "e": "start",
+    "o": -0.05
+   },
+   "to": {
+    "w": 102,
+    "e": "end",
+    "o": 0.3
+   },
+   "strike": "Kapalı API",
+   "strike_at": {
+    "w": 93,
+    "e": "start",
+    "o": 0
+   },
+   "affirm": "Kendi sunucunda açık model",
+   "affirm_at": {
+    "w": 97,
+    "e": "start",
+    "o": 0
+   },
+   "sfx": [
+    [
+     "slash",
+     {
+      "w": 93,
+      "e": "start",
+      "o": 0
+     }
+    ],
+    [
+     "tick",
+     {
+      "w": 97,
+      "e": "start",
+      "o": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "kvkk",
+   "fx": "text.behind_subject",
+   "from": {
+    "w": 104,
+    "e": "start",
+    "o": 0
+   },
+   "to": {
+    "w": 109,
+    "e": "end",
+    "o": 0.3
+   },
+   "text": "KVKK",
+   "at": {
+    "w": 105,
+    "e": "start",
+    "o": 0
+   },
+   "sfx": [
+    [
+     "impact",
+     {
+      "w": 105,
+      "e": "start",
+      "o": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "fx": "cta.comment",
+   "from": {
+    "w": 110,
+    "e": "start",
+    "o": -0.05
+   },
+   "to": "end",
+   "line": "Siz ne düşünüyorsunuz?",
+   "word": "YAZ",
+   "word_at": {
+    "w": 116,
+    "e": "start",
+    "o": 0
+   },
+   "sfx": [
+    [
+     "impact",
+     {
+      "w": 116,
+      "e": "start",
+      "o": 0
+     }
+    ]
+   ]
+  }
+ ]
+}

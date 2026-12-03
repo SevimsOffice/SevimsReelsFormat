@@ -1,0 +1,671 @@
+{
+ "video_id": "amazon-ergo-en",
+ "topic": "Amazon Ergo open-weights model (EN)",
+ "words_file": "words.json",
+ "avatar": {
+  "kind": "video",
+  "y": 150
+ },
+ "tail_hold_sec": 0.3,
+ "palette": "../../style/palette-noir.json",
+ "captions": {
+  "max_words": 3,
+  "off": [
+   [
+    0,
+    9
+   ],
+   [
+    45,
+    59
+   ]
+  ]
+ },
+ "camera": [
+  {
+   "type": "cut",
+   "at": {
+    "w": 10,
+    "e": "start",
+    "o": 0
+   },
+   "scale": 1.08
+  },
+  {
+   "type": "ease",
+   "at": {
+    "w": 19,
+    "e": "start",
+    "o": -0.1
+   },
+   "scale": 1.0,
+   "dur": 0.5
+  },
+  {
+   "type": "cut",
+   "at": {
+    "w": 27,
+    "e": "start",
+    "o": 0
+   },
+   "scale": 1.1
+  },
+  {
+   "type": "ease",
+   "at": {
+    "w": 37,
+    "e": "start",
+    "o": -0.1
+   },
+   "scale": 1.0,
+   "dur": 0.5
+  },
+  {
+   "type": "cut",
+   "at": {
+    "w": 45,
+    "e": "start",
+    "o": 0
+   },
+   "scale": 1.1
+  },
+  {
+   "type": "ease",
+   "at": {
+    "w": 66,
+    "e": "start",
+    "o": -0.1
+   },
+   "scale": 1.0,
+   "dur": 0.5
+  },
+  {
+   "type": "cut",
+   "at": {
+    "w": 84,
+    "e": "start",
+    "o": 0
+   },
+   "scale": 1.08
+  },
+  {
+   "type": "cut",
+   "at": {
+    "w": 97,
+    "e": "start",
+    "o": 0
+   },
+   "scale": 1.12
+  },
+  {
+   "type": "ease",
+   "at": {
+    "w": 116,
+    "e": "start",
+    "o": -0.1
+   },
+   "scale": 1.0,
+   "dur": 0.5
+  },
+  {
+   "type": "cut",
+   "at": {
+    "w": 128,
+    "e": "start",
+    "o": 0
+   },
+   "scale": 1.1
+  },
+  {
+   "type": "ease",
+   "at": {
+    "w": 133,
+    "e": "start",
+    "o": -0.1
+   },
+   "scale": 1.0,
+   "dur": 0.4
+  }
+ ],
+ "events": [
+  {
+   "id": "hook",
+   "fx": "title.hook",
+   "from": 0,
+   "to": {
+    "w": 9,
+    "e": "end",
+    "o": 0.1
+   },
+   "lines": [
+    "Amazon just made",
+    "a major move"
+   ],
+   "accent_word": "major",
+   "bg_photo": "8.jpg",
+   "sfx": [
+    [
+     "impact",
+     0
+    ],
+    [
+     "whoosh",
+     {
+      "w": 9,
+      "e": "start",
+      "o": -0.1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "openw",
+   "fx": "photo.card",
+   "from": {
+    "w": 10,
+    "e": "start",
+    "o": -0.05
+   },
+   "to": {
+    "w": 18,
+    "e": "end",
+    "o": 0.25
+   },
+   "src": "10.png",
+   "pos": "62% 50%",
+   "h": 400,
+   "kicker": "AMAZON ERGO",
+   "stamp": {
+    "text": "OPEN-WEIGHTS",
+    "at": {
+     "w": 15,
+     "e": "start",
+     "o": 0
+    }
+   },
+   "sfx": [
+    [
+     "whoosh",
+     {
+      "w": 10,
+      "e": "start",
+      "o": -0.05
+     }
+    ],
+    [
+     "stamp",
+     {
+      "w": 15,
+      "e": "start",
+      "o": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "stage",
+   "fx": "photo.card",
+   "from": {
+    "w": 19,
+    "e": "start",
+    "o": -0.08
+   },
+   "to": {
+    "w": 26,
+    "e": "end",
+    "o": 0.4
+   },
+   "src": "9.png",
+   "pos": "50% 52%",
+   "h": 400,
+   "kicker": "AWS re:INVENT 2026",
+   "stamp": {
+    "text": "NEW",
+    "at": {
+     "w": 21,
+     "e": "start",
+     "o": 0
+    }
+   },
+   "sfx": [
+    [
+     "paper",
+     {
+      "w": 19,
+      "e": "start",
+      "o": -0.08
+     }
+    ],
+    [
+     "stamp",
+     {
+      "w": 21,
+      "e": "start",
+      "o": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "trillion",
+   "fx": "text.behind_subject",
+   "from": {
+    "w": 30,
+    "e": "start",
+    "o": -0.1
+   },
+   "to": {
+    "w": 36,
+    "e": "end",
+    "o": 0.3
+   },
+   "text": "1.1T",
+   "at": {
+    "w": 33,
+    "e": "start",
+    "o": 0
+   },
+   "sfx": [
+    [
+     "impact",
+     {
+      "w": 33,
+      "e": "start",
+      "o": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "demo",
+   "fx": "photo.card",
+   "from": {
+    "w": 37,
+    "e": "start",
+    "o": -0.08
+   },
+   "to": {
+    "w": 44,
+    "e": "end",
+    "o": 0.3
+   },
+   "src": "6.png",
+   "h": 420,
+   "kicker": "SOFTWARE ENGINEERING · AGENTS",
+   "sfx": [
+    [
+     "whoosh",
+     {
+      "w": 37,
+      "e": "start",
+      "o": -0.08
+     }
+    ]
+   ]
+  },
+  {
+   "id": "hf",
+   "fx": "photo.card",
+   "from": {
+    "w": 45,
+    "e": "start",
+    "o": -0.05
+   },
+   "to": {
+    "w": 59,
+    "e": "end",
+    "o": 0.15
+   },
+   "src": "7.png",
+   "h": 560,
+   "pan": {
+    "from": "50% 0%",
+    "to": "50% 100%"
+   },
+   "kicker": "",
+   "stamp": {
+    "text": "OPEN-WEIGHTS",
+    "at": {
+     "w": 52,
+     "e": "start",
+     "o": 0
+    }
+   },
+   "sfx": [
+    [
+     "whoosh",
+     {
+      "w": 45,
+      "e": "start",
+      "o": -0.05
+     }
+    ],
+    [
+     "stamp",
+     {
+      "w": 52,
+      "e": "start",
+      "o": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "free",
+   "fx": "text.strike_affirm",
+   "from": {
+    "w": 60,
+    "e": "start",
+    "o": -0.05
+   },
+   "to": {
+    "w": 65,
+    "e": "end",
+    "o": 0.25
+   },
+   "strike": "License fee",
+   "strike_at": {
+    "w": 64,
+    "e": "start",
+    "o": 0
+   },
+   "affirm": "$0 for commercial use",
+   "affirm_at": {
+    "w": 65,
+    "e": "start",
+    "o": 0
+   },
+   "sfx": [
+    [
+     "slash",
+     {
+      "w": 64,
+      "e": "start",
+      "o": 0
+     }
+    ],
+    [
+     "impact",
+     {
+      "w": 65,
+      "e": "start",
+      "o": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "ctx",
+   "fx": "terminal.log",
+   "from": {
+    "w": 66,
+    "e": "start",
+    "o": -0.05
+   },
+   "to": {
+    "w": 83,
+    "e": "end",
+    "o": 0.3
+   },
+   "title": "ergo · context window",
+   "lines": [
+    {
+     "text": "context = 1,000,000 tokens",
+     "at": {
+      "w": 70,
+      "e": "start",
+      "o": 0
+     }
+    },
+    {
+     "text": "ingest ./entire-codebase/",
+     "at": {
+      "w": 77,
+      "e": "start",
+      "o": 0
+     }
+    },
+    {
+     "text": "done · all at once",
+     "at": {
+      "w": 82,
+      "e": "start",
+      "o": 0
+     },
+     "final": true
+    }
+   ],
+   "sfx": [
+    [
+     "type",
+     {
+      "w": 66,
+      "e": "start",
+      "o": -0.05
+     }
+    ],
+    [
+     "tick",
+     {
+      "w": 70,
+      "e": "start",
+      "o": 0
+     }
+    ],
+    [
+     "tick",
+     {
+      "w": 77,
+      "e": "start",
+      "o": 0
+     }
+    ],
+    [
+     "ding",
+     {
+      "w": 82,
+      "e": "start",
+      "o": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "access",
+   "fx": "logos.saas",
+   "from": {
+    "w": 84,
+    "e": "start",
+    "o": -0.1
+   },
+   "to": {
+    "w": 96,
+    "e": "end",
+    "o": 0.35
+   },
+   "kicker": "AVAILABLE NOW",
+   "apps": [
+    {
+     "name": "Claude Code",
+     "url": "claude.com/claude-code",
+     "logo": "claude.svg",
+     "hero_logo": "claude.svg",
+     "wordmark": "Claude Code",
+     "at": {
+      "w": 91,
+      "e": "start",
+      "o": 0
+     }
+    },
+    {
+     "name": "Kiro",
+     "url": "kiro.dev",
+     "wordmark": "Kiro",
+     "at": {
+      "w": 93,
+      "e": "start",
+      "o": 0
+     }
+    },
+    {
+     "name": "Amazon Bedrock",
+     "url": "aws.amazon.com/bedrock",
+     "wordmark": "Amazon Bedrock",
+     "at": {
+      "w": 95,
+      "e": "start",
+      "o": 0
+     }
+    }
+   ],
+   "sfx": [
+    [
+     "tick",
+     {
+      "w": 91,
+      "e": "start",
+      "o": 0
+     }
+    ],
+    [
+     "tick",
+     {
+      "w": 93,
+      "e": "start",
+      "o": 0
+     }
+    ],
+    [
+     "tick",
+     {
+      "w": 95,
+      "e": "start",
+      "o": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "shift",
+   "fx": "text.strike_affirm",
+   "from": {
+    "w": 97,
+    "e": "start",
+    "o": -0.05
+   },
+   "to": {
+    "w": 115,
+    "e": "end",
+    "o": 0.3
+   },
+   "strike": "Closed APIs",
+   "strike_at": {
+    "w": 103,
+    "e": "start",
+    "o": 0
+   },
+   "affirm": "Open models, your own servers",
+   "affirm_at": {
+    "w": 109,
+    "e": "start",
+    "o": 0
+   },
+   "sfx": [
+    [
+     "slash",
+     {
+      "w": 103,
+      "e": "start",
+      "o": 0
+     }
+    ],
+    [
+     "tick",
+     {
+      "w": 109,
+      "e": "start",
+      "o": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "local",
+   "fx": "list.check",
+   "from": {
+    "w": 116,
+    "e": "start",
+    "o": -0.05
+   },
+   "to": {
+    "w": 127,
+    "e": "end",
+    "o": 0.35
+   },
+   "kicker": "LOCAL MODELS",
+   "items": [
+    {
+     "text": "Data privacy",
+     "at": {
+      "w": 123,
+      "e": "start",
+      "o": 0
+     }
+    },
+    {
+     "text": "Compliance",
+     "at": {
+      "w": 126,
+      "e": "start",
+      "o": 0
+     }
+    }
+   ],
+   "sfx": [
+    [
+     "tick",
+     {
+      "w": 123,
+      "e": "start",
+      "o": 0
+     }
+    ],
+    [
+     "tick",
+     {
+      "w": 126,
+      "e": "start",
+      "o": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "fx": "cta.comment",
+   "from": {
+    "w": 128,
+    "e": "start",
+    "o": -0.05
+   },
+   "to": "end",
+   "line": "What are your thoughts?",
+   "word": "BELOW",
+   "word_at": {
+    "w": 133,
+    "e": "start",
+    "o": 0
+   },
+   "sfx": [
+    [
+     "impact",
+     {
+      "w": 133,
+      "e": "start",
+      "o": 0
+     }
+    ]
+   ]
+  }
+ ]
+}

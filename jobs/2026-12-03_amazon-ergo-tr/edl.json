@@ -1,0 +1,1143 @@
+{
+ "video_id": "amazon-ergo-tr",
+ "duration": 53.49,
+ "fps": 30,
+ "camera": [
+  {
+   "type": "cut",
+   "at": 3.44,
+   "scale": 1.08
+  },
+  {
+   "type": "ease",
+   "at": 7.44,
+   "scale": 1,
+   "dur": 0.5
+  },
+  {
+   "type": "cut",
+   "at": 18.84,
+   "scale": 1.1
+  },
+  {
+   "type": "ease",
+   "at": 25.68,
+   "scale": 1,
+   "dur": 0.5
+  },
+  {
+   "type": "cut",
+   "at": 31.16,
+   "scale": 1.08
+  },
+  {
+   "type": "cut",
+   "at": 35.36,
+   "scale": 1.14
+  },
+  {
+   "type": "ease",
+   "at": 39.32,
+   "scale": 1,
+   "dur": 0.5
+  },
+  {
+   "type": "cut",
+   "at": 46.94,
+   "scale": 1.1
+  },
+  {
+   "type": "ease",
+   "at": 50.74,
+   "scale": 1,
+   "dur": 0.5
+  },
+  {
+   "type": "cut",
+   "at": 52.14,
+   "scale": 1.12
+  }
+ ],
+ "events": [
+  {
+   "id": "hook",
+   "fx": "title.hook",
+   "from": 0,
+   "to": 3.49,
+   "lines": [
+    "Amazon",
+    "hamlesini yaptı"
+   ],
+   "accent_word": "hamlesini",
+   "bg_photo": "8.jpg",
+   "sfx": [
+    [
+     "impact",
+     0
+    ],
+    [
+     "whoosh",
+     2.46
+    ]
+   ]
+  },
+  {
+   "id": "openw",
+   "fx": "photo.card",
+   "from": 3.39,
+   "to": 7.38,
+   "src": "10.png",
+   "pos": "62% 50%",
+   "h": 400,
+   "kicker": "AMAZON ERGO",
+   "stamp": {
+    "text": "OPEN-WEIGHT",
+    "at": 3.96
+   },
+   "sfx": [
+    [
+     "whoosh",
+     3.39
+    ],
+    [
+     "stamp",
+     3.96
+    ]
+   ]
+  },
+  {
+   "id": "stage",
+   "fx": "photo.card",
+   "from": 7.46,
+   "to": 11.48,
+   "src": "9.png",
+   "pos": "50% 52%",
+   "h": 400,
+   "kicker": "AWS re:INVENT 2026",
+   "stamp": {
+    "text": "YENİ",
+    "at": 10.24
+   },
+   "sfx": [
+    [
+     "paper",
+     7.46
+    ],
+    [
+     "stamp",
+     10.24
+    ]
+   ]
+  },
+  {
+   "id": "demo",
+   "fx": "photo.card",
+   "from": 11.58,
+   "to": 15.79,
+   "src": "6.png",
+   "h": 420,
+   "kicker": "YAZILIM · OTONOM AJANLAR",
+   "sfx": [
+    [
+     "whoosh",
+     11.58
+    ]
+   ]
+  },
+  {
+   "id": "trillion",
+   "fx": "broll.cut",
+   "from": 15.72,
+   "to": 18.74,
+   "src": "clip1.mp4",
+   "rate": 1,
+   "sfx": [
+    [
+     "impact",
+     15.72
+    ]
+   ]
+  },
+  {
+   "id": "hf",
+   "fx": "photo.card",
+   "from": 18.79,
+   "to": 23.22,
+   "src": "7.png",
+   "h": 560,
+   "pan": {
+    "from": "50% 0%",
+    "to": "50% 100%"
+   },
+   "kicker": "",
+   "stamp": {
+    "text": "OPEN-WEIGHT",
+    "at": 20.1
+   },
+   "sfx": [
+    [
+     "whoosh",
+     18.79
+    ],
+    [
+     "stamp",
+     20.1
+    ]
+   ]
+  },
+  {
+   "id": "free",
+   "fx": "broll.cut",
+   "from": 23.1,
+   "to": 25.78,
+   "src": "clip2.mp4",
+   "rate": 1,
+   "sfx": [
+    [
+     "impact",
+     23.1
+    ]
+   ]
+  },
+  {
+   "id": "ctx",
+   "fx": "terminal.log",
+   "from": 25.73,
+   "to": 31.09,
+   "title": "ergo · context window",
+   "lines": [
+    {
+     "text": "context = 1.000.000 token",
+     "at": 26.48
+    },
+    {
+     "text": "load ./tüm-kod-tabanı/",
+     "at": 28.54
+    },
+    {
+     "text": "tek seferde okundu",
+     "at": 29.6,
+     "final": true
+    }
+   ],
+   "sfx": [
+    [
+     "type",
+     25.73
+    ],
+    [
+     "tick",
+     26.48
+    ],
+    [
+     "tick",
+     28.54
+    ],
+    [
+     "ding",
+     29.6
+    ]
+   ]
+  },
+  {
+   "id": "access",
+   "fx": "logos.saas",
+   "from": 31.06,
+   "to": 35.27,
+   "kicker": "ŞİMDİDEN ERİŞİMDE",
+   "apps": [
+    {
+     "name": "Claude Code",
+     "url": "claude.com/claude-code",
+     "logo": "claude.svg",
+     "hero_logo": "claude.svg",
+     "wordmark": "Claude Code",
+     "at": 31.16
+    },
+    {
+     "name": "Kiro",
+     "url": "kiro.dev",
+     "wordmark": "Kiro",
+     "at": 31.7
+    },
+    {
+     "name": "Amazon Bedrock",
+     "url": "aws.amazon.com/bedrock",
+     "wordmark": "Amazon Bedrock",
+     "at": 32.2
+    }
+   ],
+   "sfx": [
+    [
+     "tick",
+     31.16
+    ],
+    [
+     "tick",
+     31.7
+    ],
+    [
+     "tick",
+     32.2
+    ]
+   ]
+  },
+  {
+   "id": "versus",
+   "fx": "duo.roles",
+   "from": 35.31,
+   "to": 39.38,
+   "roles": [
+    {
+     "who": "KAPALI",
+     "does": "OpenAI · Claude",
+     "at": 35.96
+    },
+    {
+     "who": "AÇIK",
+     "does": "Ergo",
+     "at": 38.32
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     35.91
+    ],
+    [
+     "impact",
+     38.32
+    ]
+   ]
+  },
+  {
+   "id": "shift",
+   "fx": "text.strike_affirm",
+   "from": 39.37,
+   "to": 46.16,
+   "strike": "Kapalı API",
+   "strike_at": 41.44,
+   "affirm": "Kendi sunucunda açık model",
+   "affirm_at": 43.2,
+   "sfx": [
+    [
+     "slash",
+     41.44
+    ],
+    [
+     "tick",
+     43.2
+    ]
+   ]
+  },
+  {
+   "id": "kvkk",
+   "fx": "text.behind_subject",
+   "from": 47.14,
+   "to": 50.36,
+   "text": "KVKK",
+   "at": 47.68,
+   "sfx": [
+    [
+     "impact",
+     47.68
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "fx": "cta.comment",
+   "from": 50.79,
+   "to": 53.49,
+   "line": "Siz ne düşünüyorsunuz?",
+   "word": "YAZ",
+   "word_at": 52.14,
+   "sfx": [
+    [
+     "impact",
+     52.14
+    ]
+   ]
+  }
+ ],
+ "captions": [
+  {
+   "id": "cap0",
+   "start": 3.38,
+   "end": 4.26,
+   "words": [
+    {
+     "text": "ve",
+     "start": 3.44,
+     "end": 3.7
+    },
+    {
+     "text": "kendi",
+     "start": 3.7,
+     "end": 3.96
+    },
+    {
+     "text": "açık",
+     "start": 3.96,
+     "end": 4.32
+    }
+   ]
+  },
+  {
+   "id": "cap1",
+   "start": 4.26,
+   "end": 5.38,
+   "words": [
+    {
+     "text": "ağırlıklı",
+     "start": 4.32,
+     "end": 4.8
+    },
+    {
+     "text": "yapay",
+     "start": 4.8,
+     "end": 5.16
+    },
+    {
+     "text": "zekâ",
+     "start": 5.16,
+     "end": 5.44
+    }
+   ]
+  },
+  {
+   "id": "cap2",
+   "start": 5.38,
+   "end": 6.56,
+   "words": [
+    {
+     "text": "modeli",
+     "start": 5.44,
+     "end": 5.86
+    },
+    {
+     "text": "Amazon",
+     "start": 5.86,
+     "end": 6.2
+    },
+    {
+     "text": "Ergo'yu",
+     "start": 6.2,
+     "end": 6.62
+    }
+   ]
+  },
+  {
+   "id": "cap3",
+   "start": 6.56,
+   "end": 7.48,
+   "words": [
+    {
+     "text": "duyurdu.",
+     "start": 6.62,
+     "end": 7.18
+    }
+   ]
+  },
+  {
+   "id": "cap4",
+   "start": 7.48,
+   "end": 8.56,
+   "words": [
+    {
+     "text": "AWS",
+     "start": 7.54,
+     "end": 7.9
+    },
+    {
+     "text": "re:Invent",
+     "start": 7.9,
+     "end": 8.62
+    }
+   ]
+  },
+  {
+   "id": "cap5",
+   "start": 8.56,
+   "end": 10.7,
+   "words": [
+    {
+     "text": "2026",
+     "start": 8.62,
+     "end": 9.54
+    },
+    {
+     "text": "sahnesinde",
+     "start": 9.54,
+     "end": 10.24
+    },
+    {
+     "text": "tanıtılan",
+     "start": 10.24,
+     "end": 10.76
+    }
+   ]
+  },
+  {
+   "id": "cap6",
+   "start": 10.7,
+   "end": 11.58,
+   "words": [
+    {
+     "text": "Ergo,",
+     "start": 10.76,
+     "end": 11.28
+    }
+   ]
+  },
+  {
+   "id": "cap7",
+   "start": 11.6,
+   "end": 13.26,
+   "words": [
+    {
+     "text": "özellikle",
+     "start": 11.66,
+     "end": 11.98
+    },
+    {
+     "text": "yazılım",
+     "start": 11.98,
+     "end": 12.42
+    },
+    {
+     "text": "mühendisliği",
+     "start": 12.42,
+     "end": 13.32
+    }
+   ]
+  },
+  {
+   "id": "cap8",
+   "start": 13.26,
+   "end": 14.5,
+   "words": [
+    {
+     "text": "ve",
+     "start": 13.32,
+     "end": 13.64
+    },
+    {
+     "text": "otonom",
+     "start": 13.64,
+     "end": 14.02
+    },
+    {
+     "text": "ajanlar",
+     "start": 14.02,
+     "end": 14.56
+    }
+   ]
+  },
+  {
+   "id": "cap9",
+   "start": 14.5,
+   "end": 16.04,
+   "words": [
+    {
+     "text": "için",
+     "start": 14.56,
+     "end": 14.76
+    },
+    {
+     "text": "tasarlanmış",
+     "start": 14.76,
+     "end": 15.74
+    }
+   ]
+  },
+  {
+   "id": "cap10",
+   "start": 25.72,
+   "end": 27.06,
+   "words": [
+    {
+     "text": "1",
+     "start": 25.78,
+     "end": 26.48
+    },
+    {
+     "text": "milyon",
+     "start": 26.48,
+     "end": 26.84
+    },
+    {
+     "text": "token",
+     "start": 26.84,
+     "end": 27.12
+    }
+   ]
+  },
+  {
+   "id": "cap11",
+   "start": 27.06,
+   "end": 28.22,
+   "words": [
+    {
+     "text": "hafızası",
+     "start": 27.12,
+     "end": 27.74
+    },
+    {
+     "text": "var",
+     "start": 27.74,
+     "end": 27.96
+    },
+    {
+     "text": "yani",
+     "start": 27.96,
+     "end": 28.28
+    }
+   ]
+  },
+  {
+   "id": "cap12",
+   "start": 28.22,
+   "end": 29.36,
+   "words": [
+    {
+     "text": "tüm",
+     "start": 28.28,
+     "end": 28.54
+    },
+    {
+     "text": "kod",
+     "start": 28.54,
+     "end": 28.8
+    },
+    {
+     "text": "tabanınızı",
+     "start": 28.8,
+     "end": 29.42
+    }
+   ]
+  },
+  {
+   "id": "cap13",
+   "start": 29.36,
+   "end": 31.1,
+   "words": [
+    {
+     "text": "tek",
+     "start": 29.42,
+     "end": 29.6
+    },
+    {
+     "text": "seferde",
+     "start": 29.6,
+     "end": 30.02
+    },
+    {
+     "text": "okuyabiliyor.",
+     "start": 30.02,
+     "end": 30.84
+    }
+   ]
+  },
+  {
+   "id": "cap14",
+   "start": 31.1,
+   "end": 31.64,
+   "words": [
+    {
+     "text": "Claude",
+     "start": 31.16,
+     "end": 31.32
+    },
+    {
+     "text": "Code,",
+     "start": 31.32,
+     "end": 31.62
+    }
+   ]
+  },
+  {
+   "id": "cap15",
+   "start": 31.64,
+   "end": 32.54,
+   "words": [
+    {
+     "text": "Kiro",
+     "start": 31.7,
+     "end": 32
+    },
+    {
+     "text": "ve",
+     "start": 32,
+     "end": 32.2
+    },
+    {
+     "text": "Amazon",
+     "start": 32.2,
+     "end": 32.6
+    }
+   ]
+  },
+  {
+   "id": "cap16",
+   "start": 32.54,
+   "end": 34.08,
+   "words": [
+    {
+     "text": "Bedrock",
+     "start": 32.6,
+     "end": 32.96
+    },
+    {
+     "text": "üzerinden",
+     "start": 32.96,
+     "end": 33.64
+    },
+    {
+     "text": "şimdiden",
+     "start": 33.64,
+     "end": 34.14
+    }
+   ]
+  },
+  {
+   "id": "cap17",
+   "start": 34.08,
+   "end": 35.3,
+   "words": [
+    {
+     "text": "erişime",
+     "start": 34.14,
+     "end": 34.56
+    },
+    {
+     "text": "açıldı.",
+     "start": 34.56,
+     "end": 35.02
+    }
+   ]
+  },
+  {
+   "id": "cap18",
+   "start": 35.3,
+   "end": 35.9,
+   "words": [
+    {
+     "text": "Peki",
+     "start": 35.36,
+     "end": 35.56
+    },
+    {
+     "text": "bu",
+     "start": 35.56,
+     "end": 35.78
+    },
+    {
+     "text": "durum",
+     "start": 35.78,
+     "end": 35.96
+    }
+   ]
+  },
+  {
+   "id": "cap19",
+   "start": 35.9,
+   "end": 37.1,
+   "words": [
+    {
+     "text": "OpenAI",
+     "start": 35.96,
+     "end": 36.54
+    },
+    {
+     "text": "veya",
+     "start": 36.54,
+     "end": 36.84
+    },
+    {
+     "text": "Claude",
+     "start": 36.84,
+     "end": 37.16
+    }
+   ]
+  },
+  {
+   "id": "cap20",
+   "start": 37.1,
+   "end": 38.26,
+   "words": [
+    {
+     "text": "gibi",
+     "start": 37.16,
+     "end": 37.4
+    },
+    {
+     "text": "kapalı",
+     "start": 37.4,
+     "end": 37.78
+    },
+    {
+     "text": "modellerin",
+     "start": 37.78,
+     "end": 38.32
+    }
+   ]
+  },
+  {
+   "id": "cap21",
+   "start": 38.26,
+   "end": 39.36,
+   "words": [
+    {
+     "text": "sonunu",
+     "start": 38.32,
+     "end": 38.6
+    },
+    {
+     "text": "getirir",
+     "start": 38.6,
+     "end": 39
+    },
+    {
+     "text": "mi?",
+     "start": 39,
+     "end": 39.18
+    }
+   ]
+  },
+  {
+   "id": "cap22",
+   "start": 39.36,
+   "end": 41.02,
+   "words": [
+    {
+     "text": "Şirketler",
+     "start": 39.42,
+     "end": 40.02
+    },
+    {
+     "text": "gizli",
+     "start": 40.02,
+     "end": 40.36
+    },
+    {
+     "text": "verilerini",
+     "start": 40.36,
+     "end": 41.08
+    }
+   ]
+  },
+  {
+   "id": "cap23",
+   "start": 41.02,
+   "end": 41.9,
+   "words": [
+    {
+     "text": "kapalı",
+     "start": 41.08,
+     "end": 41.44
+    },
+    {
+     "text": "API'lere",
+     "start": 41.44,
+     "end": 41.96
+    }
+   ]
+  },
+  {
+   "id": "cap24",
+   "start": 41.9,
+   "end": 43.46,
+   "words": [
+    {
+     "text": "göndermek",
+     "start": 41.96,
+     "end": 42.58
+    },
+    {
+     "text": "yerine",
+     "start": 42.58,
+     "end": 43.2
+    },
+    {
+     "text": "kendi",
+     "start": 43.2,
+     "end": 43.52
+    }
+   ]
+  },
+  {
+   "id": "cap25",
+   "start": 43.46,
+   "end": 45.1,
+   "words": [
+    {
+     "text": "sunucularındaki",
+     "start": 43.52,
+     "end": 44.36
+    },
+    {
+     "text": "açık",
+     "start": 44.36,
+     "end": 44.7
+    },
+    {
+     "text": "modellere",
+     "start": 44.7,
+     "end": 45.16
+    }
+   ]
+  },
+  {
+   "id": "cap26",
+   "start": 45.1,
+   "end": 46.16,
+   "words": [
+    {
+     "text": "kaymak",
+     "start": 45.16,
+     "end": 45.52
+    },
+    {
+     "text": "isteyecektir.",
+     "start": 45.52,
+     "end": 45.86
+    }
+   ]
+  },
+  {
+   "id": "cap27",
+   "start": 46.88,
+   "end": 48.36,
+   "words": [
+    {
+     "text": "Yerel",
+     "start": 46.94,
+     "end": 47.14
+    },
+    {
+     "text": "modeller",
+     "start": 47.14,
+     "end": 47.68
+    },
+    {
+     "text": "KVKK",
+     "start": 47.68,
+     "end": 48.42
+    }
+   ]
+  },
+  {
+   "id": "cap28",
+   "start": 48.36,
+   "end": 49.58,
+   "words": [
+    {
+     "text": "yükümlülüklerinin",
+     "start": 48.42,
+     "end": 49.22
+    },
+    {
+     "text": "de",
+     "start": 49.22,
+     "end": 49.38
+    },
+    {
+     "text": "çözümü",
+     "start": 49.38,
+     "end": 49.64
+    }
+   ]
+  },
+  {
+   "id": "cap29",
+   "start": 49.58,
+   "end": 50.36,
+   "words": [
+    {
+     "text": "olabilir.",
+     "start": 49.64,
+     "end": 50.06
+    }
+   ]
+  },
+  {
+   "id": "cap30",
+   "start": 50.78,
+   "end": 51.44,
+   "words": [
+    {
+     "text": "Peki",
+     "start": 50.84,
+     "end": 51.04
+    },
+    {
+     "text": "ya",
+     "start": 51.04,
+     "end": 51.3
+    },
+    {
+     "text": "siz",
+     "start": 51.3,
+     "end": 51.5
+    }
+   ]
+  },
+  {
+   "id": "cap31",
+   "start": 51.44,
+   "end": 52.08,
+   "words": [
+    {
+     "text": "bu",
+     "start": 51.5,
+     "end": 51.72
+    },
+    {
+     "text": "konuda",
+     "start": 51.72,
+     "end": 51.92
+    },
+    {
+     "text": "ne",
+     "start": 51.92,
+     "end": 52.14
+    }
+   ]
+  },
+  {
+   "id": "cap32",
+   "start": 52.08,
+   "end": 53.44,
+   "words": [
+    {
+     "text": "düşünüyorsunuz?",
+     "start": 52.14,
+     "end": 52.84
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "name": "impact",
+   "t": 0,
+   "ev": "hook"
+  },
+  {
+   "name": "whoosh",
+   "t": 2.46,
+   "ev": "hook"
+  },
+  {
+   "name": "whoosh",
+   "t": 3.39,
+   "ev": "openw"
+  },
+  {
+   "name": "stamp",
+   "t": 3.96,
+   "ev": "openw"
+  },
+  {
+   "name": "paper",
+   "t": 7.46,
+   "ev": "stage"
+  },
+  {
+   "name": "stamp",
+   "t": 10.24,
+   "ev": "stage"
+  },
+  {
+   "name": "whoosh",
+   "t": 11.58,
+   "ev": "demo"
+  },
+  {
+   "name": "impact",
+   "t": 15.72,
+   "ev": "trillion"
+  },
+  {
+   "name": "whoosh",
+   "t": 18.79,
+   "ev": "hf"
+  },
+  {
+   "name": "stamp",
+   "t": 20.1,
+   "ev": "hf"
+  },
+  {
+   "name": "impact",
+   "t": 23.1,
+   "ev": "free"
+  },
+  {
+   "name": "type",
+   "t": 25.73,
+   "ev": "ctx"
+  },
+  {
+   "name": "tick",
+   "t": 26.48,
+   "ev": "ctx"
+  },
+  {
+   "name": "tick",
+   "t": 28.54,
+   "ev": "ctx"
+  },
+  {
+   "name": "ding",
+   "t": 29.6,
+   "ev": "ctx"
+  },
+  {
+   "name": "tick",
+   "t": 31.16,
+   "ev": "access"
+  },
+  {
+   "name": "tick",
+   "t": 31.7,
+   "ev": "access"
+  },
+  {
+   "name": "tick",
+   "t": 32.2,
+   "ev": "access"
+  },
+  {
+   "name": "whoosh",
+   "t": 35.91,
+   "ev": "versus"
+  },
+  {
+   "name": "impact",
+   "t": 38.32,
+   "ev": "versus"
+  },
+  {
+   "name": "slash",
+   "t": 41.44,
+   "ev": "shift"
+  },
+  {
+   "name": "tick",
+   "t": 43.2,
+   "ev": "shift"
+  },
+  {
+   "name": "impact",
+   "t": 47.68,
+   "ev": "kvkk"
+  },
+  {
+   "name": "impact",
+   "t": 52.14,
+   "ev": "cta"
+  }
+ ]
+}

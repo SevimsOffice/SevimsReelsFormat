@@ -1,0 +1,23 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; font-family: 'EB Garamond', serif; color: #F0EBD4; }
+    #bc-wrap { position: absolute; inset: 0; background: #000; overflow: hidden; }
+    #bc-vid { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    #bc-flash { position: absolute; inset: 0; background: #F0EBD4; }
+    #bc-tag { position: absolute; left: 120px; top: 250px; font-family: 'IBM Plex Mono', monospace; font-size: 28px; letter-spacing: .16em; color: #F0EBD4; background: #C41E3A; padding: 6px 16px; border-radius: 6px; }
+  </style>
+  <div id="root" data-composition-id="free" data-width="1080" data-height="1920">
+    <div id="bc-wrap" data-layout-allow-occlusion>
+      <video id="bc-vid" class="clip" src="assets/broll/clip2.mp4" muted playsinline data-start="0" data-duration="2.68" data-playback-rate="1"></video>
+      
+      <div id="bc-flash"></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#bc-flash", { opacity: 0.55 }, { opacity: 0, duration: 0.22, ease: "power2.out" }, 0);
+    tl.fromTo("#bc-vid", { scale: 1.08 }, { scale: 1, duration: 0.45, ease: "expo.out" }, 0);
+
+    window.__timelines["free"] = tl;
+  </script>
+</template>

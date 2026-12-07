@@ -1,0 +1,32 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; font-family: 'EB Garamond', serif; color: #F0EBD4; }
+    #bc-wrap { position: absolute; inset: 0; background: radial-gradient(120% 80% at 50% 35%, #0D0E44 0%, #1A1B22 60%, #0c0c11 100%); overflow: hidden; }
+    #bc-vid, #bc-img { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; object-position: 50% 40%; }
+    #bc-img { filter: brightness(0.65); transform-origin: 50% 45%; }
+    #bc-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(13,14,68,.55) 0%, rgba(26,27,34,0) 30%, rgba(26,27,34,0) 55%, rgba(12,12,17,.85) 100%); }
+    #bc-flash { position: absolute; inset: 0; background: #F0EBD4; }
+    #bc-tag { position: absolute; left: 120px; top: 250px; font-family: 'IBM Plex Mono', monospace; font-size: 28px; letter-spacing: .16em; color: #F0EBD4; background: #C41E3A; padding: 6px 16px; border-radius: 6px; }
+    #bc-ov { position: absolute; left: 100px; width: 808px; top: 330px; text-align: center; }
+    #bc-k { font-family: 'IBM Plex Mono', monospace; font-size: 30px; letter-spacing: .2em; color: #C41E3A; }
+    #bc-t { font-family: 'Playfair Display', serif; font-weight: 900; font-size: 96px; line-height: 1.02; margin-top: 16px; text-shadow: 0 8px 40px rgba(0,0,0,.7); }
+    #bc-t em { color: #C41E3A; }
+    #bc-s { font-style: italic; font-size: 44px; margin-top: 20px; color: #F0EBD4; text-shadow: 0 4px 20px rgba(0,0,0,.8); }
+    #bc-rule { width: 120px; height: 4px; background: #C41E3A; margin: 24px auto 0; }
+  </style>
+  <div id="root" data-composition-id="ctabg" data-width="1080" data-height="1920">
+    <div id="bc-wrap" data-layout-allow-occlusion data-layout-allow-overflow>
+      <img id="bc-img" src="assets/broll/8.jpg" alt=""><div id="bc-shade"></div>
+      
+      
+      <div id="bc-flash"></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#bc-flash", { opacity: 0.3 }, { opacity: 0, duration: 0.22, ease: "power2.out" }, 0);
+    tl.fromTo("#bc-img", { scale: 1.04 }, { scale: 1.16, duration: 3.92, ease: "none" }, 0);
+
+    window.__timelines["ctabg"] = tl;
+  </script>
+</template>

@@ -1,0 +1,591 @@
+{
+ "video_id": "ep01-onboarding-tr",
+ "duration": 52.09,
+ "fps": 30,
+ "camera": [
+  {
+   "type": "cut",
+   "at": 12.12,
+   "scale": 1.08
+  },
+  {
+   "type": "ease",
+   "at": 15.12,
+   "scale": 1,
+   "dur": 0.4
+  },
+  {
+   "type": "cut",
+   "at": 41.52,
+   "scale": 1.08
+  },
+  {
+   "type": "ease",
+   "at": 44.8,
+   "scale": 1,
+   "dur": 0.5
+  },
+  {
+   "type": "cut",
+   "at": 48.17,
+   "scale": 1.1
+  }
+ ],
+ "events": [
+  {
+   "id": "hook",
+   "fx": "title.hook",
+   "from": 0,
+   "to": 1.18,
+   "lines": [
+    "Claude fabrikanızı",
+    "tanımıyorsa?"
+   ],
+   "accent_word": "tanımıyorsa?",
+   "sfx": [
+    [
+     "impact",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "hookcut",
+   "fx": "broll.cut",
+   "from": 1.18,
+   "to": 5.23,
+   "src": "factory-floor.jpg",
+   "dim": 0.35,
+   "overlay": {
+    "kicker": "NEDEN GÜVENESİNİZ?",
+    "title": "Claude fabrikanızı|*tanımıyorsa?*"
+   },
+   "sfx": [
+    [
+     "whoosh",
+     1.18
+    ]
+   ]
+  },
+  {
+   "id": "title",
+   "fx": "broll.cut",
+   "from": 5.24,
+   "to": 8.54,
+   "overlay": {
+    "kicker": "BÖLÜM 01/17 · IT VE VERİ",
+    "title": "*Onboarding*",
+    "sub": "İşe alım becerisi",
+    "sub_at": 6.92
+   },
+   "title_size": 130,
+   "ov_top": 700,
+   "sfx": [
+    [
+     "paper",
+     5.24
+    ]
+   ]
+  },
+  {
+   "id": "hello",
+   "fx": "broll.cut",
+   "from": 8.56,
+   "to": 12.22,
+   "src": "8.jpg",
+   "dim": 0.15,
+   "pos": "50% 40%",
+   "ov_top": 1480,
+   "overlay": {
+    "kicker": "MERHABA",
+    "title": "Ben Sevim",
+    "sub": "Endüstri mühendisi · Yapay zekâ eğitmeni ve danışmanı",
+    "sub_at": 10.14
+   },
+   "sfx": [
+    [
+     "tick",
+     8.66
+    ]
+   ]
+  },
+  {
+   "id": "episode",
+   "fx": "badge.episode",
+   "from": 12.02,
+   "to": 15.27,
+   "kicker": "BÖLÜM 01/17",
+   "title": "Onboarding",
+   "dept": "IT VE VERİ",
+   "name": "Sevim",
+   "role": "Endüstri mühendisi · Yapay zekâ eğitmeni ve danışmanı",
+   "name_at": 12.12,
+   "sfx": [
+    [
+     "paper",
+     12.02
+    ]
+   ]
+  },
+  {
+   "id": "skills",
+   "fx": "broll.cut",
+   "from": 15.17,
+   "to": 18.96,
+   "src": "factory-hall.jpg",
+   "dim": 0.5,
+   "ov_top": 760,
+   "overlay": {
+    "kicker": "CLAUDE FOR MANUFACTURING",
+    "title": "*17* beceri",
+    "sub": "tek tek inceliyorum",
+    "sub_at": 17.76,
+    "at": 16.9
+   },
+   "title_size": 150,
+   "sfx": [
+    [
+     "whoosh",
+     15.17
+    ],
+    [
+     "tick",
+     16.9
+    ]
+   ]
+  },
+  {
+   "id": "screen",
+   "fx": "screen.recording",
+   "above": true,
+   "from": 18.75,
+   "to": 24.66,
+   "src": "screen-tr.mp4",
+   "rate": 0.9,
+   "tag": "NEREDEN BAŞLANIR",
+   "steps": [
+    {
+     "text": "Sol menü › Özelleştir",
+     "at": 19.94
+    },
+    {
+     "text": "Eklentiler",
+     "at": 21.3
+    },
+    {
+     "text": "Claude for Manufacturing › Ekle",
+     "at": 22.72
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     18.75
+    ],
+    [
+     "tick",
+     19.94
+    ],
+    [
+     "tick",
+     21.3
+    ],
+    [
+     "tick",
+     22.72
+    ]
+   ],
+   "single_step": true,
+   "steps_top": 310,
+   "vid_top": 420,
+   "vid_h": 1500
+  },
+  {
+   "id": "admin",
+   "fx": "ui.toggle",
+   "from": 24.6,
+   "to": 29.95,
+   "tag": "ŞİRKET HESABI",
+   "who": "YÖNETİCİ",
+   "crumb": [
+    {
+     "text": "Organizasyon ayarları",
+     "at": 27.12
+    },
+    {
+     "text": "Eklentiler",
+     "at": 27.84
+    }
+   ],
+   "title": "Eklentiler",
+   "rows": [
+    {
+     "text": "Claude for Manufacturing",
+     "sub": "Anthropic",
+     "on_at": 28.48
+    }
+   ],
+   "note": "Şirket hesabında yönetici etkinleştirir",
+   "note_at": 26.22,
+   "sfx": [
+    [
+     "paper",
+     24.6
+    ],
+    [
+     "tick",
+     28.48
+    ]
+   ]
+  },
+  {
+   "id": "chat",
+   "fx": "ui.chat",
+   "from": 29.65,
+   "to": 39.48,
+   "tag": "SOHBETE YAZIN",
+   "user": "Set us up",
+   "user_at": 29.8,
+   "reply_at": 31.9,
+   "intro": "Birkaç soru:",
+   "items": [
+    {
+     "text": "Hangi ERP?",
+     "at": 32.54
+    },
+    {
+     "text": "Hangi CAD?",
+     "at": 33.84
+    },
+    {
+     "text": "Bakım sisteminiz?",
+     "at": 34.26
+    },
+    {
+     "text": "Vardiyalarınız?",
+     "at": 35.9
+    },
+    {
+     "text": "Fabrikanızın terimleri?",
+     "at": 38.2
+    }
+   ],
+   "sfx": [
+    [
+     "tick",
+     32.54
+    ],
+    [
+     "tick",
+     33.84
+    ],
+    [
+     "tick",
+     34.26
+    ],
+    [
+     "tick",
+     35.9
+    ],
+    [
+     "tick",
+     38.2
+    ]
+   ]
+  },
+  {
+   "id": "connect",
+   "fx": "chips.connectors",
+   "from": 39.69,
+   "to": 41.49,
+   "kicker": "BAĞLANTILARI TEST EDER",
+   "chips": [
+    {
+     "text": "Microsoft 365",
+     "at": 39.94
+    },
+    {
+     "text": "NetSuite",
+     "at": 40.36
+    },
+    {
+     "text": "Infor M3",
+     "at": 40.52
+    },
+    {
+     "text": "Autodesk Fusion",
+     "at": 40.78
+    }
+   ],
+   "sfx": [
+    [
+     "tick",
+     39.94
+    ],
+    [
+     "tick",
+     40.36
+    ],
+    [
+     "tick",
+     40.52
+    ],
+    [
+     "tick",
+     40.78
+    ]
+   ]
+  },
+  {
+   "id": "resultbg",
+   "fx": "broll.cut",
+   "from": 41.47,
+   "to": 44.9,
+   "flash": 0
+  },
+  {
+   "id": "result",
+   "fx": "card.counter",
+   "from": 41.47,
+   "to": 44.9,
+   "logo": "claude.svg",
+   "kicker": "SONUÇ",
+   "title": "Fabrikanızın dili",
+   "title_at": 42.84,
+   "number": 16,
+   "number_at": 41.78,
+   "unit": "diğer beceri",
+   "sfx": [
+    [
+     "tick",
+     41.78
+    ]
+   ],
+   "above": true
+  },
+  {
+   "id": "guardbg",
+   "fx": "broll.cut",
+   "from": 44.85,
+   "to": 48.34,
+   "src": "factory-floor.jpg",
+   "dim": 0.6,
+   "flash": 0
+  },
+  {
+   "id": "guard",
+   "fx": "text.strike_affirm",
+   "from": 44.85,
+   "to": 48.34,
+   "strike": "Tahmin",
+   "strike_at": 45.64,
+   "affirm": "Sizin bağlamınız",
+   "affirm_at": 46.56,
+   "sfx": [
+    [
+     "slash",
+     45.64
+    ],
+    [
+     "tick",
+     46.56
+    ]
+   ],
+   "above": true
+  },
+  {
+   "id": "ctabg",
+   "fx": "broll.cut",
+   "from": 48.17,
+   "to": 52.09,
+   "src": "8.jpg",
+   "dim": 0.35,
+   "pos": "50% 40%",
+   "flash": 0.3
+  },
+  {
+   "id": "cta",
+   "fx": "cta.comment",
+   "from": 48.17,
+   "to": 52.09,
+   "line": "Bu beceri işinize yarar mı?",
+   "word": "SKILL",
+   "word_at": 49.9,
+   "sfx": [
+    [
+     "impact",
+     49.9
+    ]
+   ],
+   "above": true
+  }
+ ],
+ "captions": [
+  {
+   "id": "cap0",
+   "start": 39.68,
+   "end": 40.72,
+   "words": [
+    {
+     "text": "Bağlantıları",
+     "start": 39.74,
+     "end": 40.36
+    },
+    {
+     "text": "da",
+     "start": 40.36,
+     "end": 40.52
+    },
+    {
+     "text": "test",
+     "start": 40.52,
+     "end": 40.78
+    }
+   ]
+  },
+  {
+   "id": "cap1",
+   "start": 40.72,
+   "end": 41.84,
+   "words": [
+    {
+     "text": "edecek.",
+     "start": 40.78,
+     "end": 41.24
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "name": "impact",
+   "t": 0,
+   "ev": "hook"
+  },
+  {
+   "name": "whoosh",
+   "t": 1.18,
+   "ev": "hookcut"
+  },
+  {
+   "name": "paper",
+   "t": 5.24,
+   "ev": "title"
+  },
+  {
+   "name": "tick",
+   "t": 8.66,
+   "ev": "hello"
+  },
+  {
+   "name": "paper",
+   "t": 12.02,
+   "ev": "episode"
+  },
+  {
+   "name": "whoosh",
+   "t": 15.17,
+   "ev": "skills"
+  },
+  {
+   "name": "tick",
+   "t": 16.9,
+   "ev": "skills"
+  },
+  {
+   "name": "whoosh",
+   "t": 18.75,
+   "ev": "screen"
+  },
+  {
+   "name": "tick",
+   "t": 19.94,
+   "ev": "screen"
+  },
+  {
+   "name": "tick",
+   "t": 21.3,
+   "ev": "screen"
+  },
+  {
+   "name": "tick",
+   "t": 22.72,
+   "ev": "screen"
+  },
+  {
+   "name": "paper",
+   "t": 24.6,
+   "ev": "admin"
+  },
+  {
+   "name": "tick",
+   "t": 28.48,
+   "ev": "admin"
+  },
+  {
+   "name": "tick",
+   "t": 32.54,
+   "ev": "chat"
+  },
+  {
+   "name": "tick",
+   "t": 33.84,
+   "ev": "chat"
+  },
+  {
+   "name": "tick",
+   "t": 34.26,
+   "ev": "chat"
+  },
+  {
+   "name": "tick",
+   "t": 35.9,
+   "ev": "chat"
+  },
+  {
+   "name": "tick",
+   "t": 38.2,
+   "ev": "chat"
+  },
+  {
+   "name": "tick",
+   "t": 39.94,
+   "ev": "connect"
+  },
+  {
+   "name": "tick",
+   "t": 40.36,
+   "ev": "connect"
+  },
+  {
+   "name": "tick",
+   "t": 40.52,
+   "ev": "connect"
+  },
+  {
+   "name": "tick",
+   "t": 40.78,
+   "ev": "connect"
+  },
+  {
+   "name": "tick",
+   "t": 41.78,
+   "ev": "result"
+  },
+  {
+   "name": "slash",
+   "t": 45.64,
+   "ev": "guard"
+  },
+  {
+   "name": "tick",
+   "t": 46.56,
+   "ev": "guard"
+  },
+  {
+   "name": "impact",
+   "t": 49.9,
+   "ev": "cta"
+  }
+ ]
+}

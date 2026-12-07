@@ -1,0 +1,44 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; font-family: 'EB Garamond', serif; color: #F0EBD4; }
+    #ut-bg { position: absolute; inset: 0; background: radial-gradient(120% 80% at 50% 30%, #0D0E44 0%, #1A1B22 65%); }
+    #ut-k { position: absolute; left: 120px; top: 250px; font-family: 'IBM Plex Mono', monospace; font-size: 28px; letter-spacing: .16em; color: #F0EBD4; background: #C41E3A; padding: 6px 16px; border-radius: 6px; }
+    #ut-card { position: absolute; left: 90px; width: 900px; top: 360px; background: #1A1B22E6; border: 1.5px solid #F0EBD433; border-radius: 22px; box-shadow: 0 30px 80px rgba(0,0,0,.55); padding: 0 0 30px; overflow: hidden; }
+    #ut-bar { height: 50px; background: #26272F; display: flex; align-items: center; gap: 10px; padding-left: 20px; }
+    #ut-bar i { width: 14px; height: 14px; border-radius: 50%; background: #6A6B71; display: block; }
+    #ut-who { margin-left: auto; margin-right: 20px; font-family: 'IBM Plex Mono', monospace; font-size: 24px; letter-spacing: .12em; color: #1A1B22; background: #F0EBD4; padding: 4px 12px; border-radius: 6px; }
+    #ut-crumb { padding: 30px 36px 10px; font-family: 'IBM Plex Mono', monospace; font-size: 30px; color: #F0EBD4B3; }
+    #ut-crumb b { color: #F0EBD4; font-weight: 700; }
+    #ut-h { padding: 6px 36px 20px; font-family: 'Playfair Display', serif; font-weight: 900; font-size: 64px; }
+    .ut-row { margin: 0 36px; padding: 26px 0; border-top: 1.5px solid #F0EBD422; display: flex; align-items: center; font-size: 42px; }
+    .ut-row small { display: block; font-family: 'IBM Plex Mono', monospace; font-size: 24px; color: #F0EBD480; margin-top: 4px; }
+    .ut-sw { margin-left: auto; width: 110px; height: 60px; border-radius: 30px; background: #6A6B71; position: relative; }
+    .ut-sw i { position: absolute; left: 6px; top: 6px; width: 48px; height: 48px; border-radius: 50%; background: #F0EBD4; }
+    #ut-hl { position: absolute; inset: 0; border: 3px solid #C41E3A; border-radius: 14px; opacity: 0; }
+    #ut-note { position: absolute; left: 90px; width: 900px; top: 1000px; text-align: center; font-style: italic; font-size: 40px; color: #F0EBD4CC; }
+    #ut-tmp { position: absolute; right: 100px; top: 256px; font-family: 'IBM Plex Mono', monospace; font-size: 22px; letter-spacing: .14em; color: #F0EBD480; }
+  </style>
+  <div id="root" data-composition-id="admin" data-width="1080" data-height="1920">
+    <div id="ut-wrap" data-layout-allow-occlusion data-layout-allow-overflow>
+      <div id="ut-bg"></div><div id="ut-k">ŞİRKET HESABI</div><div id="ut-tmp">TEMSİLİ</div>
+      <div id="ut-card"><div id="ut-bar"><i></i><i></i><i></i><span id="ut-who">YÖNETİCİ</span></div>
+        <div id="ut-crumb"><span id="ut-c0">Organizasyon ayarları</span><span id="ut-c1"> › <b>Eklentiler</b></span></div>
+        <div id="ut-h">Eklentiler</div><div class="ut-row" id="ut-r0" style="position:relative"><div>Claude for Manufacturing<small>Anthropic</small></div><div class="ut-sw" id="ut-sw0"><i id="ut-kn0"></i></div><div id="ut-hl"></div></div></div>
+      <div id="ut-note">Şirket hesabında yönetici etkinleştirir</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#ut-bg", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 0);
+    tl.fromTo("#ut-card", { opacity: 0, y: 40, scale: 0.96 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "expo.out" }, 0.05);
+    tl.fromTo("#ut-c0", { opacity: 0 }, { opacity: 1, duration: 0.15 }, 2.52);
+    tl.fromTo("#ut-c1", { opacity: 0 }, { opacity: 1, duration: 0.15 }, 3.24);
+    tl.to("#ut-hl", { opacity: 1, duration: 0.15 }, 3.38);
+    tl.to("#ut-kn0", { x: 50, duration: 0.25, ease: "power3.out" }, 3.88);
+    tl.to("#ut-sw0", { backgroundColor: "#C41E3A", duration: 0.2 }, 3.88);
+    tl.fromTo("#ut-note", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3 }, 1.62);
+    tl.to("#ut-wrap", { opacity: 0, duration: 0.18 }, 5.16);
+
+    window.__timelines["admin"] = tl;
+  </script>
+</template>

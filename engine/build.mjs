@@ -75,7 +75,7 @@ for (const g of groups) for (let k = g.length - 1; k >= 0; k--) if (!g[k].w) g.s
 const captions = groups.filter((g) => g.length).map((g, i, all) => {
   const next = all[i + 1];
   const start = r3(Math.max(0.1, g[0].start - 0.06));
-  const end = r3(next ? Math.min(g.at(-1).end + 0.3, next[0].start - 0.06) : D - 0.05);
+  const end = r3(next ? Math.min(g.at(-1).end + 0.3, next[0].start - 0.06) : Math.min(D - 0.05, g.at(-1).end + 0.6));
   return { id: `cap${i}`, start, end, words: g.map((w) => ({ text: w.w, start: r3(w.start), end: r3(w.end) })) };
 });
 
@@ -465,36 +465,139 @@ const FX = {
     // User's screen recording, full frame on black, muted, time-stretched to the spoken window.
     const css = `    #sr-wrap { position: absolute; inset: 0; }
     #sr-bg { position: absolute; inset: 0; background: #000; }
-    #sr-vid { position: absolute; left: 0; top: 0; width: ${W}px; height: ${H}px; object-fit: contain; }
+    #sr-vid { position: absolute; left: 0; top: ${e.vid_top ?? 0}px; width: ${W}px; height: ${e.vid_h ?? H}px; object-fit: contain; }
+    #sr-steps { position: absolute; left: 60px; right: 60px; top: ${e.steps_top ?? 320}px; }
+    .sr-st { ${e.single_step ? "position: absolute; left: 0; right: 0; top: 0;" : ""} display: flex; align-items: center; gap: 18px; padding: 14px 22px; margin-bottom: 10px; ${panel} border-radius: 14px; font-size: 40px; opacity: 0; }
+    .sr-st b { flex: none; width: 52px; height: 52px; border-radius: 50%; background: ${C.crimson_rouge}; color: ${C.vintage_cream}; font-family: ${FONT.display}; font-size: 32px; display: flex; align-items: center; justify-content: center; }
     #sr-tag { position: absolute; left: ${SAFE.x0}px; top: 250px; font-family: ${FONT.mono}; font-size: 28px; letter-spacing: .16em; color: ${C.vintage_cream}; background: ${C.crimson_rouge}; padding: 6px 16px; border-radius: 6px; }`;
     const body = `    <div id="sr-wrap" data-layout-allow-occlusion>
       <div id="sr-bg"></div>
       <video id="sr-vid" class="clip" src="assets/broll/${e.src}" muted playsinline data-start="0" data-duration="${len}" data-playback-rate="${e.rate ?? 1}"></video>
       ${e.tag ? `<div id="sr-tag">${esc(e.tag)}</div>` : ""}
+      ${e.steps ? `<div id="sr-steps">${e.steps.map((st, i) => `<div class="sr-st" id="sr-st${i}"><b>${i + 1}</b><span>${esc(st.text)}</span></div>`).join("")}</div>` : ""}
     </div>`;
     let js = `    tl.fromTo("#sr-bg", { opacity: 0 }, { opacity: 1, duration: 0.25 }, 0);
     tl.fromTo("#sr-vid", { opacity: 0, scale: 0.96 }, { opacity: 1, scale: 1, duration: 0.35, ease: "expo.out" }, 0.05);\n`;
     if (e.tag) js += `    tl.fromTo("#sr-tag", { opacity: 0, y: -10 }, { opacity: 1, y: 0, duration: 0.25 }, 0.3);\n`;
     // Optional zooms into the recording when the UI gets small: [{at, scale, ox, oy, dur}]
     for (const z of e.zooms ?? []) js += `    tl.to("#sr-vid", { scale: ${z.scale}, transformOrigin: "${z.ox ?? 540}px ${z.oy ?? 960}px", duration: ${z.dur ?? 0.5}, ease: "power2.inOut" }, ${r3(L(z.at))});\n`;
-    js += `    tl.to(["#sr-vid", "#sr-bg"], { opacity: 0, duration: 0.25, ease: "power2.in" }, ${r3(len - 0.26)});\n`;
+    // Steps: each one appears on its word; the earlier ones dim so the current step reads first.
+    (e.steps ?? []).forEach((st, i) => {
+      js += `    tl.fromTo("#sr-st${i}", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.3, ease: "expo.out" }, ${r3(L(st.at))});\n`;
+      if (i) js += `    tl.to("#sr-st${i - 1}", { opacity: ${e.single_step ? 0 : 0.45}, duration: 0.2 }, ${r3(L(st.at))});\n`;
+    });
+    js += `    tl.to(["#sr-vid", "#sr-bg", "#sr-steps"], { opacity: 0, duration: 0.25, ease: "power2.in" }, ${r3(len - 0.26)});\n`;
     return [css, body, js];
   },
 
   "broll.cut"(e, L, len) {
-    // Full-frame b-roll cutaway over the speaker (she keeps talking underneath): hard cut in with a light flash and punch, cut out.
-    const css = `    #bc-wrap { position: absolute; inset: 0; background: #000; overflow: hidden; }
-    #bc-vid { position: absolute; inset: 0; width: ${W}px; height: ${H}px; object-fit: cover; }
+    // Full-frame cutaway over the speaker (she keeps talking underneath). src: video, image, or none (noir card).
+    // Optional overlay {kicker, title, sub, at} and dim (0..1) for images.
+    const isImg = e.src && /\.(png|jpe?g|webp)$/i.test(e.src);
+    const o = e.overlay;
+    const css = `    #bc-wrap { position: absolute; inset: 0; background: radial-gradient(120% 80% at 50% 35%, ${C.cobalt_night} 0%, ${C.midnight_ink} 60%, #0c0c11 100%); overflow: hidden; }
+    #bc-vid, #bc-img { position: absolute; inset: 0; width: ${W}px; height: ${H}px; object-fit: cover; object-position: ${e.pos ?? "50% 50%"}; }
+    #bc-img { filter: brightness(${1 - (e.dim ?? 0)}); transform-origin: 50% 45%; }
+    #bc-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(13,14,68,.55) 0%, rgba(26,27,34,0) 30%, rgba(26,27,34,0) 55%, rgba(12,12,17,.85) 100%); }
     #bc-flash { position: absolute; inset: 0; background: ${C.vintage_cream}; }
-    #bc-tag { position: absolute; left: ${SAFE.x0}px; top: 250px; font-family: ${FONT.mono}; font-size: 28px; letter-spacing: .16em; color: ${C.vintage_cream}; background: ${C.crimson_rouge}; padding: 6px 16px; border-radius: 6px; }`;
-    const body = `    <div id="bc-wrap" data-layout-allow-occlusion>
-      <video id="bc-vid" class="clip" src="assets/broll/${e.src}" muted playsinline data-start="0" data-duration="${len}" data-playback-rate="${e.rate ?? 1}"></video>
+    #bc-tag { position: absolute; left: ${SAFE.x0}px; top: 250px; font-family: ${FONT.mono}; font-size: 28px; letter-spacing: .16em; color: ${C.vintage_cream}; background: ${C.crimson_rouge}; padding: 6px 16px; border-radius: 6px; }
+    #bc-ov { position: absolute; left: ${SAFE.x0 - 20}px; width: ${SW + 40}px; top: ${e.ov_top ?? 330}px; text-align: center; }
+    #bc-k { font-family: ${FONT.mono}; font-size: 30px; letter-spacing: .2em; color: ${C.crimson_rouge}; }
+    #bc-t { font-family: ${FONT.display}; font-weight: 900; font-size: ${e.title_size ?? 96}px; line-height: 1.02; margin-top: 16px; text-shadow: 0 8px 40px rgba(0,0,0,.7); }
+    #bc-t em { color: ${C.crimson_rouge}; }
+    #bc-s { font-style: italic; font-size: 44px; margin-top: 20px; color: ${C.vintage_cream}; text-shadow: 0 4px 20px rgba(0,0,0,.8); }
+    #bc-rule { width: 120px; height: 4px; background: ${C.crimson_rouge}; margin: 24px auto 0; }`;
+    const media = !e.src ? "" : isImg ? `<img id="bc-img" src="assets/broll/${e.src}" alt="">`
+      : `<video id="bc-vid" class="clip" src="assets/broll/${e.src}" muted playsinline data-start="0" data-duration="${len}" data-playback-rate="${e.rate ?? 1}"></video>`;
+    const em = (t) => esc(t).replace(/\*(.+?)\*/g, "<em>$1</em>");
+    const ov = o ? `<div id="bc-ov">${o.kicker ? `<div id="bc-k">${esc(o.kicker)}</div>` : ""}${o.title ? `<div id="bc-t">${o.title.split("|").map(em).join("<br>")}</div>` : ""}<div id="bc-rule"></div>${o.sub ? `<div id="bc-s">${em(o.sub)}</div>` : ""}</div>` : "";
+    const body = `    <div id="bc-wrap" data-layout-allow-occlusion data-layout-allow-overflow>
+      ${media}${isImg ? '<div id="bc-shade"></div>' : ""}
       ${e.tag ? `<div id="bc-tag">${esc(e.tag)}</div>` : ""}
+      ${ov}
       <div id="bc-flash"></div>
     </div>`;
-    let js = `    tl.fromTo("#bc-flash", { opacity: 0.55 }, { opacity: 0, duration: 0.22, ease: "power2.out" }, 0);
-    tl.fromTo("#bc-vid", { scale: 1.08 }, { scale: 1, duration: 0.45, ease: "expo.out" }, 0);\n`;
+    let js = `    tl.fromTo("#bc-flash", { opacity: ${e.flash ?? 0.55} }, { opacity: 0, duration: 0.22, ease: "power2.out" }, 0);\n`;
+    if (e.src && !isImg) js += `    tl.fromTo("#bc-vid", { scale: 1.08 }, { scale: 1, duration: 0.45, ease: "expo.out" }, 0);\n`;
+    if (isImg) js += `    tl.fromTo("#bc-img", { scale: 1.04 }, { scale: 1.16, duration: ${r3(len)}, ease: "none" }, 0);\n`;
     if (e.tag) js += `    tl.fromTo("#bc-tag", { opacity: 0, y: -10 }, { opacity: 1, y: 0, duration: 0.2 }, 0.15);\n`;
+    if (o) {
+      const t0 = o.at != null ? L(o.at) : 0.1;
+      js += `    tl.fromTo("#bc-ov", { opacity: 0, y: 30, filter: "blur(8px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.4, ease: "expo.out" }, ${r3(t0)});\n`;
+      js += `    tl.fromTo("#bc-rule", { scaleX: 0 }, { scaleX: 1, duration: 0.4, ease: "power3.out" }, ${r3(t0 + 0.15)});\n`;
+      if (o.sub && o.sub_at != null) js += `    tl.fromTo("#bc-s", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.3, ease: "expo.out" }, ${r3(L(o.sub_at))});\n`;
+    }
+    return [css, body, js];
+  },
+
+  "ui.toggle"(e, L, len) {
+    // Illustrative settings screen (own design, marked as such): breadcrumb + one row whose switch turns on.
+    const css = `    #ut-bg { position: absolute; inset: 0; background: radial-gradient(120% 80% at 50% 30%, ${C.cobalt_night} 0%, ${C.midnight_ink} 65%); }
+    #ut-k { position: absolute; left: ${SAFE.x0}px; top: 250px; font-family: ${FONT.mono}; font-size: 28px; letter-spacing: .16em; color: ${C.vintage_cream}; background: ${C.crimson_rouge}; padding: 6px 16px; border-radius: 6px; }
+    #ut-card { position: absolute; left: 90px; width: 900px; top: 360px; ${panel} padding: 0 0 30px; overflow: hidden; }
+    #ut-bar { height: 50px; background: #26272F; display: flex; align-items: center; gap: 10px; padding-left: 20px; }
+    #ut-bar i { width: 14px; height: 14px; border-radius: 50%; background: ${C.tweed_grey}; display: block; }
+    #ut-who { margin-left: auto; margin-right: 20px; font-family: ${FONT.mono}; font-size: 24px; letter-spacing: .12em; color: ${C.midnight_ink}; background: ${C.vintage_cream}; padding: 4px 12px; border-radius: 6px; }
+    #ut-crumb { padding: 30px 36px 10px; font-family: ${FONT.mono}; font-size: 30px; color: ${C.vintage_cream}B3; }
+    #ut-crumb b { color: ${C.vintage_cream}; font-weight: 700; }
+    #ut-h { padding: 6px 36px 20px; font-family: ${FONT.display}; font-weight: 900; font-size: 64px; }
+    .ut-row { margin: 0 36px; padding: 26px 0; border-top: 1.5px solid ${C.vintage_cream}22; display: flex; align-items: center; font-size: 42px; }
+    .ut-row small { display: block; font-family: ${FONT.mono}; font-size: 24px; color: ${C.vintage_cream}80; margin-top: 4px; }
+    .ut-sw { margin-left: auto; width: 110px; height: 60px; border-radius: 30px; background: ${C.tweed_grey}; position: relative; }
+    .ut-sw i { position: absolute; left: 6px; top: 6px; width: 48px; height: 48px; border-radius: 50%; background: ${C.vintage_cream}; }
+    #ut-hl { position: absolute; inset: 0; border: 3px solid ${C.crimson_rouge}; border-radius: 14px; opacity: 0; }
+    #ut-note { position: absolute; left: 90px; width: 900px; top: ${e.note_top ?? 1000}px; text-align: center; font-style: italic; font-size: 40px; color: ${C.vintage_cream}CC; }
+    #ut-tmp { position: absolute; right: 100px; top: 256px; font-family: ${FONT.mono}; font-size: 22px; letter-spacing: .14em; color: ${C.vintage_cream}80; }`;
+    const rows = e.rows.map((r, i) => `<div class="ut-row" id="ut-r${i}" style="position:relative"><div>${esc(r.text)}${r.sub ? `<small>${esc(r.sub)}</small>` : ""}</div><div class="ut-sw" id="ut-sw${i}"><i id="ut-kn${i}"></i></div>${r.on_at ? '<div id="ut-hl"></div>' : ""}</div>`).join("");
+    const body = `    <div id="ut-wrap" data-layout-allow-occlusion data-layout-allow-overflow>
+      <div id="ut-bg"></div><div id="ut-k">${esc(e.tag)}</div><div id="ut-tmp">${T("illustrative", "ILLUSTRATIVE")}</div>
+      <div id="ut-card"><div id="ut-bar"><i></i><i></i><i></i>${e.who ? `<span id="ut-who">${esc(e.who)}</span>` : ""}</div>
+        <div id="ut-crumb">${e.crumb.map((c, i) => `<span id="ut-c${i}">${i ? " › " : ""}${i === e.crumb.length - 1 ? `<b>${esc(c.text)}</b>` : esc(c.text)}</span>`).join("")}</div>
+        <div id="ut-h">${esc(e.title)}</div>${rows}</div>
+      ${e.note ? `<div id="ut-note">${esc(e.note)}</div>` : ""}
+    </div>`;
+    let js = `    tl.fromTo("#ut-bg", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 0);
+    tl.fromTo("#ut-card", { opacity: 0, y: 40, scale: 0.96 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "expo.out" }, 0.05);\n`;
+    e.crumb.forEach((c, i) => { if (c.at != null) js += `    tl.fromTo("#ut-c${i}", { opacity: 0 }, { opacity: 1, duration: 0.15 }, ${r3(L(c.at))});\n`; });
+    e.rows.forEach((r, i) => {
+      if (!r.on_at) return;
+      const t = L(r.on_at);
+      js += `    tl.to("#ut-hl", { opacity: 1, duration: 0.15 }, ${r3(Math.max(0.3, t - 0.5))});\n`;
+      js += `    tl.to("#ut-kn${i}", { x: 50, duration: 0.25, ease: "power3.out" }, ${r3(t)});\n    tl.to("#ut-sw${i}", { backgroundColor: "${C.crimson_rouge}", duration: 0.2 }, ${r3(t)});\n`;
+    });
+    if (e.note) js += `    tl.fromTo("#ut-note", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3 }, ${r3(e.note_at != null ? L(e.note_at) : 0.4)});\n`;
+    js += `    tl.to("#ut-wrap", { opacity: 0, duration: 0.18 }, ${r3(len - 0.19)});\n`;
+    return [css, body, js];
+  },
+
+  "ui.chat"(e, L, len) {
+    // Illustrative chat (own design, marked as such): the user's message types out, then the reply's lines appear on their words.
+    const css = `    #uc-bg { position: absolute; inset: 0; background: radial-gradient(120% 80% at 50% 30%, ${C.cobalt_night} 0%, ${C.midnight_ink} 65%); }
+    #uc-k { position: absolute; left: ${SAFE.x0}px; top: 250px; font-family: ${FONT.mono}; font-size: 28px; letter-spacing: .16em; color: ${C.vintage_cream}; background: ${C.crimson_rouge}; padding: 6px 16px; border-radius: 6px; }
+    #uc-tmp { position: absolute; right: 100px; top: 256px; font-family: ${FONT.mono}; font-size: 22px; letter-spacing: .14em; color: ${C.vintage_cream}80; }
+    #uc-card { position: absolute; left: 90px; width: 900px; top: 360px; ${panel} padding: 30px 34px 34px; min-height: 560px; }
+    #uc-user { margin-left: auto; width: max-content; max-width: 620px; background: ${C.vintage_cream}; color: ${C.midnight_ink}; font-family: ${FONT.mono}; font-size: 40px; padding: 16px 26px; border-radius: 22px 22px 6px 22px; }
+    #uc-user .cur { display: inline-block; width: 3px; height: 40px; background: ${C.midnight_ink}; vertical-align: -6px; margin-left: 4px; }
+    #uc-who { margin-top: 30px; font-family: ${FONT.mono}; font-size: 26px; letter-spacing: .14em; color: ${C.crimson_rouge}; }
+    #uc-intro { font-size: 40px; margin-top: 10px; }
+    .uc-i { display: flex; align-items: center; gap: 18px; font-size: 42px; padding: 8px 0; }
+    .uc-i i { font-style: normal; display: inline-flex; width: 42px; height: 42px; border-radius: 50%; border: 3px solid ${C.crimson_rouge}; align-items: center; justify-content: center; color: ${C.crimson_rouge}; font-size: 26px; font-weight: 900; flex: none; }`;
+    const chars = [...e.user].map((c, i) => `<span id="uc-u${i}" style="opacity:0">${esc(c)}</span>`).join("");
+    const items = e.items.map((it, i) => `<div class="uc-i" id="uc-i${i}"><i>?</i>${esc(it.text)}</div>`).join("");
+    const body = `    <div id="uc-wrap" data-layout-allow-occlusion data-layout-allow-overflow>
+      <div id="uc-bg"></div><div id="uc-k">${esc(e.tag)}</div><div id="uc-tmp">${T("illustrative", "ILLUSTRATIVE")}</div>
+      <div id="uc-card"><div id="uc-user">${chars}<span class="cur" id="uc-cur"></span></div>
+        <div id="uc-reply"><div id="uc-who">${esc(e.who ?? "CLAUDE")}</div><div id="uc-intro">${esc(e.intro ?? "")}</div>${items}</div></div>
+    </div>`;
+    const t0 = L(e.user_at);
+    let js = `    tl.fromTo("#uc-bg", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 0);
+    tl.fromTo("#uc-card", { opacity: 0, y: 40, scale: 0.96 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "expo.out" }, 0.05);
+    tl.set("#uc-reply", { opacity: 0 }, 0);\n`;
+    [...e.user].forEach((_, i) => { js += `    tl.set("#uc-u${i}", { opacity: 1 }, ${r3(t0 + 0.05 * i)});\n`; });
+    const tr = e.reply_at != null ? L(e.reply_at) : t0 + 0.05 * e.user.length + 0.3;
+    js += `    tl.set("#uc-cur", { opacity: 0 }, ${r3(tr - 0.1)});\n    tl.fromTo("#uc-reply", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.3, ease: "expo.out" }, ${r3(tr)});\n`;
+    e.items.forEach((it, i) => { js += `    tl.fromTo("#uc-i${i}", { opacity: 0.12, x: -12 }, { opacity: 1, x: 0, duration: 0.25, ease: "expo.out" }, ${r3(Math.max(tr, L(it.at)))});\n`; });
+    js += `    tl.to("#uc-wrap", { opacity: 0, duration: 0.18 }, ${r3(len - 0.19)});\n`;
     return [css, body, js];
   },
 
@@ -785,7 +888,7 @@ const avatarTag = SEG.length
   : av.kind === "video"
   ? `<video id="avatar" class="clip" src="assets/avatar.webm" muted playsinline data-start="0" data-duration="${r3(Math.min(D, parseFloat(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", join(JOB, "assets", "avatar.webm")]).toString())))}" data-track-index="0" data-layout-allow-occlusion></video>`
   : `<img id="avatar" class="clip" src="assets/avatar.png" alt="" data-start="0" data-duration="${D}" data-track-index="0" data-layout-allow-occlusion />`;
-const hosts = scenes.map((e) => `      <div id="${e.id}" data-composition-id="${e.id}" data-composition-src="compositions/${e.id}.html" data-start="${e.from}" data-duration="${r3(e.to - e.from)}" data-track-index="${e.fx === "trans.iris" ? 1 : e.fx.startsWith("doc.") ? 3 : 2}" data-track-kind="graphics" data-width="${W}" data-height="${H}" style="z-index:${e.fx === "trans.iris" ? 9 : e.fx.startsWith("doc.") ? 7 : e.fx === "broll.cut" ? 6 : e.fx === "screen.recording" ? 2 : 5}"></div>`).join("\n");
+const hosts = scenes.map((e) => `      <div id="${e.id}" data-composition-id="${e.id}" data-composition-src="compositions/${e.id}.html" data-start="${e.from}" data-duration="${r3(e.to - e.from)}" data-track-index="${e.fx === "trans.iris" ? 1 : e.fx.startsWith("doc.") ? 3 : 2}" data-track-kind="graphics" data-width="${W}" data-height="${H}" style="z-index:${e.fx === "trans.iris" ? 9 : e.fx.startsWith("doc.") ? 7 : e.fx === "broll.cut" || e.fx.startsWith("ui.") || e.above ? 6 : e.fx === "screen.recording" ? 2 : 5}"></div>`).join("\n");
 
 const index = `<!doctype html>
 <html lang="en">

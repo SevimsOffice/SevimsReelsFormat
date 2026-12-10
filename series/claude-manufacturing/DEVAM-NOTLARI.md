@@ -1,0 +1,100 @@
+# Devam notları: Claude for Manufacturing serisi (TR + EN)
+
+Yeni bir oturum bu dosyayı okuyup kaldığı yerden devam eder. Son güncelleme: 2026-12-10, Ep03 TR'den sonra.
+
+## Sevim'in talepleri (kalıcı)
+- **Avatar:** HeyGen'deki son siyah kazaklı görünüm "Sevim -- 12".
+  - Avatar id `2299a2b6fe7d460f92ebe1bd0e6acb0f`.
+  - Ses `b75676306b774a8cac435795353f620c` (klon; Türkçeyi de okur).
+  - Ep01 TR'deki eski görünüm (kadife üst) ve eski ses bununla **karıştırılmaz**.
+- **En ucuz modeller:**
+  - HeyGen avatar: `avatar_iii`, webm (şeffaf arka plan), yaklaşık $0.60/dk.
+  - Ses: TTS. Ücretsiz Turbo kotası (3 üretim) bitti; artık `heygen-voice-1` kullanılıyor (yaklaşık 1 sent).
+  - Higgsfield görsel: `gpt_image_2_6`, medium, 2k, 9:16. Görsel başına 1.75 kredi. Varsayılan model 7 kredi; kullanma.
+  - Higgsfield video (Seedance) klip başına yaklaşık 35 kredi. Sevim onay vermeden üretme.
+- **Yüz sadece hook ve CTA'da.** Konuşma ama yüz olmayan kısımlar (intro sonrası, gövde) sadece sesle yapılır; avatar kredisi harcanmaz.
+- **Görseller:**
+  - Tekrar etmesin. Sadece Sevim'in verdiği fabrika fotoğraflarını koyma.
+  - Her bölüm için Higgsfield'da **yeni** kolaj görselleri üret.
+  - Tarz: After Effects / animatör hissi, renk katmanı bol. @kaye.creatives referansından esinlenilir ama kopyalanmaz.
+- **CTA:** "Bu beceri işinize yarar mı? Yorumlara SKILL yazın, size DM'den göndereyim." İngilizcesi: "Comment SKILL and I'll DM it to you."
+- **Görünüm:** Flicker / film1954 görünümü istenmedikçe kullanılmaz.
+- **Gizlilik:** Gerçek müşteri verisi yok, sadece kurgusal örnek veri. Anahtarlar sohbete ve repoya girmez; HeyGen anahtarını proxy ekler (`X-Api-Key: dummy`).
+
+## Marka
+- **Palet "A Private Affair"** (`style/palette-noir.json`):
+
+  | Renk | Hex |
+  |---|---|
+  | midnight_ink | `#1A1B22` |
+  | espresso_wood | `#4D382C` |
+  | cobalt_night | `#0D0E44` |
+  | crimson_rouge (ana vurgu) | `#C41E3A` |
+  | tweed_grey | `#6A6B71` |
+  | vintage_cream | `#F0EBD4` |
+
+  Kolaj sahnelerinde ek olarak hardal `#F2B33D` ve teal `#2E8C8C` kullanılır.
+- **Fontlar:** Barlow Condensed, kalın italik (`engine/assets/fonts/barlow-condensed`). Storyboard'da `fonts`:
+  `{"display":"'Barlow Condensed', sans-serif","serif":"'Barlow Condensed', sans-serif","mono":"'Barlow Condensed', sans-serif","display_style":"italic","face":"barlow-condensed"}`.
+- **Higgsfield görsel istem kalıbı:**
+  > Vertical 9:16 mixed-media paper collage illustration, After Effects explainer style. <SAHNE>. Background textured crimson red (#C41E3A) / cobalt navy (#0D0E44) / cream (#F0EBD4) paper with halftone dots/sunburst. Sticker white outlines, risograph grain, bold flat colors. No text, no letters, no logos.
+- **Ep03 görselleri** şu Higgsfield panosunda: https://higgsfield.ai/canvas/b455304f-53d1-409a-84a7-8add1695ffa2
+  - Üretim yolu: `canvas_add` (generation düğümü, model `gpt_image_2_6`) → `canvas_run` (önce `confirm=false` ile fiyat) → `canvas_read include_results`.
+
+## Video formatı (v5, Ep03 TR ile onaylandı)
+1. **Hook (yüz, ~2.5 sn).** 0. karede başın üstünde soru (thumbnail), `title.hook`.
+2. **Intro (yüz, 5.4 sn).** "Merhaba, ben Sevim…". Hazır klip `02-data-consolidate/build-tr/assets/avatar_hello.webm` + `voice_intro.wav` + `words_intro.json`. Üstünde `badge.episode` "BÖLÜM NN/17 · <skill>".
+3. **Intro devamı + "nereden başlanır" (sadece ses, 18.5 sn).**
+   - Kolaj "17 beceri".
+   - Ekran kaydı (`screen-tr.mp4`): Sol menü › Özelleştir › Eklentiler.
+   - Yönetici `ui.toggle`.
+   - "Set us up" `ui.chat`.
+4. **Gövde (sadece ses, TTS, ~35 sn).** Her 3–6 sn'de bir yeni `collage.scene`:
+   - renkli kağıt şerit geçişi, Ken Burns, gren;
+   - sözle eş zamanlı zıplayan sticker yazılar, numaralı etiketler, damgalar ("SON ÇARE", "ONAYLAR").
+   - Altyazılar aşağıda (`low_y` 1560).
+5. **CTA (yüz).** `cta.comment` + "DM'den göndereyim".
+
+- **Timeline kelime numaraları** (hook 6 kelimeyse): 0–5 hook, 6–53 hazır intro, 54+ gövde, sonra CTA.
+- **Ep03 örneği:** `03-custom-connector/build-tr/make_storyboard.py`. Yeni bölüme bunu kopyalayıp sahneleri değiştirerek başla.
+
+## Üretim adımları (TR bölümü)
+1. **Metin:** `NN-slug/script.tr.md`. Gövdede adı geçen skill'in gerçek işlevi kullanılır (skill açıklaması); abartı yok, insan onayı vurgulanır.
+2. **TTS, iki kez** (`POST https://api.heygen.com/v3/models/audio/tts`, `with_timestamps:true`, `language:"tr"`):
+   - (a) hook + gövde + CTA tek metin, gövde buradan kullanılır;
+   - (b) hook + CTA, avatar için.
+   - Script: `python3 engine/heygen_tts.py <ad> "<metin>" words_x.json`.
+3. **Avatar:**
+   - (b)'yi `POST /v3/assets` ile yükle.
+   - `POST /v3/videos` gövdesi: `{type:"avatar", avatar_id, audio_asset_id, engine:{type:"avatar_iii"}, resolution:"1080p", aspect_ratio:"auto", output_format:"webm"}`.
+   - `GET /v3/videos/{id}` → `video_url`.
+4. **Görseller:** Higgsfield'da 8–10 kolaj. 1080x1920 jpg olarak `build-tr/assets/broll/`'a koy.
+5. **Storyboard ve render:**
+   - `python3 make_storyboard.py`
+   - `node engine/build.mjs <build-tr>`
+   - `node /root/.claude/skills/hyperframes/scripts/plugin-cli.mjs lint|snapshot --at …|render . --quality delivery --fps 30 --workers 4 -o out/raw.mp4`
+6. **Bitirme:** `engine/finish.sh out/raw.mp4 out/epNN-slug-tr.mp4`. −14 LUFS, en fazla 10 Mbit/s, faststart. Bu olmadan dosya 200 MB+ oluyor ve uygulamada ses kesiliyor.
+7. **QA:**
+   - ffprobe (1080x1920, 30 fps)
+   - blackdetect, ebur128
+   - geçiş anlarından kareler
+   - Türkçe büyük harf "İ" kontrolü (storyboard'da `lang: "tr-TR"`; İngilizce kelimeleri büyük harfle yaz)
+8. **Teslim ve commit:** Videoyu gönder, commit et (medya hariç), `claude/heysirio-video-analysis-vlnbxd` branch'ine push et.
+
+## Durum
+| Bölüm | TR | EN |
+|---|---|---|
+| 01 Onboarding | ✅ (eski görünüm) | ✅ eski format |
+| 02 Data Consolidate | ✅ Sevim -- 12, v4 | ✅ eski format |
+| 03 Custom Connector | ✅ **v5 kolaj** (67.5 sn) | ✅ eski format |
+| 04 Customer Inquiry Intake | ⏳ sıradaki | ✅ eski format |
+| 05 Quote Build | ⏳ | ✅ eski format |
+| 06 NCR Write-up | ⏳ | ✅ eski format |
+| 07–17 | ⏳ (metinler hazır) | ⏳ (metinler hazır) |
+
+"Eski format" EN videoları v5 kolaj stilinde değil. Sevim isterse v5'e yeniden yapılır: Sevim -- 12, yeni Higgsfield görselleri, İngilizce TTS.
+
+## Bilinen notlar
+- "Nereden başlanır" ekran kaydı İngilizce arayüzden.
+- Intro sesi ücretsiz Turbo ile, gövde ücretli Voice 1 ile seslendirildi; hafif tını farkı olabilir.
+- Ep03 harcaması: HeyGen yaklaşık $0.06; Higgsfield 17.5 kredi. HeyGen bakiyesi yaklaşık $4.79.

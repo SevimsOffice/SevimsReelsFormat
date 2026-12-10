@@ -19,5 +19,7 @@ if [ "$look" = "film1954" ]; then
   VF+="format=yuv420p"
   ffmpeg -loglevel error -y -i "$in" -filter_complex "[0:v]$VF[v]" -map "[v]" -map 0:a -c:v libx264 -crf 20 -maxrate 14M -bufsize 28M -preset medium -tune grain -c:a aac -b:a 192k -ar 48000 -af "$AF" -movflags +faststart "$out"
 else
-  ffmpeg -loglevel error -y -i "$in" -c:v copy -af "$AF" -c:a aac -b:a 192k -ar 48000 "$out"
+  # Re-encode with a bitrate cap (grain/halftone layers can push raw renders past 25 Mbit/s, which phone and
+  # in-app players stall on) and put the moov atom first so the file streams.
+  ffmpeg -loglevel error -y -i "$in" -c:v libx264 -crf 20 -maxrate 10M -bufsize 20M -preset medium -pix_fmt yuv420p -c:a aac -b:a 192k -ar 48000 -af "$AF" -movflags +faststart "$out"
 fi

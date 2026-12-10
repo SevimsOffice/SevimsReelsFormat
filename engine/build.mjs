@@ -578,7 +578,7 @@ const FX = {
     }).join("\n      ");
     const media = e.src ? `<img id="cs-img" src="assets/broll/${e.src}" alt="">` : `<div id="cs-paper"></div>`;
     const body = `    <div id="cs-wrap" data-layout-allow-occlusion data-layout-allow-overflow>
-      <div id="cs-base" style="position:absolute;inset:0;opacity:0;background:${slabs.at(-1)}"></div>
+      <div id="cs-base" style="position:absolute;inset:0;opacity:0;background:${e.src ? slabs.at(-1) : col(e.bg, C.cobalt_night)}"></div>
       <div id="cs-media"><div id="cs-cam">${media}<div id="cs-dots"></div><div id="cs-grain"></div><div id="cs-vig"></div></div></div>
       ${stHtml}
       ${slabs.map((c, i) => `<div class="cs-slab" id="cs-w${i}" style="background:${c}"></div>`).join("")}

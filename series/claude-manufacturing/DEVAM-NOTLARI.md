@@ -1,6 +1,6 @@
 # Devam notları: Claude for Manufacturing serisi (TR + EN)
 
-Yeni bir oturum bu dosyayı okuyup kaldığı yerden devam eder. Son güncelleme: 2026-12-10, Ep04 TR'den sonra.
+Yeni bir oturum bu dosyayı okuyup kaldığı yerden devam eder. Son güncelleme: 2026-12-10, Ep05 TR'den sonra.
 
 ## Sevim'in talepleri (kalıcı)
 - **Avatar:** HeyGen'deki son siyah kazaklı görünüm "Sevim -- 12".
@@ -75,6 +75,9 @@ Sevim'in isteği: Kahveyi kar deliğine dökme videosu gibi "tatmin edici fiziks
 - **AI video:**
   - Ep04 panosunda (https://higgsfield.ai/canvas/5b60c040-2952-428a-9318-e16818639872) kling-v2-5-turbo ve seedance_pro_fast düğümleri hazır.
   - Fiyat önizlemesi hata verdi; Sevim onay vermeden çalıştırılmadı.
+- **Yapılan hook'lar:**
+  - Ep04: reçine kalıba dökülür, blokta 2 boşluk = 2 eksik bilgi.
+  - Ep05: kavanoza katman katman renkli kum dökülür; katmanlar malzeme/makine/hazırlık/kâr, etiketler = kaynak. Board: https://higgsfield.ai/canvas/fbe77b26-3797-4220-b4d1-3354a733708d
 - **Fikir havuzu, sonraki bölümler için:**
   - Data Consolidate: 5 renkli sıvı tek bardakta birleşir.
   - Kalite: kruvasanı kumpasla ölç, NCR yaz.
@@ -112,8 +115,8 @@ Sevim'in isteği: Kahveyi kar deliğine dökme videosu gibi "tatmin edici fiziks
 | 03 Custom Connector | ✅ **v5 kolaj** (67.5 sn) | ✅ eski format |
 | 04 Customer Inquiry Intake | ✅ **v5 + viral hook** (77 sn) | ✅ eski format |
 
-| 05 Quote Build | ⏳ sıradaki | ✅ eski format |
-| 06 NCR Write-up | ⏳ | ✅ eski format |
+| 05 Quote Build | ✅ **v5 + viral hook** (78 sn) | ✅ eski format |
+| 06 NCR Write-up | ⏳ sıradaki | ✅ eski format |
 | 07–17 | ⏳ (metinler hazır) | ⏳ (metinler hazır) |
 
 "Eski format" EN videoları v5 kolaj stilinde değil. Sevim isterse v5'e yeniden yapılır: Sevim -- 12, yeni Higgsfield görselleri, İngilizce TTS.
@@ -121,5 +124,6 @@ Sevim'in isteği: Kahveyi kar deliğine dökme videosu gibi "tatmin edici fiziks
 ## Bilinen notlar
 - "Nereden başlanır" ekran kaydı İngilizce arayüzden.
 - Intro sesi ücretsiz Turbo ile, gövde ücretli Voice 1 ile seslendirildi; hafif tını farkı olabilir.
+- Ep05 harcaması: HeyGen yaklaşık $0.10; Higgsfield 17.5 kredi (10 görsel, 2'si tekrar çalıştırıldı).
 - Ep04 harcaması: HeyGen yaklaşık $0.10 (2 TTS + 7.4 sn avatar); Higgsfield 17.5 kredi (10 görsel).
 - Ep03 harcaması: HeyGen yaklaşık $0.06; Higgsfield 17.5 kredi. HeyGen bakiyesi yaklaşık $4.79.

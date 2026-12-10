@@ -5,7 +5,14 @@ Departman: Satış ve teklif · Skill: `quote-build`
 ## Thumbnail yazısı (başın üstünde)
 **Bir teklif neden üç gün sürüyor?**
 
-## HeyGen için okunacak metin
+## v5 + viral hook (Ep05 TR'de kullanılan son metin)
+- **Hook, sadece ses, kavanoza katman katman kum dökülürken:** "Malzeme, haziranda gerçekten ödenen fiyattan. Makine saati, kapanmış işlerden. Hazırlık, ayrı bir katman. Kâr en üstte; o da ayrı. Her katmanın kaynağı belli."
+- **Yüz:** "Sizin teklifinizdeki rakamlar nereden geliyor?"
+- **[INTRO]**
+- **Gövde (TTS):** "Beşinci beceri: Quote Build. Teklif formundan yola çıkar ve önce benzer geçmiş işleri bulur; neyin benzediğini, neyin farklı olduğunu gösterir. Malzemeyi, gerçekten ödenen fiyattan, sipariş numarasıyla yazar. Makine saatlerini operasyon operasyon çıkarır; hazırlık ve işleme süresi ayrı durur. Her adet kırılımında hazırlık maliyeti yeniden dağıtılır. Kâr marjı gizlenmez, ayrı bir satırda görünür. Teslim tarihini, atölyenin gerçek yüküne bakarak kontrol eder. Müşteri pazarlık ederse, teklif değişiklik kaydıyla aynı yerde güncellenir. Fiyatı yine siz belirlersiniz; ama kanıtla."
+- **CTA (yüz):** "Bu beceri işinize yarar mı? Yorumlara SKILL yazın, size DM'den göndereyim."
+
+## İlk taslak: HeyGen için okunacak metin
 > Bir teklifi hazırlamak neden hâlâ günler sürüyor?
 >
 > [INTRO]  ← okuma; buraya hazır intro + "nereden başlanır" eklenecek

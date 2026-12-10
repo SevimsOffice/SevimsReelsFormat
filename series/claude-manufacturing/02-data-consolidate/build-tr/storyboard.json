@@ -1,0 +1,790 @@
+{
+ "video_id": "ep02-data-consolidate-tr",
+ "topic": "Claude for Manufacturing · 02/17 Data Consolidate (TR)",
+ "segments": [
+  {
+   "avatar": "assets/avatar_face.webm",
+   "voice": "assets/voice_face.wav",
+   "words": "words_face.json",
+   "from": 0,
+   "to": 2.55
+  },
+  {
+   "avatar": "assets/avatar_hello.webm",
+   "voice": "assets/voice_intro.wav",
+   "words": "words_intro.json",
+   "from": 0,
+   "to": 5.42
+  },
+  {
+   "voice": "assets/voice_intro.wav",
+   "words": "words_intro.json",
+   "from": 5.42,
+   "to": 23.9
+  },
+  {
+   "voice": "assets/voice_tts.wav",
+   "words": "words_tts.json",
+   "from": 2.55,
+   "to": 33.65
+  },
+  {
+   "avatar": "assets/avatar_face.webm",
+   "voice": "assets/voice_face.wav",
+   "words": "words_face.json",
+   "from": 2.95,
+   "to": 7.89
+  }
+ ],
+ "words_file": "words.timeline.json",
+ "avatar": {
+  "kind": "video",
+  "y": 0
+ },
+ "tail_hold_sec": 0.2,
+ "palette": "../../../../style/palette-noir.json",
+ "fonts": {
+  "display": "'Barlow Condensed', sans-serif",
+  "serif": "'Barlow Condensed', sans-serif",
+  "mono": "'Barlow Condensed', sans-serif",
+  "display_style": "italic",
+  "face": "barlow-condensed"
+ },
+ "labels": {
+  "comment": "Yorumlara",
+  "illustrative": "TEMSİLİ"
+ },
+ "captions": {
+  "max_words": 3,
+  "off": [
+   [
+    0,
+    60
+   ],
+   [
+    120,
+    130
+   ]
+  ],
+  "low": [
+   [
+    61,
+    119
+   ]
+  ],
+  "low_y": 1560
+ },
+ "camera": [
+  {
+   "type": "cut",
+   "at": {
+    "w": 9,
+    "e": "start",
+    "o": 0
+   },
+   "scale": 1.06
+  },
+  {
+   "type": "ease",
+   "at": {
+    "w": 15,
+    "e": "end",
+    "o": 0
+   },
+   "scale": 1.0,
+   "dur": 0.3
+  },
+  {
+   "type": "cut",
+   "at": {
+    "w": 126,
+    "e": "start",
+    "o": -0.05
+   },
+   "scale": 1.08
+  }
+ ],
+ "events": [
+  {
+   "id": "hook",
+   "fx": "title.hook",
+   "from": 0,
+   "to": {
+    "w": 5,
+    "e": "end",
+    "o": 0.2
+   },
+   "lines": [
+    "Verileriniz",
+    "beş ayrı sistemde mi?"
+   ],
+   "accent_word": "sistemde",
+   "sfx": [
+    [
+     "impact",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "episode",
+   "fx": "badge.episode",
+   "from": {
+    "w": 6,
+    "e": "start",
+    "o": -0.05
+   },
+   "to": {
+    "w": 15,
+    "e": "end",
+    "o": 0.2
+   },
+   "kicker": "BÖLÜM 02/17",
+   "title": "Data Consolidate",
+   "dept": "IT VE VERİ",
+   "name": "Sevim",
+   "role": "Endüstri mühendisi · Yapay zekâ eğitmeni ve danışmanı",
+   "name_at": {
+    "w": 8,
+    "e": "start",
+    "o": 0
+   },
+   "sfx": [
+    [
+     "paper",
+     {
+      "w": 6,
+      "e": "start",
+      "o": -0.05
+     }
+    ],
+    [
+     "tick",
+     {
+      "w": 8,
+      "e": "start",
+      "o": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "skills",
+   "fx": "broll.cut",
+   "from": {
+    "w": 16,
+    "e": "start",
+    "o": -0.05
+   },
+   "to": {
+    "w": 26,
+    "e": "end",
+    "o": 0.2
+   },
+   "src": "factory-hall.jpg",
+   "dim": 0.5,
+   "ov_top": 700,
+   "title_size": 190,
+   "overlay": {
+    "kicker": "CLAUDE FOR MANUFACTURING",
+    "title": "*17* beceri",
+    "sub": "tek tek inceliyorum",
+    "sub_at": {
+     "w": 24,
+     "e": "start",
+     "o": 0
+    },
+    "at": {
+     "w": 21,
+     "e": "start",
+     "o": 0
+    }
+   },
+   "sfx": [
+    [
+     "whoosh",
+     {
+      "w": 16,
+      "e": "start",
+      "o": -0.05
+     }
+    ],
+    [
+     "tick",
+     {
+      "w": 22,
+      "e": "start",
+      "o": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "screen",
+   "fx": "screen.recording",
+   "above": true,
+   "from": {
+    "w": 27,
+    "e": "start",
+    "o": -0.2
+   },
+   "to": {
+    "w": 39,
+    "e": "end",
+    "o": 0.15
+   },
+   "src": "screen-tr.mp4",
+   "rate": 0.85,
+   "tag": "NEREDEN BAŞLANIR",
+   "single_step": true,
+   "steps_top": 310,
+   "vid_top": 420,
+   "vid_h": 1500,
+   "steps": [
+    {
+     "text": "Sol menü › Özelleştir",
+     "at": {
+      "w": 31,
+      "e": "start",
+      "o": 0
+     }
+    },
+    {
+     "text": "Eklentiler",
+     "at": {
+      "w": 33,
+      "e": "start",
+      "o": 0
+     }
+    },
+    {
+     "text": "Claude for Manufacturing › Ekle",
+     "at": {
+      "w": 36,
+      "e": "start",
+      "o": 0
+     }
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     {
+      "w": 27,
+      "e": "start",
+      "o": -0.2
+     }
+    ],
+    [
+     "tick",
+     {
+      "w": 31,
+      "e": "start",
+      "o": 0
+     }
+    ],
+    [
+     "tick",
+     {
+      "w": 33,
+      "e": "start",
+      "o": 0
+     }
+    ],
+    [
+     "tick",
+     {
+      "w": 36,
+      "e": "start",
+      "o": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "admin",
+   "fx": "ui.toggle",
+   "from": {
+    "w": 40,
+    "e": "start",
+    "o": -0.1
+   },
+   "to": {
+    "w": 45,
+    "e": "end",
+    "o": 0.25
+   },
+   "tag": "ŞİRKET HESABI",
+   "who": "YÖNETİCİ",
+   "crumb": [
+    {
+     "text": "Organizasyon ayarları",
+     "at": {
+      "w": 43,
+      "e": "start",
+      "o": 0
+     }
+    },
+    {
+     "text": "Eklentiler",
+     "at": {
+      "w": 44,
+      "e": "start",
+      "o": 0
+     }
+    }
+   ],
+   "title": "Eklentiler",
+   "rows": [
+    {
+     "text": "Claude for Manufacturing",
+     "sub": "Anthropic",
+     "on_at": {
+      "w": 45,
+      "e": "start",
+      "o": 0
+     }
+    }
+   ],
+   "note": "Şirket hesabında yönetici etkinleştirir",
+   "note_at": {
+    "w": 42,
+    "e": "start",
+    "o": 0
+   },
+   "sfx": [
+    [
+     "tick",
+     {
+      "w": 45,
+      "e": "start",
+      "o": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "setup",
+   "fx": "ui.chat",
+   "from": {
+    "w": 46,
+    "e": "start",
+    "o": -0.15
+   },
+   "to": {
+    "w": 53,
+    "e": "end",
+    "o": 0.25
+   },
+   "tag": "İLK KURULUM",
+   "user": "Set us up",
+   "user_at": {
+    "w": 50,
+    "e": "start",
+    "o": 0
+   },
+   "intro": "",
+   "items": []
+  },
+  {
+   "id": "title",
+   "fx": "broll.cut",
+   "from": {
+    "w": 54,
+    "e": "start",
+    "o": -0.2
+   },
+   "to": {
+    "w": 60,
+    "e": "end",
+    "o": 0.15
+   },
+   "ov_top": 640,
+   "title_size": 150,
+   "overlay": {
+    "kicker": "BÖLÜM 02/17 · IT VE VERİ",
+    "title": "Data|*Consolidate*",
+    "sub": "Veri birleştirme",
+    "sub_at": {
+     "w": 58,
+     "e": "start",
+     "o": 0
+    }
+   },
+   "sfx": [
+    [
+     "impact",
+     {
+      "w": 56,
+      "e": "start",
+      "o": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "converge",
+   "fx": "fly.converge",
+   "dy": 380,
+   "from": {
+    "w": 61,
+    "e": "start",
+    "o": -0.1
+   },
+   "to": {
+    "w": 77,
+    "e": "end",
+    "o": 0.25
+   },
+   "items": [
+    "ERP",
+    "SİPARİŞ",
+    "İŞ EMRİ",
+    "STOK",
+    "BAKIM",
+    "KALİTE"
+   ],
+   "snap_at": {
+    "w": 73,
+    "e": "start",
+    "o": 0
+   },
+   "target": "TEK VERİ SETİ",
+   "target_sub": "data-consolidate",
+   "sfx": [
+    [
+     "whoosh",
+     {
+      "w": 61,
+      "e": "start",
+      "o": -0.1
+     }
+    ],
+    [
+     "impact",
+     {
+      "w": 73,
+      "e": "start",
+      "o": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "keys",
+   "fx": "chips.connectors",
+   "dy": 360,
+   "from": {
+    "w": 78,
+    "e": "start",
+    "o": -0.1
+   },
+   "to": {
+    "w": 87,
+    "e": "end",
+    "o": 0.25
+   },
+   "kicker": "EŞLEŞTİRME ANAHTARLARI",
+   "chips": [
+    {
+     "text": "Parça no",
+     "at": {
+      "w": 79,
+      "e": "start",
+      "o": 0
+     }
+    },
+    {
+     "text": "İş emri",
+     "at": {
+      "w": 81,
+      "e": "start",
+      "o": 0
+     }
+    },
+    {
+     "text": "Lot",
+     "at": {
+      "w": 83,
+      "e": "start",
+      "o": 0
+     }
+    },
+    {
+     "text": "Makine",
+     "at": {
+      "w": 85,
+      "e": "start",
+      "o": 0
+     }
+    }
+   ],
+   "sfx": [
+    [
+     "tick",
+     {
+      "w": 79,
+      "e": "start",
+      "o": 0
+     }
+    ],
+    [
+     "tick",
+     {
+      "w": 81,
+      "e": "start",
+      "o": 0
+     }
+    ],
+    [
+     "tick",
+     {
+      "w": 83,
+      "e": "start",
+      "o": 0
+     }
+    ],
+    [
+     "tick",
+     {
+      "w": 85,
+      "e": "start",
+      "o": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "classes",
+   "fx": "card.counter",
+   "dy": 380,
+   "from": {
+    "w": 88,
+    "e": "start",
+    "o": -0.1
+   },
+   "to": {
+    "w": 98,
+    "e": "end",
+    "o": 0.25
+   },
+   "logo": "claude.svg",
+   "kicker": "EŞLEŞMEYEN HER KAYIT",
+   "title": "Düzeltme önerisi",
+   "title_at": {
+    "w": 97,
+    "e": "start",
+    "o": 0
+   },
+   "number": 8,
+   "number_at": {
+    "w": 91,
+    "e": "start",
+    "o": 0
+   },
+   "unit": "uyumsuzluk sınıfı",
+   "sfx": [
+    [
+     "tick",
+     {
+      "w": 91,
+      "e": "start",
+      "o": 0
+     }
+    ],
+    [
+     "tick",
+     {
+      "w": 97,
+      "e": "start",
+      "o": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "guard",
+   "fx": "text.strike_affirm",
+   "dy": 420,
+   "from": {
+    "w": 99,
+    "e": "start",
+    "o": -0.1
+   },
+   "to": {
+    "w": 104,
+    "e": "end",
+    "o": 0.3
+   },
+   "strike": "Otomatik değişiklik",
+   "strike_at": {
+    "w": 102,
+    "e": "start",
+    "o": 0
+   },
+   "affirm": "Önce sizin onayınız",
+   "affirm_at": {
+    "w": 104,
+    "e": "start",
+    "o": 0
+   },
+   "sfx": [
+    [
+     "slash",
+     {
+      "w": 102,
+      "e": "start",
+      "o": 0
+     }
+    ],
+    [
+     "tick",
+     {
+      "w": 104,
+      "e": "start",
+      "o": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "files",
+   "fx": "list.check",
+   "dy": 360,
+   "from": {
+    "w": 105,
+    "e": "start",
+    "o": -0.1
+   },
+   "to": {
+    "w": 111,
+    "e": "end",
+    "o": 0.3
+   },
+   "kicker": "BAĞLANTI ŞART DEĞİL",
+   "items": [
+    {
+     "text": "uretim_vardiya.csv",
+     "at": {
+      "w": 107,
+      "e": "start",
+      "o": 0
+     }
+    },
+    {
+     "text": "ncr_olcum.csv",
+     "at": {
+      "w": 108,
+      "e": "start",
+      "o": 0
+     }
+    },
+    {
+     "text": "bakim_kayitlari.csv",
+     "at": {
+      "w": 109,
+      "e": "start",
+      "o": 0
+     }
+    }
+   ],
+   "sfx": [
+    [
+     "tick",
+     {
+      "w": 107,
+      "e": "start",
+      "o": 0
+     }
+    ],
+    [
+     "tick",
+     {
+      "w": 108,
+      "e": "start",
+      "o": 0
+     }
+    ],
+    [
+     "tick",
+     {
+      "w": 109,
+      "e": "start",
+      "o": 0
+     }
+    ]
+   ]
+  },
+  {
+   "id": "clean",
+   "fx": "broll.cut",
+   "from": {
+    "w": 112,
+    "e": "start",
+    "o": -0.1
+   },
+   "to": {
+    "w": 119,
+    "e": "end",
+    "o": 0.25
+   },
+   "src": "factory-floor.jpg",
+   "dim": 0.5,
+   "ov_top": 700,
+   "title_size": 130,
+   "overlay": {
+    "kicker": "SONUÇ",
+    "title": "Aynı, *temiz* veri",
+    "sub": "Raporlar · Teklifler",
+    "sub_at": {
+     "w": 113,
+     "e": "start",
+     "o": 0
+    }
+   },
+   "sfx": [
+    [
+     "whoosh",
+     {
+      "w": 112,
+      "e": "start",
+      "o": -0.1
+     }
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "fx": "cta.comment",
+   "from": {
+    "w": 120,
+    "e": "start",
+    "o": -0.05
+   },
+   "to": "end",
+   "line": "Bu beceri işinize yarar mı?",
+   "word": "SKILL",
+   "word_at": {
+    "w": 126,
+    "e": "start",
+    "o": 0
+   },
+   "sub": "DM'den göndereyim",
+   "sub_at": {
+    "w": 128,
+    "e": "start",
+    "o": 0
+   },
+   "sfx": [
+    [
+     "impact",
+     {
+      "w": 126,
+      "e": "start",
+      "o": 0
+     }
+    ]
+   ]
+  }
+ ]
+}

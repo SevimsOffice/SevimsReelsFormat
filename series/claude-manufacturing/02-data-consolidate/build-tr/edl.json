@@ -1,0 +1,991 @@
+{
+ "video_id": "ep02-data-consolidate-tr",
+ "duration": 62.49,
+ "fps": 30,
+ "camera": [
+  {
+   "type": "cut",
+   "at": 4.683,
+   "scale": 1.06
+  },
+  {
+   "type": "ease",
+   "at": 7.713,
+   "scale": 1,
+   "dur": 0.3
+  },
+  {
+   "type": "cut",
+   "at": 59.953,
+   "scale": 1.08
+  }
+ ],
+ "events": [
+  {
+   "id": "hook",
+   "fx": "title.hook",
+   "from": 0,
+   "to": 2.376,
+   "lines": [
+    "Verileriniz",
+    "beş ayrı sistemde mi?"
+   ],
+   "accent_word": "sistemde",
+   "sfx": [
+    [
+     "impact",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "episode",
+   "fx": "badge.episode",
+   "from": 2.799,
+   "to": 7.913,
+   "kicker": "BÖLÜM 02/17",
+   "title": "Data Consolidate",
+   "dept": "IT VE VERİ",
+   "name": "Sevim",
+   "role": "Endüstri mühendisi · Yapay zekâ eğitmeni ve danışmanı",
+   "name_at": 3.787,
+   "sfx": [
+    [
+     "paper",
+     2.799
+    ],
+    [
+     "tick",
+     3.787
+    ]
+   ]
+  },
+  {
+   "id": "skills",
+   "fx": "broll.cut",
+   "from": 8.132,
+   "to": 12.393,
+   "src": "factory-hall.jpg",
+   "dim": 0.5,
+   "ov_top": 700,
+   "title_size": 190,
+   "overlay": {
+    "kicker": "CLAUDE FOR MANUFACTURING",
+    "title": "*17* beceri",
+    "sub": "tek tek inceliyorum",
+    "sub_at": 11.339,
+    "at": 9.761
+   },
+   "sfx": [
+    [
+     "whoosh",
+     8.132
+    ],
+    [
+     "tick",
+     10.486
+    ]
+   ]
+  },
+  {
+   "id": "screen",
+   "fx": "screen.recording",
+   "above": true,
+   "from": 12.334,
+   "to": 18.572,
+   "src": "screen-tr.mp4",
+   "rate": 0.85,
+   "tag": "NEREDEN BAŞLANIR",
+   "single_step": true,
+   "steps_top": 310,
+   "vid_top": 420,
+   "vid_h": 1500,
+   "steps": [
+    {
+     "text": "Sol menü › Özelleştir",
+     "at": 14.112
+    },
+    {
+     "text": "Eklentiler",
+     "at": 15.52
+    },
+    {
+     "text": "Claude for Manufacturing › Ekle",
+     "at": 16.843
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     12.334
+    ],
+    [
+     "tick",
+     14.112
+    ],
+    [
+     "tick",
+     15.52
+    ],
+    [
+     "tick",
+     16.843
+    ]
+   ]
+  },
+  {
+   "id": "admin",
+   "fx": "ui.toggle",
+   "from": 18.859,
+   "to": 23.177,
+   "tag": "ŞİRKET HESABI",
+   "who": "YÖNETİCİ",
+   "crumb": [
+    {
+     "text": "Organizasyon ayarları",
+     "at": 21.093
+    },
+    {
+     "text": "Eklentiler",
+     "at": 21.775
+    }
+   ],
+   "title": "Eklentiler",
+   "rows": [
+    {
+     "text": "Claude for Manufacturing",
+     "sub": "Anthropic",
+     "on_at": 22.287
+    }
+   ],
+   "note": "Şirket hesabında yönetici etkinleştirir",
+   "note_at": 20.538,
+   "sfx": [
+    [
+     "tick",
+     22.287
+    ]
+   ]
+  },
+  {
+   "id": "setup",
+   "fx": "ui.chat",
+   "from": 23.417,
+   "to": 26.42,
+   "tag": "İLK KURULUM",
+   "user": "Set us up",
+   "user_at": 25.231,
+   "intro": "",
+   "items": []
+  },
+  {
+   "id": "title",
+   "fx": "broll.cut",
+   "from": 26.559,
+   "to": 29.981,
+   "ov_top": 640,
+   "title_size": 150,
+   "overlay": {
+    "kicker": "BÖLÜM 02/17 · IT VE VERİ",
+    "title": "Data|*Consolidate*",
+    "sub": "Veri birleştirme",
+    "sub_at": 28.764
+   },
+   "sfx": [
+    [
+     "impact",
+     27.612
+    ]
+   ]
+  },
+  {
+   "id": "converge",
+   "fx": "fly.converge",
+   "dy": 380,
+   "from": 30.034,
+   "to": 37.765,
+   "items": [
+    "ERP",
+    "SİPARİŞ",
+    "İŞ EMRİ",
+    "STOK",
+    "BAKIM",
+    "KALİTE"
+   ],
+   "snap_at": 36.15,
+   "target": "TEK VERİ SETİ",
+   "target_sub": "data-consolidate",
+   "sfx": [
+    [
+     "whoosh",
+     30.034
+    ],
+    [
+     "impact",
+     36.15
+    ]
+   ]
+  },
+  {
+   "id": "keys",
+   "fx": "chips.connectors",
+   "dy": 360,
+   "from": 38.013,
+   "to": 42.245,
+   "kicker": "EŞLEŞTİRME ANAHTARLARI",
+   "chips": [
+    {
+     "text": "Parça no",
+     "at": 38.497
+    },
+    {
+     "text": "İş emri",
+     "at": 39.52
+    },
+    {
+     "text": "Lot",
+     "at": 40.417
+    },
+    {
+     "text": "Makine",
+     "at": 40.886
+    }
+   ],
+   "sfx": [
+    [
+     "tick",
+     38.497
+    ],
+    [
+     "tick",
+     39.52
+    ],
+    [
+     "tick",
+     40.417
+    ],
+    [
+     "tick",
+     40.886
+    ]
+   ]
+  },
+  {
+   "id": "classes",
+   "fx": "card.counter",
+   "dy": 380,
+   "from": 42.431,
+   "to": 47.346,
+   "logo": "claude.svg",
+   "kicker": "EŞLEŞMEYEN HER KAYIT",
+   "title": "Düzeltme önerisi",
+   "title_at": 46.285,
+   "number": 8,
+   "number_at": 43.981,
+   "unit": "uyumsuzluk sınıfı",
+   "sfx": [
+    [
+     "tick",
+     43.981
+    ],
+    [
+     "tick",
+     46.285
+    ]
+   ]
+  },
+  {
+   "id": "guard",
+   "fx": "text.strike_affirm",
+   "dy": 420,
+   "from": 47.508,
+   "to": 49.999,
+   "strike": "Otomatik değişiklik",
+   "strike_at": 48.632,
+   "affirm": "Önce sizin onayınız",
+   "affirm_at": 49.187,
+   "sfx": [
+    [
+     "slash",
+     48.632
+    ],
+    [
+     "tick",
+     49.187
+    ]
+   ]
+  },
+  {
+   "id": "files",
+   "fx": "list.check",
+   "dy": 360,
+   "from": 50.025,
+   "to": 53.625,
+   "kicker": "BAĞLANTI ŞART DEĞİL",
+   "items": [
+    {
+     "text": "uretim_vardiya.csv",
+     "at": 51.448
+    },
+    {
+     "text": "ncr_olcum.csv",
+     "at": 51.747
+    },
+    {
+     "text": "bakim_kayitlari.csv",
+     "at": 52.387
+    }
+   ],
+   "sfx": [
+    [
+     "tick",
+     51.448
+    ],
+    [
+     "tick",
+     51.747
+    ],
+    [
+     "tick",
+     52.387
+    ]
+   ]
+  },
+  {
+   "id": "clean",
+   "fx": "broll.cut",
+   "from": 53.802,
+   "to": 57.523,
+   "src": "factory-floor.jpg",
+   "dim": 0.5,
+   "ov_top": 700,
+   "title_size": 130,
+   "overlay": {
+    "kicker": "SONUÇ",
+    "title": "Aynı, *temiz* veri",
+    "sub": "Raporlar · Teklifler",
+    "sub_at": 54.371
+   },
+   "sfx": [
+    [
+     "whoosh",
+     53.802
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "fx": "cta.comment",
+   "from": 57.777,
+   "to": 62.49,
+   "line": "Bu beceri işinize yarar mı?",
+   "word": "SKILL",
+   "word_at": 60.003,
+   "sub": "DM'den göndereyim",
+   "sub_at": 60.899,
+   "sfx": [
+    [
+     "impact",
+     60.003
+    ]
+   ]
+  }
+ ],
+ "captions": [
+  {
+   "id": "cap0",
+   "start": 30.074,
+   "end": 31.268,
+   "words": [
+    {
+     "text": "ERP'deki",
+     "start": 30.134,
+     "end": 30.731
+    },
+    {
+     "text": "ürünleri",
+     "start": 30.774,
+     "end": 31.158
+    },
+    {
+     "text": "ve",
+     "start": 31.201,
+     "end": 31.286
+    }
+   ]
+  },
+  {
+   "id": "cap1",
+   "start": 31.268,
+   "end": 32.25,
+   "words": [
+    {
+     "text": "siparişleri,",
+     "start": 31.328,
+     "end": 32.011
+    }
+   ]
+  },
+  {
+   "id": "cap2",
+   "start": 32.25,
+   "end": 33.402,
+   "words": [
+    {
+     "text": "iş",
+     "start": 32.31,
+     "end": 32.566
+    },
+    {
+     "text": "emirlerini,",
+     "start": 32.609,
+     "end": 33.163
+    }
+   ]
+  },
+  {
+   "id": "cap3",
+   "start": 33.402,
+   "end": 34.085,
+   "words": [
+    {
+     "text": "stoku,",
+     "start": 33.462,
+     "end": 33.889
+    }
+   ]
+  },
+  {
+   "id": "cap4",
+   "start": 34.085,
+   "end": 35.151,
+   "words": [
+    {
+     "text": "bakım",
+     "start": 34.145,
+     "end": 34.443
+    },
+    {
+     "text": "kayıtlarını",
+     "start": 34.486,
+     "end": 35.04
+    },
+    {
+     "text": "ve",
+     "start": 35.083,
+     "end": 35.168
+    }
+   ]
+  },
+  {
+   "id": "cap5",
+   "start": 35.151,
+   "end": 36.389,
+   "words": [
+    {
+     "text": "kalite",
+     "start": 35.211,
+     "end": 35.424
+    },
+    {
+     "text": "dosyalarını",
+     "start": 35.552,
+     "end": 36.107
+    },
+    {
+     "text": "tek",
+     "start": 36.15,
+     "end": 36.363
+    }
+   ]
+  },
+  {
+   "id": "cap6",
+   "start": 36.389,
+   "end": 37.114,
+   "words": [
+    {
+     "text": "bir",
+     "start": 36.449,
+     "end": 36.577
+    },
+    {
+     "text": "veri",
+     "start": 36.619,
+     "end": 36.79
+    },
+    {
+     "text": "setinde",
+     "start": 36.832,
+     "end": 37.088
+    }
+   ]
+  },
+  {
+   "id": "cap7",
+   "start": 37.114,
+   "end": 37.815,
+   "words": [
+    {
+     "text": "toplar.",
+     "start": 37.174,
+     "end": 37.515
+    }
+   ]
+  },
+  {
+   "id": "cap8",
+   "start": 38.053,
+   "end": 39.46,
+   "words": [
+    {
+     "text": "Hepsini",
+     "start": 38.113,
+     "end": 38.454
+    },
+    {
+     "text": "parça",
+     "start": 38.497,
+     "end": 38.838
+    },
+    {
+     "text": "numarası,",
+     "start": 38.88,
+     "end": 39.264
+    }
+   ]
+  },
+  {
+   "id": "cap9",
+   "start": 39.46,
+   "end": 40.333,
+   "words": [
+    {
+     "text": "iş",
+     "start": 39.52,
+     "end": 39.691
+    },
+    {
+     "text": "emri,",
+     "start": 39.777,
+     "end": 40.033
+    }
+   ]
+  },
+  {
+   "id": "cap10",
+   "start": 40.357,
+   "end": 41.21,
+   "words": [
+    {
+     "text": "lot",
+     "start": 40.417,
+     "end": 40.63
+    },
+    {
+     "text": "ve",
+     "start": 40.758,
+     "end": 40.843
+    },
+    {
+     "text": "makineye",
+     "start": 40.886,
+     "end": 41.227
+    }
+   ]
+  },
+  {
+   "id": "cap11",
+   "start": 41.21,
+   "end": 42.295,
+   "words": [
+    {
+     "text": "göre",
+     "start": 41.27,
+     "end": 41.441
+    },
+    {
+     "text": "eşleştirir.",
+     "start": 41.483,
+     "end": 41.995
+    }
+   ]
+  },
+  {
+   "id": "cap12",
+   "start": 42.471,
+   "end": 43.921,
+   "words": [
+    {
+     "text": "Eşleşmeyen",
+     "start": 42.531,
+     "end": 43.171
+    },
+    {
+     "text": "her",
+     "start": 43.213,
+     "end": 43.427
+    },
+    {
+     "text": "kaydı",
+     "start": 43.469,
+     "end": 43.853
+    }
+   ]
+  },
+  {
+   "id": "cap13",
+   "start": 43.921,
+   "end": 45.329,
+   "words": [
+    {
+     "text": "sekiz",
+     "start": 43.981,
+     "end": 44.28
+    },
+    {
+     "text": "uyumsuzluk",
+     "start": 44.323,
+     "end": 44.792
+    },
+    {
+     "text": "sınıfından",
+     "start": 44.877,
+     "end": 45.304
+    }
+   ]
+  },
+  {
+   "id": "cap14",
+   "start": 45.329,
+   "end": 46.225,
+   "words": [
+    {
+     "text": "birine",
+     "start": 45.389,
+     "end": 45.603
+    },
+    {
+     "text": "ayırır",
+     "start": 45.688,
+     "end": 46.029
+    },
+    {
+     "text": "ve",
+     "start": 46.115,
+     "end": 46.243
+    }
+   ]
+  },
+  {
+   "id": "cap15",
+   "start": 46.225,
+   "end": 47.396,
+   "words": [
+    {
+     "text": "düzeltmeyi",
+     "start": 46.285,
+     "end": 46.84
+    },
+    {
+     "text": "önerir.",
+     "start": 46.883,
+     "end": 47.096
+    }
+   ]
+  },
+  {
+   "id": "cap16",
+   "start": 47.548,
+   "end": 48.572,
+   "words": [
+    {
+     "text": "Siz",
+     "start": 47.608,
+     "end": 47.779
+    },
+    {
+     "text": "onay",
+     "start": 47.821,
+     "end": 48.077
+    },
+    {
+     "text": "vermeden",
+     "start": 48.12,
+     "end": 48.589
+    }
+   ]
+  },
+  {
+   "id": "cap17",
+   "start": 48.572,
+   "end": 49.999,
+   "words": [
+    {
+     "text": "hiçbir",
+     "start": 48.632,
+     "end": 48.931
+    },
+    {
+     "text": "şeyi",
+     "start": 48.973,
+     "end": 49.144
+    },
+    {
+     "text": "değiştirmez.",
+     "start": 49.187,
+     "end": 49.699
+    }
+   ]
+  },
+  {
+   "id": "cap18",
+   "start": 50.065,
+   "end": 51.364,
+   "words": [
+    {
+     "text": "Bağlantınız",
+     "start": 50.125,
+     "end": 50.723
+    },
+    {
+     "text": "yoksa,",
+     "start": 50.765,
+     "end": 51.064
+    }
+   ]
+  },
+  {
+   "id": "cap19",
+   "start": 51.388,
+   "end": 52.796,
+   "words": [
+    {
+     "text": "dışa",
+     "start": 51.448,
+     "end": 51.704
+    },
+    {
+     "text": "aktardığınız",
+     "start": 51.747,
+     "end": 52.344
+    },
+    {
+     "text": "dosyalarla",
+     "start": 52.387,
+     "end": 52.813
+    }
+   ]
+  },
+  {
+   "id": "cap20",
+   "start": 52.796,
+   "end": 53.625,
+   "words": [
+    {
+     "text": "da",
+     "start": 52.856,
+     "end": 52.941
+    },
+    {
+     "text": "çalışır.",
+     "start": 52.984,
+     "end": 53.325
+    }
+   ]
+  },
+  {
+   "id": "cap21",
+   "start": 53.842,
+   "end": 54.951,
+   "words": [
+    {
+     "text": "Böylece",
+     "start": 53.902,
+     "end": 54.286
+    },
+    {
+     "text": "raporlar",
+     "start": 54.371,
+     "end": 54.841
+    },
+    {
+     "text": "ve",
+     "start": 54.883,
+     "end": 54.969
+    }
+   ]
+  },
+  {
+   "id": "cap22",
+   "start": 54.951,
+   "end": 56.103,
+   "words": [
+    {
+     "text": "teklifler",
+     "start": 55.011,
+     "end": 55.481
+    },
+    {
+     "text": "aynı,",
+     "start": 55.566,
+     "end": 55.907
+    }
+   ]
+  },
+  {
+   "id": "cap23",
+   "start": 56.103,
+   "end": 57.873,
+   "words": [
+    {
+     "text": "temiz",
+     "start": 56.163,
+     "end": 56.419
+    },
+    {
+     "text": "veriden",
+     "start": 56.505,
+     "end": 56.803
+    },
+    {
+     "text": "beslenir.",
+     "start": 56.846,
+     "end": 57.273
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "name": "impact",
+   "t": 0,
+   "ev": "hook"
+  },
+  {
+   "name": "paper",
+   "t": 2.799,
+   "ev": "episode"
+  },
+  {
+   "name": "tick",
+   "t": 3.787,
+   "ev": "episode"
+  },
+  {
+   "name": "whoosh",
+   "t": 8.132,
+   "ev": "skills"
+  },
+  {
+   "name": "tick",
+   "t": 10.486,
+   "ev": "skills"
+  },
+  {
+   "name": "whoosh",
+   "t": 12.334,
+   "ev": "screen"
+  },
+  {
+   "name": "tick",
+   "t": 14.112,
+   "ev": "screen"
+  },
+  {
+   "name": "tick",
+   "t": 15.52,
+   "ev": "screen"
+  },
+  {
+   "name": "tick",
+   "t": 16.843,
+   "ev": "screen"
+  },
+  {
+   "name": "tick",
+   "t": 22.287,
+   "ev": "admin"
+  },
+  {
+   "name": "impact",
+   "t": 27.612,
+   "ev": "title"
+  },
+  {
+   "name": "whoosh",
+   "t": 30.034,
+   "ev": "converge"
+  },
+  {
+   "name": "impact",
+   "t": 36.15,
+   "ev": "converge"
+  },
+  {
+   "name": "tick",
+   "t": 38.497,
+   "ev": "keys"
+  },
+  {
+   "name": "tick",
+   "t": 39.52,
+   "ev": "keys"
+  },
+  {
+   "name": "tick",
+   "t": 40.417,
+   "ev": "keys"
+  },
+  {
+   "name": "tick",
+   "t": 40.886,
+   "ev": "keys"
+  },
+  {
+   "name": "tick",
+   "t": 43.981,
+   "ev": "classes"
+  },
+  {
+   "name": "tick",
+   "t": 46.285,
+   "ev": "classes"
+  },
+  {
+   "name": "slash",
+   "t": 48.632,
+   "ev": "guard"
+  },
+  {
+   "name": "tick",
+   "t": 49.187,
+   "ev": "guard"
+  },
+  {
+   "name": "tick",
+   "t": 51.448,
+   "ev": "files"
+  },
+  {
+   "name": "tick",
+   "t": 51.747,
+   "ev": "files"
+  },
+  {
+   "name": "tick",
+   "t": 52.387,
+   "ev": "files"
+  },
+  {
+   "name": "whoosh",
+   "t": 53.802,
+   "ev": "clean"
+  },
+  {
+   "name": "impact",
+   "t": 60.003,
+   "ev": "cta"
+  }
+ ]
+}

@@ -96,13 +96,23 @@ const FACE = [540, 1150];
 const SAFE = { x0: 120, x1: 888, y0: 288, y1: 1248 };
 const SW = SAFE.x1 - SAFE.x0;
 const GY = 300; // graphics zone top
-const FONT = { display: "'Playfair Display', serif", serif: "'EB Garamond', serif", mono: "'IBM Plex Mono', monospace" };
+// Fonts: storyboard may override ({display, serif, mono, display_style}); default is the noir editorial set.
+const FONT = { display: "'Playfair Display', serif", serif: "'EB Garamond', serif", mono: "'IBM Plex Mono', monospace", ...(sb.fonts ?? {}) };
+// Embedded font faces (sb.fonts.face = folder under engine/assets/fonts with font.css + woff2 files).
+let FACE_CSS = "";
+if (sb.fonts?.face) {
+  const fdir = join(dirname(new URL(import.meta.url).pathname), "assets", "fonts", sb.fonts.face);
+  cpSync(fdir, join(OUT, "assets", "fonts", sb.fonts.face), { recursive: true });
+  FACE_CSS = readFileSync(join(fdir, "font.css"), "utf8").replaceAll("url(./", `url(assets/fonts/${sb.fonts.face}/`);
+}
+const styleDisplay = (css) => FONT.display_style ? css.replaceAll(`font-family: ${FONT.display};`, `font-family: ${FONT.display}; font-style: ${FONT.display_style};`) : css;
 
 function scene(id, css, body, js) {
   return `<template>
   <style>
+${FACE_CSS}
     #root { position: absolute; inset: 0; pointer-events: none; font-family: ${FONT.serif}; color: ${C.vintage_cream}; }
-${css}
+${styleDisplay(css)}
   </style>
   <div id="root" data-composition-id="${id}" data-width="${W}" data-height="${H}">
 ${body}
@@ -502,7 +512,7 @@ const FX = {
     #bc-flash { position: absolute; inset: 0; background: ${C.vintage_cream}; }
     #bc-tag { position: absolute; left: ${SAFE.x0}px; top: 250px; font-family: ${FONT.mono}; font-size: 28px; letter-spacing: .16em; color: ${C.vintage_cream}; background: ${C.crimson_rouge}; padding: 6px 16px; border-radius: 6px; }
     #bc-ov { position: absolute; left: ${SAFE.x0 - 20}px; width: ${SW + 40}px; top: ${e.ov_top ?? 330}px; text-align: center; }
-    #bc-k { font-family: ${FONT.mono}; font-size: 30px; letter-spacing: .2em; color: ${C.crimson_rouge}; }
+    #bc-k { display: inline-block; font-family: ${FONT.mono}; font-size: 30px; letter-spacing: .2em; color: ${isImg ? C.vintage_cream : C.crimson_rouge}; ${isImg ? `background: ${C.crimson_rouge}; padding: 6px 16px; border-radius: 6px;` : ""} }
     #bc-t { font-family: ${FONT.display}; font-weight: 900; font-size: ${e.title_size ?? 96}px; line-height: 1.02; margin-top: 16px; text-shadow: 0 8px 40px rgba(0,0,0,.7); }
     #bc-t em { color: ${C.crimson_rouge}; }
     #bc-s { font-style: italic; font-size: 44px; margin-top: 20px; color: ${C.vintage_cream}; text-shadow: 0 4px 20px rgba(0,0,0,.8); }
@@ -811,10 +821,12 @@ const FX = {
     const css = `    #ct-wrap { position: absolute; left: ${SAFE.x0}px; width: ${SW}px; top: ${GY + 40}px; text-align: center; }
     #ct-line { font-style: italic; font-size: 54px; }
     #ct-pill { display: inline-block; margin-top: 26px; padding: 18px 44px; border-radius: 60px; background: ${C.crimson_rouge}; font-family: ${FONT.display}; font-weight: 900; font-size: 72px; }
-    #ct-pill small { font-family: ${FONT.serif}; font-style: italic; font-weight: 400; font-size: 44px; margin-right: 14px; }`;
+    #ct-pill small { font-family: ${FONT.serif}; font-style: italic; font-weight: 400; font-size: 44px; margin-right: 14px; }
+    #ct-sub { margin-top: 22px; font-size: 46px; font-style: italic; opacity: 0; }`;
     const letters = [...e.word].map((c, i) => `<span id="ct-k${i}" style="opacity:0">${esc(c)}</span>`).join("");
-    const body = `    <div id="ct-wrap" class="clip" data-start="0" data-duration="${len}"><div id="ct-line">${esc(e.line)}</div><div id="ct-pill"><small>${T("comment", "Comment")}</small>${letters}</div></div>`;
+    const body = `    <div id="ct-wrap" class="clip" data-start="0" data-duration="${len}"><div id="ct-line">${esc(e.line)}</div><div id="ct-pill"><small>${T("comment", "Comment")}</small>${letters}</div>${e.sub ? `<div id="ct-sub">${esc(e.sub)}</div>` : ""}</div>`;
     let js = enter("#ct-line") + pop("#ct-pill", 0.3, 0.8);
+    if (e.sub) js += `    tl.fromTo("#ct-sub", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "expo.out" }, ${r3(e.sub_at != null ? L(e.sub_at) : 1)});\n`;
     [...e.word].forEach((_, i) => { js += `    tl.set("#ct-k${i}", { opacity: 1 }, ${r3(Math.max(0.35, L(e.word_at) - 0.25) + 0.06 * i)});\n`; });
     return [css, body, js];
   },
@@ -882,13 +894,14 @@ for (const b of behind) {
 const av = sb.avatar;
 const avatarTag0 = 0;
 const segName = (p) => "seg_" + p.replace(/\.[a-z0-9]+$/i, "").replace(/[^a-zA-Z0-9]+/g, "_").replace(/^_+/, "") + p.match(/\.[a-z0-9]+$/i)[0];
-for (const s of SEG) { cpSync(join(JOB, s.avatar), join(OUT, "assets", segName(s.avatar))); cpSync(join(JOB, s.voice), join(OUT, "assets", segName(s.voice))); }
+// A segment without an avatar is voice-only: full-frame graphics must cover it.
+for (const s of SEG) { if (s.avatar) cpSync(join(JOB, s.avatar), join(OUT, "assets", segName(s.avatar))); cpSync(join(JOB, s.voice), join(OUT, "assets", segName(s.voice))); }
 const avatarTag = SEG.length
-  ? SEG.map((s) => `<video id="avatar${s.k}" class="clip av" src="assets/${segName(s.avatar)}" muted playsinline data-start="${s.at}" data-media-start="${s.from}" data-duration="${r3(Math.min(s.len, D - s.at))}" data-track-index="0" data-layout-allow-occlusion></video>`).join("\n        ")
+  ? SEG.filter((s) => s.avatar).map((s) => `<video id="avatar${s.k}" class="clip av" src="assets/${segName(s.avatar)}" muted playsinline data-start="${s.at}" data-media-start="${s.from}" data-duration="${r3(Math.min(s.len, D - s.at))}" data-track-index="0" data-layout-allow-occlusion></video>`).join("\n        ")
   : av.kind === "video"
   ? `<video id="avatar" class="clip" src="assets/avatar.webm" muted playsinline data-start="0" data-duration="${r3(Math.min(D, parseFloat(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", join(JOB, "assets", "avatar.webm")]).toString())))}" data-track-index="0" data-layout-allow-occlusion></video>`
   : `<img id="avatar" class="clip" src="assets/avatar.png" alt="" data-start="0" data-duration="${D}" data-track-index="0" data-layout-allow-occlusion />`;
-const hosts = scenes.map((e) => `      <div id="${e.id}" data-composition-id="${e.id}" data-composition-src="compositions/${e.id}.html" data-start="${e.from}" data-duration="${r3(e.to - e.from)}" data-track-index="${e.fx === "trans.iris" ? 1 : e.fx.startsWith("doc.") ? 3 : 2}" data-track-kind="graphics" data-width="${W}" data-height="${H}" style="z-index:${e.fx === "trans.iris" ? 9 : e.fx.startsWith("doc.") ? 7 : e.fx === "broll.cut" || e.fx.startsWith("ui.") || e.above ? 6 : e.fx === "screen.recording" ? 2 : 5}"></div>`).join("\n");
+const hosts = scenes.map((e) => `      <div id="${e.id}" data-composition-id="${e.id}" data-composition-src="compositions/${e.id}.html" data-start="${e.from}" data-duration="${r3(e.to - e.from)}" data-track-index="${e.fx === "trans.iris" ? 1 : e.fx.startsWith("doc.") ? 3 : 2}" data-track-kind="graphics" data-width="${W}" data-height="${H}" style="${e.dy ? `transform: translateY(${e.dy}px); ` : ""}z-index:${e.fx === "trans.iris" ? 9 : e.fx.startsWith("doc.") ? 7 : e.fx === "broll.cut" || e.fx.startsWith("ui.") || e.above ? 6 : e.fx === "screen.recording" ? 2 : 5}"></div>`).join("\n");
 
 const index = `<!doctype html>
 <html lang="en">
@@ -898,6 +911,7 @@ const index = `<!doctype html>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
     <!-- GENERATED by engine/build.mjs from ${sb.video_id}/storyboard.json. Edit the storyboard, not this file. -->
     <style>
+${FACE_CSS}
       * { margin: 0; padding: 0; box-sizing: border-box; }
       html, body { width: ${W}px; height: ${H}px; overflow: hidden; background: ${C.midnight_ink}; }
       #root { position: relative; width: ${W}px; height: ${H}px; overflow: hidden; }

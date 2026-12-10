@@ -540,6 +540,74 @@ const FX = {
     return [css, body, js];
   },
 
+  "collage.scene"(e, L, len) {
+    // After-Effects-style collage beat: coloured paper slabs wipe in, the still drifts (Ken Burns), a halftone/grain
+    // layer boils, and sticker words pop on cue with a stop-motion jitter. src: image in broll/, or none (paper stripes).
+    // stickers: [{text, num?, at, x ("c" = centre), y, size, bg, fg, rot, style: "box"|"stamp"}], "*w*" = accent colour.
+    const MUSTARD = "#F2B33D";
+    const colors = { crimson: C.crimson_rouge, cobalt: C.cobalt_night, cream: C.vintage_cream, ink: C.midnight_ink, mustard: MUSTARD, teal: "#2E8C8C" };
+    const col = (c, d) => colors[c] ?? c ?? d;
+    const kb = { s0: 1.06, s1: 1.16, x0: 0, x1: 0, y0: 0, y1: 0, r0: -1.2, r1: 0.6, ...(e.kb ?? {}) };
+    const slabs = (e.wipe ?? ["crimson", "mustard", "cobalt"]).map(col);
+    const stk = e.stickers ?? [];
+    const bgCss = e.src ? "" : `background: ${col(e.bg, C.cobalt_night)};`;
+    const css = `    #cs-wrap { position: absolute; inset: 0; overflow: hidden; ${bgCss} }
+    #cs-media { position: absolute; inset: 0; }
+    #cs-cam { position: absolute; inset: 0; }
+    #cs-img { position: absolute; inset: -40px; width: ${W + 80}px; height: ${H + 80}px; object-fit: cover; object-position: ${e.pos ?? "50% 50%"}; transform-origin: 50% ${e.origin_y ?? 45}%; }
+    #cs-paper { position: absolute; inset: -60px; background:
+        repeating-linear-gradient(-28deg, rgba(0,0,0,0) 0 150px, ${col(e.stripe ?? "crimson")}CC 150px 230px, rgba(0,0,0,0) 230px 420px, ${MUSTARD}B3 420px 460px, rgba(0,0,0,0) 460px 640px); }
+    #cs-dots { position: absolute; inset: -20px; background-image: radial-gradient(rgba(240,235,212,.22) 2.2px, transparent 2.6px); background-size: 22px 22px; mix-blend-mode: overlay; opacity: ${e.src ? 0.5 : 0.9}; }
+    #cs-grain { position: absolute; inset: -40px; opacity: .16; mix-blend-mode: multiply; background-image:
+        radial-gradient(rgba(0,0,0,.55) 1px, transparent 1.4px), radial-gradient(rgba(0,0,0,.4) 1px, transparent 1.6px);
+        background-size: 7px 9px, 11px 13px; }
+    #cs-vig { position: absolute; inset: 0; background: radial-gradient(120% 90% at 50% 45%, rgba(0,0,0,0) 55%, rgba(12,12,17,.55) 100%); }
+    .cs-slab { position: absolute; top: -300px; left: -200px; width: 1500px; height: 2600px; transform-origin: 50% 50%; }
+    .cs-st { position: absolute; font-family: ${FONT.display}; font-weight: 900; line-height: .95; letter-spacing: -0.01em;
+             padding: 14px 26px 10px; border-radius: 6px; white-space: nowrap; box-shadow: 0 0 0 6px ${C.vintage_cream}, 10px 14px 0 6px rgba(12,12,17,.45); }
+    .cs-st em { font-style: inherit; color: ${MUSTARD}; }
+    .cs-st .n { display: inline-block; min-width: 1.05em; margin-right: .28em; padding: 0 .12em; border-radius: 50%; text-align: center; background: ${C.vintage_cream}; color: ${C.crimson_rouge}; font-style: normal; }
+    .cs-stamp { position: absolute; font-family: ${FONT.display}; font-weight: 900; letter-spacing: .04em; color: ${C.crimson_rouge};
+             border: 9px solid ${C.crimson_rouge}; border-radius: 14px; padding: 6px 26px 2px; background: ${C.vintage_cream}E6; white-space: nowrap; }`;
+    // Uppercase in JS with the storyboard's locale (CSS uppercase turns Turkish i into I, not İ).
+    const em = (t) => esc(sb.lang ? t.toLocaleUpperCase(sb.lang) : t.toUpperCase()).replace(/\*(.+?)\*/g, "<em>$1</em>");
+    const stHtml = stk.map((s, i) => {
+      const pos = `${s.x === "c" ? "left: 540px;" : `left: ${s.x ?? 120}px;`} top: ${s.y ?? 400}px; font-size: ${s.size ?? 110}px;`;
+      if (s.style === "stamp") return `<div class="cs-stamp" id="cs-s${i}" style="${pos}">${em(s.text)}</div>`;
+      return `<div class="cs-st" id="cs-s${i}" style="${pos} background: ${col(s.bg, C.crimson_rouge)}; color: ${col(s.fg, C.vintage_cream)};">${s.num != null ? `<span class="n">${esc(s.num)}</span>` : ""}${em(s.text)}</div>`;
+    }).join("\n      ");
+    const media = e.src ? `<img id="cs-img" src="assets/broll/${e.src}" alt="">` : `<div id="cs-paper"></div>`;
+    const body = `    <div id="cs-wrap" data-layout-allow-occlusion data-layout-allow-overflow>
+      <div id="cs-base" style="position:absolute;inset:0;opacity:0;background:${slabs.at(-1)}"></div>
+      <div id="cs-media"><div id="cs-cam">${media}<div id="cs-dots"></div><div id="cs-grain"></div><div id="cs-vig"></div></div></div>
+      ${stHtml}
+      ${slabs.map((c, i) => `<div class="cs-slab" id="cs-w${i}" style="background:${c}"></div>`).join("")}
+    </div>`;
+    // Wipe: slabs sweep diagonally across; the media is revealed behind the last slab's trailing edge.
+    let js = slabs.map((_, i) => `    tl.fromTo("#cs-w${i}", { x: -1700, rotation: -18 }, { x: 1700, rotation: -18, duration: 0.5, ease: "power3.inOut" }, ${r3(i * 0.07)});\n`).join("");
+    js += `    tl.fromTo("#cs-base", { opacity: 0 }, { opacity: 1, duration: 0.01 }, 0.26);\n`;
+    js += `    tl.fromTo("#cs-media", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.36, ease: "power3.inOut" }, ${r3(0.1 + slabs.length * 0.04)});\n`;
+    js += `    tl.fromTo("#cs-img, #cs-paper", { scale: ${kb.s0}, x: ${kb.x0}, y: ${kb.y0}, rotation: ${kb.r0} }, { scale: ${kb.s1}, x: ${kb.x1}, y: ${kb.y1}, rotation: ${kb.r1}, duration: ${r3(len)}, ease: "sine.inOut" }, 0);\n`;
+    // Grain/dots boil at 12 fps (stepped, deterministic).
+    let seed = 7 + e.id.length * 13;
+    const rnd = () => { seed = (seed * 9301 + 49297) % 233280; return seed / 233280; };
+    for (let t = 0; t < len; t += 1 / 12) js += `    tl.set("#cs-grain", { x: ${Math.round(rnd() * 30 - 15)}, y: ${Math.round(rnd() * 30 - 15)} }, ${r3(t)});\n`;
+    stk.forEach((s, i) => {
+      const t0 = Math.max(0.3, s.at != null ? L(s.at) : 0.35 + i * 0.25);
+      const rot = s.rot ?? (i % 2 ? 2.5 : -3);
+      const xp = s.x === "c" ? -50 : 0;
+      if (s.style === "stamp") {
+        js += `    tl.fromTo("#cs-s${i}", { opacity: 0, scale: 2.4, rotation: ${rot - 10}, xPercent: ${xp} }, { opacity: 1, scale: 1, rotation: ${rot}, xPercent: ${xp}, duration: 0.22, ease: "power4.in" }, ${r3(t0)});\n`;
+        js += `    tl.fromTo("#cs-cam", { x: 0, y: 0 }, { x: 10, y: -8, duration: 0.05, yoyo: true, repeat: 3, ease: "none" }, ${r3(t0 + 0.22)});\n`;
+      } else {
+        js += `    tl.fromTo("#cs-s${i}", { opacity: 0, scale: 0.2, rotation: ${rot - 14}, xPercent: ${xp} }, { opacity: 1, scale: 1, rotation: ${rot}, xPercent: ${xp}, duration: 0.34, ease: "back.out(2.4)" }, ${r3(t0)});\n`;
+      }
+      for (let t = t0 + 0.4; t < len; t += 1 / 8) js += `    tl.set("#cs-s${i}", { x: ${r3(rnd() * 4 - 2)}, y: ${r3(rnd() * 4 - 2)}, rotation: ${r3(rot + rnd() * 1.2 - 0.6)} }, ${r3(t)});\n`;
+    });
+    if (e.exit_wipe) js += slabs.map((_, i) => `    tl.fromTo("#cs-w${i}", { x: -1700 }, { x: 1700, duration: 0.45, ease: "power3.inOut", immediateRender: false }, ${r3(len - 0.5 + i * 0.05)});\n`).join("") + `    tl.set("#cs-base, #cs-media, .cs-st, .cs-stamp", { opacity: 0 }, ${r3(len - 0.28)});\n`;
+    return [css, body, js];
+  },
+
   "ui.toggle"(e, L, len) {
     // Illustrative settings screen (own design, marked as such): breadcrumb + one row whose switch turns on.
     const css = `    #ut-bg { position: absolute; inset: 0; background: radial-gradient(120% 80% at 50% 30%, ${C.cobalt_night} 0%, ${C.midnight_ink} 65%); }
@@ -901,7 +969,7 @@ const avatarTag = SEG.length
   : av.kind === "video"
   ? `<video id="avatar" class="clip" src="assets/avatar.webm" muted playsinline data-start="0" data-duration="${r3(Math.min(D, parseFloat(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", join(JOB, "assets", "avatar.webm")]).toString())))}" data-track-index="0" data-layout-allow-occlusion></video>`
   : `<img id="avatar" class="clip" src="assets/avatar.png" alt="" data-start="0" data-duration="${D}" data-track-index="0" data-layout-allow-occlusion />`;
-const hosts = scenes.map((e) => `      <div id="${e.id}" data-composition-id="${e.id}" data-composition-src="compositions/${e.id}.html" data-start="${e.from}" data-duration="${r3(e.to - e.from)}" data-track-index="${e.fx === "trans.iris" ? 1 : e.fx.startsWith("doc.") ? 3 : 2}" data-track-kind="graphics" data-width="${W}" data-height="${H}" style="${e.dy ? `transform: translateY(${e.dy}px); ` : ""}z-index:${e.fx === "trans.iris" ? 9 : e.fx.startsWith("doc.") ? 7 : e.fx === "broll.cut" || e.fx.startsWith("ui.") || e.above ? 6 : e.fx === "screen.recording" ? 2 : 5}"></div>`).join("\n");
+const hosts = scenes.map((e) => `      <div id="${e.id}" data-composition-id="${e.id}" data-composition-src="compositions/${e.id}.html" data-start="${e.from}" data-duration="${r3(e.to - e.from)}" data-track-index="${e.track ?? (e.fx === "trans.iris" ? 1 : e.fx.startsWith("doc.") ? 3 : 2)}" data-track-kind="graphics" data-width="${W}" data-height="${H}" style="${e.dy ? `transform: translateY(${e.dy}px); ` : ""}z-index:${e.fx === "trans.iris" ? 9 : e.fx.startsWith("doc.") ? 7 : e.fx === "broll.cut" || e.fx === "collage.scene" || e.fx.startsWith("ui.") || e.above ? 6 : e.fx === "screen.recording" ? 2 : 5}"></div>`).join("\n");
 
 const index = `<!doctype html>
 <html lang="en">

@@ -1,6 +1,6 @@
 # Devam notları: Claude for Manufacturing serisi (TR + EN)
 
-Yeni bir oturum bu dosyayı okuyup kaldığı yerden devam eder. Son güncelleme: 2026-12-10, Ep03 TR'den sonra.
+Yeni bir oturum bu dosyayı okuyup kaldığı yerden devam eder. Son güncelleme: 2026-12-10, Ep04 TR'den sonra.
 
 ## Sevim'in talepleri (kalıcı)
 - **Avatar:** HeyGen'deki son siyah kazaklı görünüm "Sevim -- 12".
@@ -58,6 +58,29 @@ Yeni bir oturum bu dosyayı okuyup kaldığı yerden devam eder. Son güncelleme
 - **Timeline kelime numaraları** (hook 6 kelimeyse): 0–5 hook, 6–53 hazır intro, 54+ gövde, sonra CTA.
 - **Ep03 örneği:** `03-custom-connector/build-tr/make_storyboard.py`. Yeni bölüme bunu kopyalayıp sahneleri değiştirerek başla.
 
+## Viral hook tekniği (Ep04'ten itibaren her bölümde)
+Sevim'in isteği: Kahveyi kar deliğine dökme videosu gibi "tatmin edici fiziksel süreç" hook'u, ardından konuşma.
+- **0–6 sn (sadece ses + gerçekçi görsel):**
+  - Gündelik/atölye malzemesi ile şaşırtıcı bir süreç: renkli reçine bir kalıba dökülür.
+  - 0. karede thumbnail sorusu (`static` sticker) zaten ekranda.
+  - Söylenen her kaynak için bir etiket zıplar (PDF çizim, Excel…).
+- **Sonuç anı (~3 sn):** Sürecin çıktısı (blok), içinde bir "kusur" (2 boşluk) ve damga "2 EKSİK BİLGİ".
+- **Yüz:** Soru ("Eksiği ne zaman fark ediyorsunuz?"), ardından hazır intro, gövde ve CTA.
+- **Motor:** `collage.scene`'de
+  - `instant:true`: wipe yok, ilk kare tam.
+  - `clean:true`: fotoğrafta halftone yok.
+  - sticker `static:true`: 0. karede görünür.
+  - `src` artık `.mp4` de olabilir: AI klip gelince jpg yerine koy.
+- **Görsel:** Higgsfield `gpt_image_2_6` fotogerçekçi istem ("Photorealistic vertical macro shot, satisfying ASMR video aesthetic…").
+- **AI video:**
+  - Ep04 panosunda (https://higgsfield.ai/canvas/5b60c040-2952-428a-9318-e16818639872) kling-v2-5-turbo ve seedance_pro_fast düğümleri hazır.
+  - Fiyat önizlemesi hata verdi; Sevim onay vermeden çalıştırılmadı.
+- **Fikir havuzu, sonraki bölümler için:**
+  - Data Consolidate: 5 renkli sıvı tek bardakta birleşir.
+  - Kalite: kruvasanı kumpasla ölç, NCR yaz.
+  - Breakdown: makineden rapora domino.
+  - Custom Connector: buzdaki veriyi sıcak suyla çıkar.
+
 ## Üretim adımları (TR bölümü)
 1. **Metin:** `NN-slug/script.tr.md`. Gövdede adı geçen skill'in gerçek işlevi kullanılır (skill açıklaması); abartı yok, insan onayı vurgulanır.
 2. **TTS, iki kez** (`POST https://api.heygen.com/v3/models/audio/tts`, `with_timestamps:true`, `language:"tr"`):
@@ -87,8 +110,9 @@ Yeni bir oturum bu dosyayı okuyup kaldığı yerden devam eder. Son güncelleme
 | 01 Onboarding | ✅ (eski görünüm) | ✅ eski format |
 | 02 Data Consolidate | ✅ Sevim -- 12, v4 | ✅ eski format |
 | 03 Custom Connector | ✅ **v5 kolaj** (67.5 sn) | ✅ eski format |
-| 04 Customer Inquiry Intake | ⏳ sıradaki | ✅ eski format |
-| 05 Quote Build | ⏳ | ✅ eski format |
+| 04 Customer Inquiry Intake | ✅ **v5 + viral hook** (77 sn) | ✅ eski format |
+
+| 05 Quote Build | ⏳ sıradaki | ✅ eski format |
 | 06 NCR Write-up | ⏳ | ✅ eski format |
 | 07–17 | ⏳ (metinler hazır) | ⏳ (metinler hazır) |
 
@@ -97,4 +121,5 @@ Yeni bir oturum bu dosyayı okuyup kaldığı yerden devam eder. Son güncelleme
 ## Bilinen notlar
 - "Nereden başlanır" ekran kaydı İngilizce arayüzden.
 - Intro sesi ücretsiz Turbo ile, gövde ücretli Voice 1 ile seslendirildi; hafif tını farkı olabilir.
+- Ep04 harcaması: HeyGen yaklaşık $0.10 (2 TTS + 7.4 sn avatar); Higgsfield 17.5 kredi (10 görsel).
 - Ep03 harcaması: HeyGen yaklaşık $0.06; Higgsfield 17.5 kredi. HeyGen bakiyesi yaklaşık $4.79.

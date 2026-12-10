@@ -5,7 +5,14 @@ Departman: Satış ve teklif · Skill: `customer-inquiry-intake`
 ## Thumbnail yazısı (başın üstünde)
 **Teklif talebindeki eksikleri kim yakalıyor?**
 
-## HeyGen için okunacak metin
+## v5 + viral hook (Ep04 TR'de kullanılan son metin)
+- **Hook, sadece ses, reçine dökme görseli üstünde:** "PDF çizim, kırk satırlık Excel, telefon fotoğrafı, dördüncü maildeki şart. Hepsi tek bir kalıba dökülüyor. Ama iki yerde boşluk var."
+- **Yüz:** "Teklif talebindeki eksiği ne zaman fark ediyorsunuz?"
+- **[INTRO]**
+- **Gövde (TTS):** "Dördüncü beceri: Customer Inquiry Intake. Talep hangi şekilde gelirse gelsin okur: çizim paketi, Excel listesi, portal çıktısı, hatta işaretli bir çizimin fotoğrafı. Ölçüleri, adetleri ve tarihleri tek bir forma toplar; her alanın hangi dosyanın hangi sayfasından geldiğini gösterir. Hiç yazılmamış bilgiyi, iki farklı şekilde yazılmış bilgiden ayrı raporlar. Müşteriye sormadan önce, tezgâhlarınızın bu işi yapıp yapamayacağını kontrol eder. Soruları gönderilmeye hazır yazar. Sonunda bir ön karar sunar: teklif verilir mi, ve hangi cevapsız soru bu kararı değiştirir. Müşteriye ne gideceğine yine siz karar verirsiniz."
+- **CTA (yüz):** "Bu beceri işinize yarar mı? Yorumlara SKILL yazın, size DM'den göndereyim."
+
+## İlk taslak: HeyGen için okunacak metin
 > Müşterinin teklif talebinde eksik bilgi varsa, bunu ne zaman fark ediyorsunuz?
 >
 > [INTRO]  ← okuma; buraya hazır intro + "nereden başlanır" eklenecek

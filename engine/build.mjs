@@ -557,8 +557,8 @@ const FX = {
     #cs-img { position: absolute; inset: -40px; width: ${W + 80}px; height: ${H + 80}px; object-fit: cover; object-position: ${e.pos ?? "50% 50%"}; transform-origin: 50% ${e.origin_y ?? 45}%; }
     #cs-paper { position: absolute; inset: -60px; background:
         repeating-linear-gradient(-28deg, rgba(0,0,0,0) 0 150px, ${col(e.stripe ?? "crimson")}CC 150px 230px, rgba(0,0,0,0) 230px 420px, ${MUSTARD}B3 420px 460px, rgba(0,0,0,0) 460px 640px); }
-    #cs-dots { position: absolute; inset: -20px; background-image: radial-gradient(rgba(240,235,212,.22) 2.2px, transparent 2.6px); background-size: 22px 22px; mix-blend-mode: overlay; opacity: ${e.src ? 0.5 : 0.9}; }
-    #cs-grain { position: absolute; inset: -40px; opacity: .16; mix-blend-mode: multiply; background-image:
+    #cs-dots { position: absolute; inset: -20px; background-image: radial-gradient(rgba(240,235,212,.22) 2.2px, transparent 2.6px); background-size: 22px 22px; mix-blend-mode: overlay; opacity: ${e.clean ? 0 : e.src ? 0.5 : 0.9}; }
+    #cs-grain { position: absolute; inset: -40px; opacity: ${e.clean ? 0.07 : 0.16}; mix-blend-mode: multiply; background-image:
         radial-gradient(rgba(0,0,0,.55) 1px, transparent 1.4px), radial-gradient(rgba(0,0,0,.4) 1px, transparent 1.6px);
         background-size: 7px 9px, 11px 13px; }
     #cs-vig { position: absolute; inset: 0; background: radial-gradient(120% 90% at 50% 45%, rgba(0,0,0,0) 55%, rgba(12,12,17,.55) 100%); }
@@ -576,7 +576,11 @@ const FX = {
       if (s.style === "stamp") return `<div class="cs-stamp" id="cs-s${i}" style="${pos}">${em(s.text)}</div>`;
       return `<div class="cs-st" id="cs-s${i}" style="${pos} background: ${col(s.bg, C.crimson_rouge)}; color: ${col(s.fg, C.vintage_cream)};">${s.num != null ? `<span class="n">${esc(s.num)}</span>` : ""}${em(s.text)}</div>`;
     }).join("\n      ");
-    const media = e.src ? `<img id="cs-img" src="assets/broll/${e.src}" alt="">` : `<div id="cs-paper"></div>`;
+    // src may be a still or a video clip (e.g. an AI "satisfying" hook shot); video plays muted under the voice.
+    const isVid = e.src && /\.(mp4|webm|mov)$/i.test(e.src);
+    const media = !e.src ? `<div id="cs-paper"></div>` : isVid
+      ? `<video id="cs-img" class="clip" src="assets/broll/${e.src}" muted playsinline data-start="0" data-duration="${len}" data-playback-rate="${e.rate ?? 1}"></video>`
+      : `<img id="cs-img" src="assets/broll/${e.src}" alt="">`;
     const body = `    <div id="cs-wrap" data-layout-allow-occlusion data-layout-allow-overflow>
       <div id="cs-base" style="position:absolute;inset:0;opacity:0;background:${e.src ? slabs.at(-1) : col(e.bg, C.cobalt_night)}"></div>
       <div id="cs-media"><div id="cs-cam">${media}<div id="cs-dots"></div><div id="cs-grain"></div><div id="cs-vig"></div></div></div>
@@ -584,19 +588,25 @@ const FX = {
       ${slabs.map((c, i) => `<div class="cs-slab" id="cs-w${i}" style="background:${c}"></div>`).join("")}
     </div>`;
     // Wipe: slabs sweep diagonally across; the media is revealed behind the last slab's trailing edge.
-    let js = slabs.map((_, i) => `    tl.fromTo("#cs-w${i}", { x: -1700, rotation: -18 }, { x: 1700, rotation: -18, duration: 0.5, ease: "power3.inOut" }, ${r3(i * 0.07)});\n`).join("");
-    js += `    tl.fromTo("#cs-base", { opacity: 0 }, { opacity: 1, duration: 0.01 }, 0.26);\n`;
-    js += `    tl.fromTo("#cs-media", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.36, ease: "power3.inOut" }, ${r3(0.1 + slabs.length * 0.04)});\n`;
+    // instant: first shot of the video — no wipe in, the frame is complete at t=0 (thumbnail).
+    let js = e.instant ? `    tl.set(".cs-slab", { x: -1700, rotation: -18 }, 0);\n    tl.set("#cs-base", { opacity: 1 }, 0);\n`
+      : slabs.map((_, i) => `    tl.fromTo("#cs-w${i}", { x: -1700, rotation: -18 }, { x: 1700, rotation: -18, duration: 0.5, ease: "power3.inOut" }, ${r3(i * 0.07)});\n`).join("")
+        + `    tl.fromTo("#cs-base", { opacity: 0 }, { opacity: 1, duration: 0.01 }, 0.26);\n`
+        + `    tl.fromTo("#cs-media", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.36, ease: "power3.inOut" }, ${r3(0.1 + slabs.length * 0.04)});\n`;
     js += `    tl.fromTo("#cs-img, #cs-paper", { scale: ${kb.s0}, x: ${kb.x0}, y: ${kb.y0}, rotation: ${kb.r0} }, { scale: ${kb.s1}, x: ${kb.x1}, y: ${kb.y1}, rotation: ${kb.r1}, duration: ${r3(len)}, ease: "sine.inOut" }, 0);\n`;
     // Grain/dots boil at 12 fps (stepped, deterministic).
     let seed = 7 + e.id.length * 13;
     const rnd = () => { seed = (seed * 9301 + 49297) % 233280; return seed / 233280; };
     for (let t = 0; t < len; t += 1 / 12) js += `    tl.set("#cs-grain", { x: ${Math.round(rnd() * 30 - 15)}, y: ${Math.round(rnd() * 30 - 15)} }, ${r3(t)});\n`;
     stk.forEach((s, i) => {
-      const t0 = Math.max(0.3, s.at != null ? L(s.at) : 0.35 + i * 0.25);
+      const t0 = s.static ? 0 : Math.max(e.instant ? 0.05 : 0.3, s.at != null ? L(s.at) : 0.35 + i * 0.25);
       const rot = s.rot ?? (i % 2 ? 2.5 : -3);
       const xp = s.x === "c" ? -50 : 0;
-      if (s.style === "stamp") {
+      if (s.static) {
+        // On screen from frame 0 (thumbnail text); optional out time.
+        js += `    tl.set("#cs-s${i}", { opacity: 1, scale: 1, rotation: ${rot}, xPercent: ${xp} }, 0);\n`;
+        if (s.out != null) js += `    tl.to("#cs-s${i}", { opacity: 0, scale: 0.6, duration: 0.2, ease: "power2.in" }, ${r3(L(s.out))});\n`;
+      } else if (s.style === "stamp") {
         js += `    tl.fromTo("#cs-s${i}", { opacity: 0, scale: 2.4, rotation: ${rot - 10}, xPercent: ${xp} }, { opacity: 1, scale: 1, rotation: ${rot}, xPercent: ${xp}, duration: 0.22, ease: "power4.in" }, ${r3(t0)});\n`;
         js += `    tl.fromTo("#cs-cam", { x: 0, y: 0 }, { x: 10, y: -8, duration: 0.05, yoyo: true, repeat: 3, ease: "none" }, ${r3(t0 + 0.22)});\n`;
       } else {

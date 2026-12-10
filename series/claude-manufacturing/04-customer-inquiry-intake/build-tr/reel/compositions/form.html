@@ -1,0 +1,456 @@
+<template>
+  <style>
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-ext-400-normal.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-400-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 400;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-ext-400-italic.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 400;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-400-italic.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-ext-500-normal.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-500-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 500;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-ext-500-italic.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 500;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-500-italic.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-ext-600-normal.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-600-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 600;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-ext-600-italic.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 600;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-600-italic.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-ext-700-normal.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-700-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 700;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-ext-700-italic.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 700;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-700-italic.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 800;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-ext-800-normal.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 800;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-800-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 800;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-ext-800-italic.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 800;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-800-italic.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 900;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-ext-900-normal.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 900;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-900-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 900;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-ext-900-italic.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 900;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-900-italic.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+    #root { position: absolute; inset: 0; pointer-events: none; font-family: 'Barlow Condensed', sans-serif; color: #F0EBD4; }
+    #cs-wrap { position: absolute; inset: 0; overflow: hidden;  }
+    #cs-media { position: absolute; inset: 0; }
+    #cs-cam { position: absolute; inset: 0; }
+    #cs-img { position: absolute; inset: -40px; width: 1160px; height: 2000px; object-fit: cover; object-position: 50% 50%; transform-origin: 50% 45%; }
+    #cs-paper { position: absolute; inset: -60px; background:
+        repeating-linear-gradient(-28deg, rgba(0,0,0,0) 0 150px, #C41E3ACC 150px 230px, rgba(0,0,0,0) 230px 420px, #F2B33DB3 420px 460px, rgba(0,0,0,0) 460px 640px); }
+    #cs-dots { position: absolute; inset: -20px; background-image: radial-gradient(rgba(240,235,212,.22) 2.2px, transparent 2.6px); background-size: 22px 22px; mix-blend-mode: overlay; opacity: 0.5; }
+    #cs-grain { position: absolute; inset: -40px; opacity: 0.16; mix-blend-mode: multiply; background-image:
+        radial-gradient(rgba(0,0,0,.55) 1px, transparent 1.4px), radial-gradient(rgba(0,0,0,.4) 1px, transparent 1.6px);
+        background-size: 7px 9px, 11px 13px; }
+    #cs-vig { position: absolute; inset: 0; background: radial-gradient(120% 90% at 50% 45%, rgba(0,0,0,0) 55%, rgba(12,12,17,.55) 100%); }
+    .cs-slab { position: absolute; top: -300px; left: -200px; width: 1500px; height: 2600px; transform-origin: 50% 50%; }
+    .cs-st { position: absolute; font-family: 'Barlow Condensed', sans-serif; font-style: italic; font-weight: 900; line-height: .95; letter-spacing: -0.01em;
+             padding: 14px 26px 10px; border-radius: 6px; white-space: nowrap; box-shadow: 0 0 0 6px #F0EBD4, 10px 14px 0 6px rgba(12,12,17,.45); }
+    .cs-st em { font-style: inherit; color: #F2B33D; }
+    .cs-st .n { display: inline-block; min-width: 1.05em; margin-right: .28em; padding: 0 .12em; border-radius: 50%; text-align: center; background: #F0EBD4; color: #C41E3A; font-style: normal; }
+    .cs-stamp { position: absolute; font-family: 'Barlow Condensed', sans-serif; font-style: italic; font-weight: 900; letter-spacing: .04em; color: #C41E3A;
+             border: 9px solid #C41E3A; border-radius: 14px; padding: 6px 26px 2px; background: #F0EBD4E6; white-space: nowrap; }
+  </style>
+  <div id="root" data-composition-id="form" data-width="1080" data-height="1920">
+    <div id="cs-wrap" data-layout-allow-occlusion data-layout-allow-overflow>
+      <div id="cs-base" style="position:absolute;inset:0;opacity:0;background:#C41E3A"></div>
+      <div id="cs-media"><div id="cs-cam"><img id="cs-img" src="assets/broll/trace.jpg" alt=""><div id="cs-dots"></div><div id="cs-grain"></div><div id="cs-vig"></div></div></div>
+      <div class="cs-st" id="cs-s0" style="left: 540px; top: 200px; font-size: 76px; background: #C41E3A; color: #F0EBD4;">ÖLÇÜ · ADET · TARİH</div>
+      <div class="cs-st" id="cs-s1" style="left: 540px; top: 1180px; font-size: 130px; background: #0D0E44; color: #F0EBD4;"><em>TEK</em> FORM</div>
+      <div class="cs-stamp" id="cs-s2" style="left: 540px; top: 1420px; font-size: 80px;">DOSYA + SAYFA NO</div>
+      <div class="cs-slab" id="cs-w0" style="background:#0D0E44"></div><div class="cs-slab" id="cs-w1" style="background:#F0EBD4"></div><div class="cs-slab" id="cs-w2" style="background:#C41E3A"></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#cs-w0", { x: -1700, rotation: -18 }, { x: 1700, rotation: -18, duration: 0.5, ease: "power3.inOut" }, 0);
+    tl.fromTo("#cs-w1", { x: -1700, rotation: -18 }, { x: 1700, rotation: -18, duration: 0.5, ease: "power3.inOut" }, 0.07);
+    tl.fromTo("#cs-w2", { x: -1700, rotation: -18 }, { x: 1700, rotation: -18, duration: 0.5, ease: "power3.inOut" }, 0.14);
+    tl.fromTo("#cs-base", { opacity: 0 }, { opacity: 1, duration: 0.01 }, 0.26);
+    tl.fromTo("#cs-media", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.36, ease: "power3.inOut" }, 0.22);
+    tl.fromTo("#cs-img, #cs-paper", { scale: 1.06, x: 0, y: 0, rotation: -1.2 }, { scale: 1.16, x: 0, y: 0, rotation: 0.6, duration: 7.753, ease: "sine.inOut" }, 0);
+    tl.set("#cs-grain", { x: 2, y: -14 }, 0);
+    tl.set("#cs-grain", { x: -1, y: -2 }, 0.083);
+    tl.set("#cs-grain", { x: 4, y: 9 }, 0.167);
+    tl.set("#cs-grain", { x: 3, y: 6 }, 0.25);
+    tl.set("#cs-grain", { x: -4, y: -1 }, 0.333);
+    tl.set("#cs-grain", { x: 4, y: 3 }, 0.417);
+    tl.set("#cs-grain", { x: 0, y: 10 }, 0.5);
+    tl.set("#cs-grain", { x: 12, y: -13 }, 0.583);
+    tl.set("#cs-grain", { x: 6, y: 6 }, 0.667);
+    tl.set("#cs-grain", { x: 3, y: 6 }, 0.75);
+    tl.set("#cs-grain", { x: -3, y: 1 }, 0.833);
+    tl.set("#cs-grain", { x: -8, y: -1 }, 0.917);
+    tl.set("#cs-grain", { x: -7, y: 6 }, 1);
+    tl.set("#cs-grain", { x: -7, y: -8 }, 1.083);
+    tl.set("#cs-grain", { x: 1, y: -8 }, 1.167);
+    tl.set("#cs-grain", { x: 10, y: -11 }, 1.25);
+    tl.set("#cs-grain", { x: 8, y: -1 }, 1.333);
+    tl.set("#cs-grain", { x: 12, y: -6 }, 1.417);
+    tl.set("#cs-grain", { x: 2, y: -6 }, 1.5);
+    tl.set("#cs-grain", { x: -7, y: 3 }, 1.583);
+    tl.set("#cs-grain", { x: 7, y: -14 }, 1.667);
+    tl.set("#cs-grain", { x: 12, y: 3 }, 1.75);
+    tl.set("#cs-grain", { x: -13, y: 12 }, 1.833);
+    tl.set("#cs-grain", { x: -5, y: 8 }, 1.917);
+    tl.set("#cs-grain", { x: -13, y: -5 }, 2);
+    tl.set("#cs-grain", { x: 2, y: 9 }, 2.083);
+    tl.set("#cs-grain", { x: -14, y: 10 }, 2.167);
+    tl.set("#cs-grain", { x: -1, y: 10 }, 2.25);
+    tl.set("#cs-grain", { x: -14, y: 1 }, 2.333);
+    tl.set("#cs-grain", { x: -10, y: 1 }, 2.417);
+    tl.set("#cs-grain", { x: -3, y: -2 }, 2.5);
+    tl.set("#cs-grain", { x: 10, y: 0 }, 2.583);
+    tl.set("#cs-grain", { x: -13, y: -7 }, 2.667);
+    tl.set("#cs-grain", { x: -8, y: -1 }, 2.75);
+    tl.set("#cs-grain", { x: -7, y: -14 }, 2.833);
+    tl.set("#cs-grain", { x: -13, y: -7 }, 2.917);
+    tl.set("#cs-grain", { x: -7, y: -7 }, 3);
+    tl.set("#cs-grain", { x: 6, y: -3 }, 3.083);
+    tl.set("#cs-grain", { x: 0, y: 14 }, 3.167);
+    tl.set("#cs-grain", { x: 11, y: -10 }, 3.25);
+    tl.set("#cs-grain", { x: -1, y: -15 }, 3.333);
+    tl.set("#cs-grain", { x: 6, y: 4 }, 3.417);
+    tl.set("#cs-grain", { x: -6, y: 0 }, 3.5);
+    tl.set("#cs-grain", { x: 12, y: -10 }, 3.583);
+    tl.set("#cs-grain", { x: -15, y: 4 }, 3.667);
+    tl.set("#cs-grain", { x: 15, y: 4 }, 3.75);
+    tl.set("#cs-grain", { x: -6, y: -9 }, 3.833);
+    tl.set("#cs-grain", { x: 8, y: -6 }, 3.917);
+    tl.set("#cs-grain", { x: -9, y: 10 }, 4);
+    tl.set("#cs-grain", { x: -14, y: -2 }, 4.083);
+    tl.set("#cs-grain", { x: -7, y: 13 }, 4.167);
+    tl.set("#cs-grain", { x: -6, y: -1 }, 4.25);
+    tl.set("#cs-grain", { x: -2, y: -8 }, 4.333);
+    tl.set("#cs-grain", { x: 11, y: 13 }, 4.417);
+    tl.set("#cs-grain", { x: 4, y: 12 }, 4.5);
+    tl.set("#cs-grain", { x: 10, y: 12 }, 4.583);
+    tl.set("#cs-grain", { x: 13, y: 1 }, 4.667);
+    tl.set("#cs-grain", { x: -1, y: -3 }, 4.75);
+    tl.set("#cs-grain", { x: 1, y: 9 }, 4.833);
+    tl.set("#cs-grain", { x: 7, y: -10 }, 4.917);
+    tl.set("#cs-grain", { x: -8, y: -4 }, 5);
+    tl.set("#cs-grain", { x: 12, y: -9 }, 5.083);
+    tl.set("#cs-grain", { x: 5, y: -12 }, 5.167);
+    tl.set("#cs-grain", { x: -10, y: -13 }, 5.25);
+    tl.set("#cs-grain", { x: -7, y: 1 }, 5.333);
+    tl.set("#cs-grain", { x: -14, y: 7 }, 5.417);
+    tl.set("#cs-grain", { x: 5, y: 12 }, 5.5);
+    tl.set("#cs-grain", { x: 13, y: -14 }, 5.583);
+    tl.set("#cs-grain", { x: -11, y: -6 }, 5.667);
+    tl.set("#cs-grain", { x: -13, y: -10 }, 5.75);
+    tl.set("#cs-grain", { x: -7, y: -12 }, 5.833);
+    tl.set("#cs-grain", { x: -4, y: -8 }, 5.917);
+    tl.set("#cs-grain", { x: 4, y: -10 }, 6);
+    tl.set("#cs-grain", { x: 3, y: -13 }, 6.083);
+    tl.set("#cs-grain", { x: -14, y: 9 }, 6.167);
+    tl.set("#cs-grain", { x: 8, y: -6 }, 6.25);
+    tl.set("#cs-grain", { x: -7, y: -8 }, 6.333);
+    tl.set("#cs-grain", { x: -1, y: -4 }, 6.417);
+    tl.set("#cs-grain", { x: 9, y: 11 }, 6.5);
+    tl.set("#cs-grain", { x: 2, y: 13 }, 6.583);
+    tl.set("#cs-grain", { x: 14, y: -7 }, 6.667);
+    tl.set("#cs-grain", { x: -14, y: -9 }, 6.75);
+    tl.set("#cs-grain", { x: 11, y: 0 }, 6.833);
+    tl.set("#cs-grain", { x: 13, y: 9 }, 6.917);
+    tl.set("#cs-grain", { x: 9, y: 4 }, 7);
+    tl.set("#cs-grain", { x: 0, y: -6 }, 7.083);
+    tl.set("#cs-grain", { x: 5, y: -5 }, 7.167);
+    tl.set("#cs-grain", { x: -1, y: 0 }, 7.25);
+    tl.set("#cs-grain", { x: 8, y: 5 }, 7.333);
+    tl.set("#cs-grain", { x: 0, y: -9 }, 7.417);
+    tl.set("#cs-grain", { x: -5, y: -11 }, 7.5);
+    tl.set("#cs-grain", { x: -14, y: 12 }, 7.583);
+    tl.set("#cs-grain", { x: 8, y: 7 }, 7.667);
+    tl.set("#cs-grain", { x: 7, y: 11 }, 7.75);
+    tl.fromTo("#cs-s0", { opacity: 0, scale: 0.2, rotation: -16, xPercent: -50 }, { opacity: 1, scale: 1, rotation: -2, xPercent: -50, duration: 0.34, ease: "back.out(2.4)" }, 0.3);
+    tl.set("#cs-s0", { x: 0.565, y: -0.709, rotation: -1.614 }, 0.7);
+    tl.set("#cs-s0", { x: -1.087, y: -1.846, rotation: -2.545 }, 0.825);
+    tl.set("#cs-s0", { x: 1.585, y: -0.77, rotation: -1.445 }, 0.95);
+    tl.set("#cs-s0", { x: -1.753, y: 0.186, rotation: -1.415 }, 1.075);
+    tl.set("#cs-s0", { x: -1.433, y: -1.312, rotation: -1.954 }, 1.2);
+    tl.set("#cs-s0", { x: 0.211, y: 0.403, rotation: -2.563 }, 1.325);
+    tl.set("#cs-s0", { x: 0.845, y: -1.003, rotation: -1.541 }, 1.45);
+    tl.set("#cs-s0", { x: -1.863, y: 0.138, rotation: -1.988 }, 1.575);
+    tl.set("#cs-s0", { x: 1.753, y: 1.492, rotation: -2.205 }, 1.7);
+    tl.set("#cs-s0", { x: 1.36, y: 0.725, rotation: -1.692 }, 1.825);
+    tl.set("#cs-s0", { x: -1.375, y: -0.495, rotation: -2.348 }, 1.95);
+    tl.set("#cs-s0", { x: -0.787, y: -0.503, rotation: -2.473 }, 2.075);
+    tl.set("#cs-s0", { x: 0.792, y: -1.63, rotation: -1.568 }, 2.2);
+    tl.set("#cs-s0", { x: 1.028, y: 1.788, rotation: -1.532 }, 2.325);
+    tl.set("#cs-s0", { x: 1.589, y: -0.58, rotation: -1.866 }, 2.45);
+    tl.set("#cs-s0", { x: 0.14, y: 0.931, rotation: -2.069 }, 2.575);
+    tl.set("#cs-s0", { x: -1.651, y: -0.012, rotation: -1.642 }, 2.7);
+    tl.set("#cs-s0", { x: 1.882, y: -1.741, rotation: -2.484 }, 2.825);
+    tl.set("#cs-s0", { x: 0.405, y: 1.409, rotation: -1.695 }, 2.95);
+    tl.set("#cs-s0", { x: -0.414, y: -0.895, rotation: -2.376 }, 3.075);
+    tl.set("#cs-s0", { x: 1.091, y: 1.015, rotation: -1.626 }, 3.2);
+    tl.set("#cs-s0", { x: -1.413, y: 0.803, rotation: -2.546 }, 3.325);
+    tl.set("#cs-s0", { x: 1.74, y: 0.139, rotation: -2.235 }, 3.45);
+    tl.set("#cs-s0", { x: 0.217, y: 0.687, rotation: -2.594 }, 3.575);
+    tl.set("#cs-s0", { x: -0.315, y: 0.115, rotation: -1.922 }, 3.7);
+    tl.set("#cs-s0", { x: 1.81, y: 0.089, rotation: -2.12 }, 3.825);
+    tl.set("#cs-s0", { x: 0.26, y: -1.724, rotation: -1.487 }, 3.95);
+    tl.set("#cs-s0", { x: 0.7, y: 0.343, rotation: -1.923 }, 4.075);
+    tl.set("#cs-s0", { x: 0.798, y: -0.044, rotation: -1.729 }, 4.2);
+    tl.set("#cs-s0", { x: -1.781, y: -1.218, rotation: -1.605 }, 4.325);
+    tl.set("#cs-s0", { x: -1.368, y: -1.513, rotation: -2.249 }, 4.45);
+    tl.set("#cs-s0", { x: -0.298, y: 0.739, rotation: -1.964 }, 4.575);
+    tl.set("#cs-s0", { x: -0.905, y: -0.796, rotation: -1.447 }, 4.7);
+    tl.set("#cs-s0", { x: -1.52, y: -0.451, rotation: -1.4 }, 4.825);
+    tl.set("#cs-s0", { x: -0.478, y: -0.561, rotation: -2.523 }, 4.95);
+    tl.set("#cs-s0", { x: -0.112, y: 0.543, rotation: -1.915 }, 5.075);
+    tl.set("#cs-s0", { x: 1.245, y: 0.526, rotation: -1.476 }, 5.2);
+    tl.set("#cs-s0", { x: 1.259, y: 1.056, rotation: -1.907 }, 5.325);
+    tl.set("#cs-s0", { x: 1.598, y: -0.201, rotation: -1.508 }, 5.45);
+    tl.set("#cs-s0", { x: -0.073, y: -1.579, rotation: -2.177 }, 5.575);
+    tl.set("#cs-s0", { x: 1.913, y: -1.41, rotation: -2.217 }, 5.7);
+    tl.set("#cs-s0", { x: 1.224, y: 1.971, rotation: -2.325 }, 5.825);
+    tl.set("#cs-s0", { x: -0.475, y: -1.768, rotation: -2.004 }, 5.95);
+    tl.set("#cs-s0", { x: -1.516, y: 1.04, rotation: -1.951 }, 6.075);
+    tl.set("#cs-s0", { x: -0.234, y: 0.06, rotation: -1.668 }, 6.2);
+    tl.set("#cs-s0", { x: 1.04, y: 0.96, rotation: -1.855 }, 6.325);
+    tl.set("#cs-s0", { x: -0.029, y: 1.407, rotation: -2.011 }, 6.45);
+    tl.set("#cs-s0", { x: -1.774, y: -0.934, rotation: -1.636 }, 6.575);
+    tl.set("#cs-s0", { x: 1.472, y: -0.395, rotation: -1.431 }, 6.7);
+    tl.set("#cs-s0", { x: -0.625, y: 0.69, rotation: -2.095 }, 6.825);
+    tl.set("#cs-s0", { x: 1.602, y: -0.012, rotation: -1.929 }, 6.95);
+    tl.set("#cs-s0", { x: 1.82, y: -0.834, rotation: -1.632 }, 7.075);
+    tl.set("#cs-s0", { x: 1.695, y: -0.11, rotation: -1.904 }, 7.2);
+    tl.set("#cs-s0", { x: -1.105, y: -0.173, rotation: -2.246 }, 7.325);
+    tl.set("#cs-s0", { x: -0.915, y: 0.644, rotation: -2.158 }, 7.45);
+    tl.set("#cs-s0", { x: -0.068, y: 0.007, rotation: -2.339 }, 7.575);
+    tl.set("#cs-s0", { x: -0.896, y: -0.417, rotation: -2.289 }, 7.7);
+    tl.fromTo("#cs-s1", { opacity: 0, scale: 0.2, rotation: -11, xPercent: -50 }, { opacity: 1, scale: 1, rotation: 3, xPercent: -50, duration: 0.34, ease: "back.out(2.4)" }, 2.241);
+    tl.set("#cs-s1", { x: -1.734, y: 1.039, rotation: 3.491 }, 2.641);
+    tl.set("#cs-s1", { x: -0.914, y: -1.959, rotation: 3.102 }, 2.766);
+    tl.set("#cs-s1", { x: -0.77, y: 0.255, rotation: 3.243 }, 2.891);
+    tl.set("#cs-s1", { x: 0.365, y: 1.35, rotation: 3.215 }, 3.016);
+    tl.set("#cs-s1", { x: 0.157, y: -1.009, rotation: 3.517 }, 3.141);
+    tl.set("#cs-s1", { x: 0.273, y: -1.156, rotation: 3.45 }, 3.266);
+    tl.set("#cs-s1", { x: -1.62, y: -1.422, rotation: 3.514 }, 3.391);
+    tl.set("#cs-s1", { x: 0.144, y: -0.142, rotation: 3.008 }, 3.516);
+    tl.set("#cs-s1", { x: -0.768, y: 0.35, rotation: 2.433 }, 3.641);
+    tl.set("#cs-s1", { x: 1.311, y: 1.722, rotation: 3.488 }, 3.766);
+    tl.set("#cs-s1", { x: 0.048, y: 1.641, rotation: 3.074 }, 3.891);
+    tl.set("#cs-s1", { x: 1.108, y: 1.773, rotation: 2.89 }, 4.016);
+    tl.set("#cs-s1", { x: -1.84, y: -0.216, rotation: 3.437 }, 4.141);
+    tl.set("#cs-s1", { x: 0.868, y: 1.341, rotation: 2.814 }, 4.266);
+    tl.set("#cs-s1", { x: -1.099, y: 0.112, rotation: 2.722 }, 4.391);
+    tl.set("#cs-s1", { x: 1.925, y: 1.762, rotation: 2.461 }, 4.516);
+    tl.set("#cs-s1", { x: -0.394, y: -0.042, rotation: 2.53 }, 4.641);
+    tl.set("#cs-s1", { x: 1.611, y: 0.367, rotation: 3.43 }, 4.766);
+    tl.set("#cs-s1", { x: 1.606, y: 0.656, rotation: 3.26 }, 4.891);
+    tl.set("#cs-s1", { x: 1.259, y: -1.508, rotation: 2.52 }, 5.016);
+    tl.set("#cs-s1", { x: -1.763, y: -0.46, rotation: 2.912 }, 5.141);
+    tl.set("#cs-s1", { x: -1.795, y: 1.468, rotation: 2.534 }, 5.266);
+    tl.set("#cs-s1", { x: -1.17, y: 1.942, rotation: 3.086 }, 5.391);
+    tl.set("#cs-s1", { x: 1.779, y: -1.371, rotation: 2.669 }, 5.516);
+    tl.set("#cs-s1", { x: 0.72, y: 1.195, rotation: 2.983 }, 5.641);
+    tl.set("#cs-s1", { x: 1.317, y: -0.692, rotation: 3.327 }, 5.766);
+    tl.set("#cs-s1", { x: 1.239, y: -1.366, rotation: 3.001 }, 5.891);
+    tl.set("#cs-s1", { x: -1.849, y: 0.84, rotation: 2.507 }, 6.016);
+    tl.set("#cs-s1", { x: 1.721, y: -0.408, rotation: 3.542 }, 6.141);
+    tl.set("#cs-s1", { x: 1.615, y: 0.557, rotation: 3.009 }, 6.266);
+    tl.set("#cs-s1", { x: -0.501, y: 1.401, rotation: 2.605 }, 6.391);
+    tl.set("#cs-s1", { x: 1.041, y: -0.208, rotation: 2.833 }, 6.516);
+    tl.set("#cs-s1", { x: -0.092, y: 1.396, rotation: 2.991 }, 6.641);
+    tl.set("#cs-s1", { x: 1.764, y: -0.121, rotation: 3.579 }, 6.766);
+    tl.set("#cs-s1", { x: 0.279, y: 0.909, rotation: 2.698 }, 6.891);
+    tl.set("#cs-s1", { x: 1.117, y: -1.848, rotation: 3.248 }, 7.016);
+    tl.set("#cs-s1", { x: 1.946, y: 1.274, rotation: 3.328 }, 7.141);
+    tl.set("#cs-s1", { x: 0.433, y: -0.058, rotation: 3.439 }, 7.266);
+    tl.set("#cs-s1", { x: -1.757, y: -0.176, rotation: 2.88 }, 7.391);
+    tl.set("#cs-s1", { x: 1.044, y: -1.415, rotation: 3.352 }, 7.516);
+    tl.set("#cs-s1", { x: -1.497, y: 1.893, rotation: 2.955 }, 7.641);
+    tl.fromTo("#cs-s2", { opacity: 0, scale: 2.4, rotation: -14, xPercent: -50 }, { opacity: 1, scale: 1, rotation: -4, xPercent: -50, duration: 0.22, ease: "power4.in" }, 4.587);
+    tl.fromTo("#cs-cam", { x: 0, y: 0 }, { x: 10, y: -8, duration: 0.05, yoyo: true, repeat: 3, ease: "none" }, 4.807);
+    tl.set("#cs-s2", { x: 0.286, y: -0.587, rotation: -3.612 }, 4.987);
+    tl.set("#cs-s2", { x: 0.059, y: 0.813, rotation: -4.249 }, 5.112);
+    tl.set("#cs-s2", { x: -0.51, y: -0.241, rotation: -4.255 }, 5.237);
+    tl.set("#cs-s2", { x: 0.245, y: 1.919, rotation: -4.33 }, 5.362);
+    tl.set("#cs-s2", { x: -0.009, y: 0.958, rotation: -3.975 }, 5.487);
+    tl.set("#cs-s2", { x: 0.394, y: -1.457, rotation: -3.889 }, 5.612);
+    tl.set("#cs-s2", { x: -0.879, y: 0.341, rotation: -3.573 }, 5.737);
+    tl.set("#cs-s2", { x: 1.839, y: 0.019, rotation: -3.726 }, 5.862);
+    tl.set("#cs-s2", { x: -1.785, y: -0.757, rotation: -3.848 }, 5.987);
+    tl.set("#cs-s2", { x: 1.914, y: -0.32, rotation: -3.441 }, 6.112);
+    tl.set("#cs-s2", { x: -1.396, y: -1.003, rotation: -4.402 }, 6.237);
+    tl.set("#cs-s2", { x: 1.952, y: -1.14, rotation: -3.833 }, 6.362);
+    tl.set("#cs-s2", { x: 1.623, y: 0.936, rotation: -3.633 }, 6.487);
+    tl.set("#cs-s2", { x: -0.714, y: -1.109, rotation: -4.503 }, 6.612);
+    tl.set("#cs-s2", { x: 0.606, y: -1.607, rotation: -3.542 }, 6.737);
+    tl.set("#cs-s2", { x: -0.75, y: 1.108, rotation: -3.851 }, 6.862);
+    tl.set("#cs-s2", { x: 0.884, y: 0.703, rotation: -3.729 }, 6.987);
+    tl.set("#cs-s2", { x: -0.824, y: -1.156, rotation: -3.877 }, 7.112);
+    tl.set("#cs-s2", { x: -0.208, y: 1.197, rotation: -3.794 }, 7.237);
+    tl.set("#cs-s2", { x: 0.399, y: 1.431, rotation: -4.18 }, 7.362);
+    tl.set("#cs-s2", { x: -1.337, y: 1.21, rotation: -4.536 }, 7.487);
+    tl.set("#cs-s2", { x: 0.252, y: -1.797, rotation: -4.361 }, 7.612);
+    tl.set("#cs-s2", { x: -1.169, y: -1.925, rotation: -4.356 }, 7.737);
+
+    window.__timelines["form"] = tl;
+  </script>
+</template>

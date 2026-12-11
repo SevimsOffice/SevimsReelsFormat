@@ -11,7 +11,7 @@ Yeni bir oturum bu dosyayı okuyup kaldığı yerden devam eder. Son güncelleme
   - HeyGen avatar: `avatar_iii`, webm (şeffaf arka plan), yaklaşık $0.60/dk.
   - Ses: TTS. Ücretsiz Turbo kotası (3 üretim) bitti; artık `heygen-voice-1` kullanılıyor (yaklaşık 1 sent).
   - Higgsfield görsel: `gpt_image_2_6`, medium, 2k, 9:16. Görsel başına 1.75 kredi. Varsayılan model 7 kredi; kullanma.
-  - Higgsfield video (Seedance) klip başına yaklaşık 35 kredi. Sevim onay vermeden üretme.
+  - Higgsfield video: hook klipleri için **onaylı** (2026-12-11, Ep07'den itibaren, bkz. "Hareketli hook"). En ucuz çalışan video modelini kullan; fiyatı `canvas_run confirm=false` ile al ve bölüm başına harcamayı notlara yaz. Hook dışında video üretme.
 - **Yüz sadece hook ve CTA'da.** Konuşma ama yüz olmayan kısımlar (intro sonrası, gövde) sadece sesle yapılır; avatar kredisi harcanmaz.
 - **Görseller:**
   - Tekrar etmesin. Sadece Sevim'in verdiği fabrika fotoğraflarını koyma.
@@ -72,9 +72,12 @@ Sevim'in isteği: Kahveyi kar deliğine dökme videosu gibi "tatmin edici fiziks
   - sticker `static:true`: 0. karede görünür.
   - `src` artık `.mp4` de olabilir: AI klip gelince jpg yerine koy.
 - **Görsel:** Higgsfield `gpt_image_2_6` fotogerçekçi istem ("Photorealistic vertical macro shot, satisfying ASMR video aesthetic…").
-- **AI video:**
-  - Ep04 panosunda (https://higgsfield.ai/canvas/5b60c040-2952-428a-9318-e16818639872) kling-v2-5-turbo ve seedance_pro_fast düğümleri hazır.
-  - Fiyat önizlemesi hata verdi; Sevim onay vermeden çalıştırılmadı.
+- **Hareketli hook (Sevim'in kalıcı isteği, 2026-12-11: "Videoları bundan sonra hareketli hook yap"):**
+  - Ep07'den itibaren her bölümün hook sahneleri **hareketli AI video klip** olur; durağan fotoğraf + Ken Burns artık yok.
+  - Akış: önce `gpt_image_2_6` fotogerçekçi başlangıç karesi → aynı panoda image-to-video düğümü (başlangıç karesi bağlı) → mp4'ü indir, 1080x1920'ye kırp → `collage.scene` `src` olarak ver (motor video destekliyor; `instant`/`clean`/`static` sticker'lar aynen çalışır).
+  - Klip süresi hook sesine yetmeli (~5 sn'lik 2 klip ≈ 10 sn hook). Gerekirse klip hızını `data-playback-rate` ile ayarla veya son kareyi dondur.
+  - Ses klipten alınmaz (sessiz); hook sesi TTS'ten gelir.
+  - Video modelleri: kling-v2-5-turbo girişi `input_images` (start_image değil); seedance_pro_fast. Ep04'te fiyat önizlemesi 422 verdi; olursa başka ucuz model dene veya `generate_video` + `estimate_video_cost` kullan.
 - **Yapılan hook'lar:**
   - Ep04: reçine kalıba dökülür, blokta 2 boşluk = 2 eksik bilgi.
   - Ep05: kavanoza katman katman renkli kum dökülür; katmanlar malzeme/makine/hazırlık/kâr, etiketler = kaynak. Board: https://higgsfield.ai/canvas/fbe77b26-3797-4220-b4d1-3354a733708d

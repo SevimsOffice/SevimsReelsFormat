@@ -1,0 +1,362 @@
+<template>
+  <style>
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-ext-400-normal.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-400-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 400;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-ext-400-italic.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 400;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-400-italic.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-ext-500-normal.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-500-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 500;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-ext-500-italic.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 500;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-500-italic.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-ext-600-normal.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-600-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 600;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-ext-600-italic.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 600;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-600-italic.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-ext-700-normal.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-700-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 700;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-ext-700-italic.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 700;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-700-italic.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 800;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-ext-800-normal.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 800;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-800-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 800;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-ext-800-italic.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 800;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-800-italic.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 900;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-ext-900-normal.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 900;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-900-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 900;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-ext-900-italic.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 900;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-900-italic.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+    #root { position: absolute; inset: 0; pointer-events: none; font-family: 'Barlow Condensed', sans-serif; color: #F0EBD4; }
+    .cap { position: absolute; left: 120px; width: 768px; text-align: center; font-family: 'Barlow Condensed', sans-serif; font-style: italic; font-size: 58px; line-height: 1.25; overflow: visible; }
+    .cap .w { display: inline-block; padding: 0 10px; margin: 0 1px; border-radius: 6px; }
+  </style>
+  <div id="root" data-composition-id="captions" data-width="1080" data-height="1920">
+    <div id="cap0" class="cap clip" data-start="39.81" data-duration="1.237" style="top:1560px"><span id="cap0-w0" class="w">Uygunsuzluk</span><span id="cap0-w1" class="w">raporunu</span><span id="cap0-w2" class="w">dört</span></div>
+    <div id="cap1" class="cap clip" data-start="41.047" data-duration="0.958" style="top:1560px"><span id="cap1-w0" class="w">soruyla</span><span id="cap1-w1" class="w">yazar</span></div>
+    <div id="cap2" class="cap clip" data-start="42.029" data-duration="1.152" style="top:1560px"><span id="cap2-w0" class="w">Ne</span><span id="cap2-w1" class="w">bulundu</span><span id="cap2-w2" class="w">ölçüyle</span></div>
+    <div id="cap3" class="cap clip" data-start="43.181" data-duration="1.194" style="top:1560px"><span id="cap3-w0" class="w">delik</span><span id="cap3-w1" class="w">büyük</span><span id="cap3-w2" class="w">değil</span></div>
+    <div id="cap4" class="cap clip" data-start="44.375" data-duration="0.64" style="top:1560px"><span id="cap4-w0" class="w">delik</span><span id="cap4-w1" class="w">on</span><span id="cap4-w2" class="w">iki</span></div>
+    <div id="cap5" class="cap clip" data-start="45.015" data-duration="1" style="top:1560px"><span id="cap5-w0" class="w">virgül</span><span id="cap5-w1" class="w">on</span><span id="cap5-w2" class="w">bir</span></div>
+    <div id="cap6" class="cap clip" data-start="46.184" data-duration="1.067" style="top:1560px"><span id="cap6-w0" class="w">Hangi</span><span id="cap6-w1" class="w">gereksinim</span></div>
+    <div id="cap7" class="cap clip" data-start="47.251" data-duration="0.725" style="top:1560px"><span id="cap7-w0" class="w">çizim</span><span id="cap7-w1" class="w">ve</span><span id="cap7-w2" class="w">madde</span></div>
+    <div id="cap8" class="cap clip" data-start="47.976" data-duration="0.896" style="top:1560px"><span id="cap8-w0" class="w">numarasıyla</span></div>
+    <div id="cap9" class="cap clip" data-start="48.872" data-duration="1.494" style="top:1560px"><span id="cap9-w0" class="w">bulamıyorsa</span><span id="cap9-w1" class="w">uydurmaz</span></div>
+    <div id="cap10" class="cap clip" data-start="50.366" data-duration="1" style="top:1560px"><span id="cap10-w0" class="w">işaretler</span></div>
+    <div id="cap11" class="cap clip" data-start="51.39" data-duration="1.237" style="top:1560px"><span id="cap11-w0" class="w">Kaç</span><span id="cap11-w1" class="w">parça</span><span id="cap11-w2" class="w">şüpheli</span></div>
+    <div id="cap12" class="cap clip" data-start="52.627" data-duration="0.555" style="top:1560px"><span id="cap12-w0" class="w">ve</span><span id="cap12-w1" class="w">neden</span><span id="cap12-w2" class="w">bu</span></div>
+    <div id="cap13" class="cap clip" data-start="53.182" data-duration="0.658" style="top:1560px"><span id="cap13-w0" class="w">kapsam</span></div>
+    <div id="cap14" class="cap clip" data-start="53.907" data-duration="1.109" style="top:1560px"><span id="cap14-w0" class="w">Ve</span><span id="cap14-w1" class="w">parçalar</span><span id="cap14-w2" class="w">nerede</span></div>
+    <div id="cap15" class="cap clip" data-start="55.016" data-duration="0.982" style="top:1560px"><span id="cap15-w0" class="w">tezgâhta</span></div>
+    <div id="cap16" class="cap clip" data-start="55.998" data-duration="0.725" style="top:1560px"><span id="cap16-w0" class="w">depoda</span></div>
+    <div id="cap17" class="cap clip" data-start="56.723" data-duration="0.939" style="top:1560px"><span id="cap17-w0" class="w">sevkiyatta</span></div>
+    <div id="cap18" class="cap clip" data-start="57.662" data-duration="1.128" style="top:1560px"><span id="cap18-w0" class="w">hatta</span><span id="cap18-w1" class="w">müşteride</span></div>
+    <div id="cap19" class="cap clip" data-start="59.003" data-duration="1.365" style="top:1560px"><span id="cap19-w0" class="w">Raporu</span><span id="cap19-w1" class="w">yazarken</span><span id="cap19-w2" class="w">geçmiş</span></div>
+    <div id="cap20" class="cap clip" data-start="60.368" data-duration="1.067" style="top:1560px"><span id="cap20-w0" class="w">NCR'ları</span><span id="cap20-w1" class="w">tarar</span></div>
+    <div id="cap21" class="cap clip" data-start="61.435" data-duration="1.024" style="top:1560px"><span id="cap21-w0" class="w">ve</span><span id="cap21-w1" class="w">önceki</span><span id="cap21-w2" class="w">düzeltmenin</span></div>
+    <div id="cap22" class="cap clip" data-start="62.459" data-duration="1.512" style="top:1560px"><span id="cap22-w0" class="w">tutup</span><span id="cap22-w1" class="w">tutmadığını</span><span id="cap22-w2" class="w">söyler</span></div>
+    <div id="cap23" class="cap clip" data-start="64.251" data-duration="1.835" style="top:1560px"><span id="cap23-w0" class="w">Parçalar</span><span id="cap23-w1" class="w">müşteriye</span><span id="cap23-w2" class="w">gittiyse</span></div>
+    <div id="cap24" class="cap clip" data-start="66.086" data-duration="1.365" style="top:1560px"><span id="cap24-w0" class="w">bildirim</span><span id="cap24-w1" class="w">taslağını</span><span id="cap24-w2" class="w">süresine</span></div>
+    <div id="cap25" class="cap clip" data-start="67.451" data-duration="0.957" style="top:1560px"><span id="cap25-w0" class="w">göre</span><span id="cap25-w1" class="w">hazırlar</span></div>
+    <div id="cap26" class="cap clip" data-start="68.714" data-duration="1.109" style="top:1560px"><span id="cap26-w0" class="w">Kararı</span><span id="cap26-w1" class="w">ve</span><span id="cap26-w2" class="w">imzayı</span></div>
+    <div id="cap27" class="cap clip" data-start="69.823" data-duration="1.11" style="top:1560px"><span id="cap27-w0" class="w">yine</span><span id="cap27-w1" class="w">kalite</span><span id="cap27-w2" class="w">mühendisi</span></div>
+    <div id="cap28" class="cap clip" data-start="70.933" data-duration="0.83" style="top:1560px"><span id="cap28-w0" class="w">verir</span></div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#cap0", { opacity: 0 }, { opacity: 1, duration: 0.08 }, 39.81);
+    tl.fromTo("#cap0-w0", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 39.87);
+    tl.fromTo("#cap0-w1", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 40.467);
+    tl.fromTo("#cap0-w2", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 40.851);
+    tl.to("#cap0", { opacity: 0, duration: 0.08 }, 40.967);
+    tl.fromTo("#cap1", { opacity: 0 }, { opacity: 1, duration: 0.08 }, 41.047);
+    tl.fromTo("#cap1-w0", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 41.107);
+    tl.fromTo("#cap1-w1", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 41.491);
+    tl.to("#cap1", { opacity: 0, duration: 0.08 }, 41.925);
+    tl.fromTo("#cap2", { opacity: 0 }, { opacity: 1, duration: 0.08 }, 42.029);
+    tl.fromTo("#cap2-w0", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 42.089);
+    tl.fromTo("#cap2-w1", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 42.259);
+    tl.fromTo("#cap2-w2", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 42.643);
+    tl.to("#cap2", { opacity: 0, duration: 0.08 }, 43.101);
+    tl.fromTo("#cap3", { opacity: 0 }, { opacity: 1, duration: 0.08 }, 43.181);
+    tl.fromTo("#cap3-w0", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 43.241);
+    tl.fromTo("#cap3-w1", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 43.582);
+    tl.fromTo("#cap3-w2", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 43.923);
+    tl.to("#cap3", { opacity: 0, duration: 0.08 }, 44.295);
+    tl.fromTo("#cap4", { opacity: 0 }, { opacity: 1, duration: 0.08 }, 44.375);
+    tl.fromTo("#cap4-w0", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 44.435);
+    tl.fromTo("#cap4-w1", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 44.691);
+    tl.fromTo("#cap4-w2", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 44.862);
+    tl.to("#cap4", { opacity: 0, duration: 0.08 }, 44.935);
+    tl.fromTo("#cap5", { opacity: 0 }, { opacity: 1, duration: 0.08 }, 45.015);
+    tl.fromTo("#cap5-w0", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 45.075);
+    tl.fromTo("#cap5-w1", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 45.417);
+    tl.fromTo("#cap5-w2", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 45.587);
+    tl.to("#cap5", { opacity: 0, duration: 0.08 }, 45.935);
+    tl.fromTo("#cap6", { opacity: 0 }, { opacity: 1, duration: 0.08 }, 46.184);
+    tl.fromTo("#cap6-w0", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 46.244);
+    tl.fromTo("#cap6-w1", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 46.628);
+    tl.to("#cap6", { opacity: 0, duration: 0.08 }, 47.171);
+    tl.fromTo("#cap7", { opacity: 0 }, { opacity: 1, duration: 0.08 }, 47.251);
+    tl.fromTo("#cap7-w0", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 47.311);
+    tl.fromTo("#cap7-w1", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 47.61);
+    tl.fromTo("#cap7-w2", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 47.78);
+    tl.to("#cap7", { opacity: 0, duration: 0.08 }, 47.896);
+    tl.fromTo("#cap8", { opacity: 0 }, { opacity: 1, duration: 0.08 }, 47.976);
+    tl.fromTo("#cap8-w0", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 48.036);
+    tl.to("#cap8", { opacity: 0, duration: 0.08 }, 48.792);
+    tl.fromTo("#cap9", { opacity: 0 }, { opacity: 1, duration: 0.08 }, 48.872);
+    tl.fromTo("#cap9-w0", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 48.932);
+    tl.fromTo("#cap9-w1", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 49.658);
+    tl.to("#cap9", { opacity: 0, duration: 0.08 }, 50.286);
+    tl.fromTo("#cap10", { opacity: 0 }, { opacity: 1, duration: 0.08 }, 50.366);
+    tl.fromTo("#cap10-w0", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 50.426);
+    tl.to("#cap10", { opacity: 0, duration: 0.08 }, 51.286);
+    tl.fromTo("#cap11", { opacity: 0 }, { opacity: 1, duration: 0.08 }, 51.39);
+    tl.fromTo("#cap11-w0", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 51.45);
+    tl.fromTo("#cap11-w1", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 51.706);
+    tl.fromTo("#cap11-w2", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 52.047);
+    tl.to("#cap11", { opacity: 0, duration: 0.08 }, 52.547);
+    tl.fromTo("#cap12", { opacity: 0 }, { opacity: 1, duration: 0.08 }, 52.627);
+    tl.fromTo("#cap12-w0", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 52.687);
+    tl.fromTo("#cap12-w1", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 52.815);
+    tl.fromTo("#cap12-w2", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 53.114);
+    tl.to("#cap12", { opacity: 0, duration: 0.08 }, 53.102);
+    tl.fromTo("#cap13", { opacity: 0 }, { opacity: 1, duration: 0.08 }, 53.182);
+    tl.fromTo("#cap13-w0", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 53.242);
+    tl.to("#cap13", { opacity: 0, duration: 0.08 }, 53.76);
+    tl.fromTo("#cap14", { opacity: 0 }, { opacity: 1, duration: 0.08 }, 53.907);
+    tl.fromTo("#cap14-w0", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 53.967);
+    tl.fromTo("#cap14-w1", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 54.095);
+    tl.fromTo("#cap14-w2", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 54.564);
+    tl.to("#cap14", { opacity: 0, duration: 0.08 }, 54.936);
+    tl.fromTo("#cap15", { opacity: 0 }, { opacity: 1, duration: 0.08 }, 55.016);
+    tl.fromTo("#cap15-w0", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 55.076);
+    tl.to("#cap15", { opacity: 0, duration: 0.08 }, 55.918);
+    tl.fromTo("#cap16", { opacity: 0 }, { opacity: 1, duration: 0.08 }, 55.998);
+    tl.fromTo("#cap16-w0", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 56.058);
+    tl.to("#cap16", { opacity: 0, duration: 0.08 }, 56.643);
+    tl.fromTo("#cap17", { opacity: 0 }, { opacity: 1, duration: 0.08 }, 56.723);
+    tl.fromTo("#cap17-w0", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 56.783);
+    tl.to("#cap17", { opacity: 0, duration: 0.08 }, 57.582);
+    tl.fromTo("#cap18", { opacity: 0 }, { opacity: 1, duration: 0.08 }, 57.662);
+    tl.fromTo("#cap18-w0", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 57.722);
+    tl.fromTo("#cap18-w1", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 58.063);
+    tl.to("#cap18", { opacity: 0, duration: 0.08 }, 58.71);
+    tl.fromTo("#cap19", { opacity: 0 }, { opacity: 1, duration: 0.08 }, 59.003);
+    tl.fromTo("#cap19-w0", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 59.063);
+    tl.fromTo("#cap19-w1", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 59.447);
+    tl.fromTo("#cap19-w2", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 60.044);
+    tl.to("#cap19", { opacity: 0, duration: 0.08 }, 60.288);
+    tl.fromTo("#cap20", { opacity: 0 }, { opacity: 1, duration: 0.08 }, 60.368);
+    tl.fromTo("#cap20-w0", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 60.428);
+    tl.fromTo("#cap20-w1", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 61.068);
+    tl.to("#cap20", { opacity: 0, duration: 0.08 }, 61.355);
+    tl.fromTo("#cap21", { opacity: 0 }, { opacity: 1, duration: 0.08 }, 61.435);
+    tl.fromTo("#cap21-w0", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 61.495);
+    tl.fromTo("#cap21-w1", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 61.666);
+    tl.fromTo("#cap21-w2", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 62.007);
+    tl.to("#cap21", { opacity: 0, duration: 0.08 }, 62.379);
+    tl.fromTo("#cap22", { opacity: 0 }, { opacity: 1, duration: 0.08 }, 62.459);
+    tl.fromTo("#cap22-w0", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 62.519);
+    tl.fromTo("#cap22-w1", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 62.818);
+    tl.fromTo("#cap22-w2", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 63.372);
+    tl.to("#cap22", { opacity: 0, duration: 0.08 }, 63.891);
+    tl.fromTo("#cap23", { opacity: 0 }, { opacity: 1, duration: 0.08 }, 64.251);
+    tl.fromTo("#cap23-w0", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 64.311);
+    tl.fromTo("#cap23-w1", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 64.823);
+    tl.fromTo("#cap23-w2", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 65.292);
+    tl.to("#cap23", { opacity: 0, duration: 0.08 }, 66.006);
+    tl.fromTo("#cap24", { opacity: 0 }, { opacity: 1, duration: 0.08 }, 66.086);
+    tl.fromTo("#cap24-w0", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 66.146);
+    tl.fromTo("#cap24-w1", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 66.53);
+    tl.fromTo("#cap24-w2", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 67.127);
+    tl.to("#cap24", { opacity: 0, duration: 0.08 }, 67.371);
+    tl.fromTo("#cap25", { opacity: 0 }, { opacity: 1, duration: 0.08 }, 67.451);
+    tl.fromTo("#cap25-w0", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 67.511);
+    tl.fromTo("#cap25-w1", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 67.724);
+    tl.to("#cap25", { opacity: 0, duration: 0.08 }, 68.328);
+    tl.fromTo("#cap26", { opacity: 0 }, { opacity: 1, duration: 0.08 }, 68.714);
+    tl.fromTo("#cap26-w0", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 68.774);
+    tl.fromTo("#cap26-w1", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 69.201);
+    tl.fromTo("#cap26-w2", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 69.371);
+    tl.to("#cap26", { opacity: 0, duration: 0.08 }, 69.743);
+    tl.fromTo("#cap27", { opacity: 0 }, { opacity: 1, duration: 0.08 }, 69.823);
+    tl.fromTo("#cap27-w0", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 69.883);
+    tl.fromTo("#cap27-w1", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 70.182);
+    tl.fromTo("#cap27-w2", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 70.523);
+    tl.to("#cap27", { opacity: 0, duration: 0.08 }, 70.853);
+    tl.fromTo("#cap28", { opacity: 0 }, { opacity: 1, duration: 0.08 }, 70.933);
+    tl.fromTo("#cap28-w0", { color: "#9A9AA2", backgroundColor: "rgba(26,27,34,0)" }, { color: "#F0EBD4", backgroundColor: "rgba(26,27,34,0.92)", duration: 0.06 }, 70.993);
+    tl.to("#cap28", { opacity: 0, duration: 0.08 }, 71.683);
+
+    window.__timelines["captions"] = tl;
+  </script>
+</template>

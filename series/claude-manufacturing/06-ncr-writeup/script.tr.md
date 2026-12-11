@@ -3,9 +3,16 @@
 Departman: Kalite · Skill: `ncr-writeup`
 
 ## Thumbnail yazısı (başın üstünde)
-**NCR yazmak saatinizi mi alıyor?**
+**NCR yazmak saatler mi sürüyor?**
 
-## HeyGen için okunacak metin
+## v5 + viral hook (Ep06 TR'de kullanılan son metin)
+- **Hook, sadece ses, kruvasan kumpasla ölçülürken:** "Kruvasan. Nominal on iki santim, tolerans artı eksi iki milim. Ölçülen: on iki virgül dört. Uygunsuz. Aynı tepsiden yirmi tane daha var; bir kısmı çoktan rafta."
+- **Yüz:** "Uygunsuzluk raporunu yazmak kaç saatinizi alıyor?"
+- **[INTRO]**
+- **Gövde (TTS):** "Altıncı beceri: NCR Write-up. Uygunsuzluk raporunu dört soruyla yazar. Ne bulundu: ölçüyle; delik büyük değil, delik on iki virgül on bir. Hangi gereksinim: çizim ve madde numarasıyla; bulamıyorsa uydurmaz, işaretler. Kaç parça şüpheli, ve neden bu kapsam. Ve parçalar nerede: tezgâhta, depoda, sevkiyatta, hatta müşteride. Raporu yazarken geçmiş NCR'ları tarar ve önceki düzeltmenin tutup tutmadığını söyler. Parçalar müşteriye gittiyse, bildirim taslağını süresine göre hazırlar. Kararı ve imzayı yine kalite mühendisi verir."
+- **CTA (yüz):** "Bu beceri işinize yarar mı? Yorumlara SKILL yazın, size DM'den göndereyim."
+
+## İlk taslak: HeyGen için okunacak metin
 > Parça kalite kontrolden geçmedi. Raporu yazmak kaç saatinizi alıyor?
 >
 > [INTRO]  ← okuma; buraya hazır intro + "nereden başlanır" eklenecek

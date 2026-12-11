@@ -1,6 +1,6 @@
 # Devam notları: Claude for Manufacturing serisi (TR + EN)
 
-Yeni bir oturum bu dosyayı okuyup kaldığı yerden devam eder. Son güncelleme: 2026-12-10, Ep05 TR'den sonra.
+Yeni bir oturum bu dosyayı okuyup kaldığı yerden devam eder. Son güncelleme: 2026-12-11, Ep06 TR'den sonra.
 
 ## Sevim'in talepleri (kalıcı)
 - **Avatar:** HeyGen'deki son siyah kazaklı görünüm "Sevim -- 12".
@@ -78,9 +78,9 @@ Sevim'in isteği: Kahveyi kar deliğine dökme videosu gibi "tatmin edici fiziks
 - **Yapılan hook'lar:**
   - Ep04: reçine kalıba dökülür, blokta 2 boşluk = 2 eksik bilgi.
   - Ep05: kavanoza katman katman renkli kum dökülür; katmanlar malzeme/makine/hazırlık/kâr, etiketler = kaynak. Board: https://higgsfield.ai/canvas/fbe77b26-3797-4220-b4d1-3354a733708d
+  - Ep06: kruvasan kumpasla ölçülür (nominal 120 ±2, ölçülen 124 → UYGUNSUZ), sonra karantina şeritli tepsi ("20 adet daha, bir kısmı rafta"). Board: https://higgsfield.ai/canvas/86589e61-3208-4357-9f71-f71fe73bacb2
 - **Fikir havuzu, sonraki bölümler için:**
   - Data Consolidate: 5 renkli sıvı tek bardakta birleşir.
-  - Kalite: kruvasanı kumpasla ölç, NCR yaz.
   - Breakdown: makineden rapora domino.
   - Custom Connector: buzdaki veriyi sıcak suyla çıkar.
 
@@ -114,16 +114,17 @@ Sevim'in isteği: Kahveyi kar deliğine dökme videosu gibi "tatmin edici fiziks
 | 02 Data Consolidate | ✅ Sevim -- 12, v4 | ✅ eski format |
 | 03 Custom Connector | ✅ **v5 kolaj** (67.5 sn) | ✅ eski format |
 | 04 Customer Inquiry Intake | ✅ **v5 + viral hook** (77 sn) | ✅ eski format |
-
 | 05 Quote Build | ✅ **v5 + viral hook** (78 sn) | ✅ eski format |
-| 06 NCR Write-up | ⏳ sıradaki | ✅ eski format |
-| 07–17 | ⏳ (metinler hazır) | ⏳ (metinler hazır) |
+| 06 NCR Write-up | ✅ **v5 + viral hook** (76 sn) | ✅ eski format |
+| 07–17 | ⏳ 07 sıradaki (metinler hazır) | ⏳ (metinler hazır) |
 
 "Eski format" EN videoları v5 kolaj stilinde değil. Sevim isterse v5'e yeniden yapılır: Sevim -- 12, yeni Higgsfield görselleri, İngilizce TTS.
 
 ## Bilinen notlar
 - "Nereden başlanır" ekran kaydı İngilizce arayüzden.
 - Intro sesi ücretsiz Turbo ile, gövde ücretli Voice 1 ile seslendirildi; hafif tını farkı olabilir.
+- Ep06 harcaması: HeyGen yaklaşık $0.10; Higgsfield 17.5 kredi (9 görsel, 1'i tekrar çalıştırıldı).
+- Sticker notu: vurgu (`*...*`) rengi hardal; hardal zeminli sticker'da vurgulu kelime kaybolur. Vurgulu sticker'larda bg ink/cobalt/crimson kullan.
 - Ep05 harcaması: HeyGen yaklaşık $0.10; Higgsfield 17.5 kredi (10 görsel, 2'si tekrar çalıştırıldı).
 - Ep04 harcaması: HeyGen yaklaşık $0.10 (2 TTS + 7.4 sn avatar); Higgsfield 17.5 kredi (10 görsel).
 - Ep03 harcaması: HeyGen yaklaşık $0.06; Higgsfield 17.5 kredi. HeyGen bakiyesi yaklaşık $4.79.

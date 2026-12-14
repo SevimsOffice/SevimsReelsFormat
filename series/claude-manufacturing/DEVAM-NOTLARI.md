@@ -119,13 +119,20 @@ Sevim'in isteği: Kahveyi kar deliğine dökme videosu gibi "tatmin edici fiziks
 | 04 Customer Inquiry Intake | ✅ **v5 + viral hook** (77 sn) | ✅ eski format |
 | 05 Quote Build | ✅ **v5 + viral hook** (78 sn) | ✅ eski format |
 | 06 NCR Write-up | ✅ **v5 + viral hook** (76 sn) | ✅ eski format |
-| 07–17 | ⏳ 07 sıradaki (metinler hazır) | ⏳ (metinler hazır) |
+| 07 Root Cause & CAPA | 🟡 önizleme hazır (77.6 sn); hareketli hook klipleri bekleniyor | ✅ eski format |
+| 08–17 | ⏳ (metinler hazır) | ⏳ (metinler hazır) |
 
 "Eski format" EN videoları v5 kolaj stilinde değil. Sevim isterse v5'e yeniden yapılır: Sevim -- 12, yeni Higgsfield görselleri, İngilizce TTS.
 
 ## Bilinen notlar
 - "Nereden başlanır" ekran kaydı İngilizce arayüzden.
 - Intro sesi ücretsiz Turbo ile, gövde ücretli Voice 1 ile seslendirildi; hafif tını farkı olabilir.
+- **Ep07'yi bitirmek için (hareketli hook):**
+  - Pano: https://higgsfield.ai/canvas/c8d4a35a-7ff5-46a1-96c0-c420ab421298. Video düğümleri `kling2_6`, 5 sn, 9:16, 10 kredi/klip (giriş adı `input_images`, start_image değil): snip `c48b0fa4-9a73-472a-bab5-e752a343c7c4`, pull `536fa70f-b852-486b-ae89-079bd6851456`.
+  - 2026-12-13/14'te Higgsfield'da 9 görselden sonra tüm işler (görsel + video) art arda `failed` döndü; bakiye araçları boş yanıt verdi. Muhtemel neden kredi bitmesi; Sevim kontrol edecek.
+  - Klipler gelince: mp4'ü indir → `assets/broll/snip.mp4` (en az 4.7 sn) ve `pull.mp4` (en az 6.6 sn; gerekirse `setpts=1.35*PTS` + `tpad=stop_mode=clone`), 1080x1920 kırp, sessiz. `make_storyboard.py` mp4 varsa otomatik kullanır → build → render → finish → `ep07-root-cause-capa-tr.mp4`.
+  - Saatler ve kanıt terazisi görselleri üretilemedi; bu iki sahne görselsiz kağıt kolaj + sticker olarak yapıldı.
+- Ep07 harcaması: HeyGen yaklaşık $0.10; Higgsfield 15.75 kredi (9 görsel başarılı); başarısız işlerin ücretlenip ücretlenmediği bilinmiyor.
 - Ep06 harcaması: HeyGen yaklaşık $0.10; Higgsfield 17.5 kredi (9 görsel, 1'i tekrar çalıştırıldı).
 - Sticker notu: vurgu (`*...*`) rengi hardal; hardal zeminli sticker'da vurgulu kelime kaybolur. Vurgulu sticker'larda bg ink/cobalt/crimson kullan.
 - Ep05 harcaması: HeyGen yaklaşık $0.10; Higgsfield 17.5 kredi (10 görsel, 2'si tekrar çalıştırıldı).

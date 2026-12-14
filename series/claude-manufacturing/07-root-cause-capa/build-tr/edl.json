@@ -1,0 +1,1914 @@
+{
+ "video_id": "ep07-root-cause-capa-tr",
+ "duration": 77.58,
+ "fps": 30,
+ "camera": [
+  {
+   "type": "cut",
+   "at": 15.083,
+   "scale": 1.06
+  },
+  {
+   "type": "ease",
+   "at": 18.113,
+   "scale": 1,
+   "dur": 0.3
+  },
+  {
+   "type": "cut",
+   "at": 75.299,
+   "scale": 1.08
+  }
+ ],
+ "events": [
+  {
+   "id": "snip",
+   "fx": "collage.scene",
+   "from": 0,
+   "to": 4.674,
+   "track": 20,
+   "src": "snip.jpg",
+   "instant": true,
+   "clean": true,
+   "kb": {
+    "s0": 1,
+    "s1": 1.04,
+    "r0": 0,
+    "r1": 0
+   },
+   "stickers": [
+    {
+     "text": "Aynı hata",
+     "static": true,
+     "x": "c",
+     "y": 150,
+     "size": 96,
+     "bg": "ink"
+    },
+    {
+     "text": "neden *geri dönüyor?*",
+     "static": true,
+     "x": "c",
+     "y": 280,
+     "size": 92,
+     "bg": "crimson",
+     "rot": -2
+    },
+    {
+     "text": "Üstten kes",
+     "at": 1.323,
+     "x": 60,
+     "y": 1300,
+     "size": 72,
+     "bg": "cobalt",
+     "rot": -3
+    },
+    {
+     "text": "2 hafta sonra *geri*",
+     "at": 3.157,
+     "x": 60,
+     "y": 1450,
+     "size": 72,
+     "bg": "ink",
+     "rot": 2
+    }
+   ],
+   "sfx": [
+    [
+     "tick",
+     1.323
+    ],
+    [
+     "tick",
+     3.157
+    ]
+   ]
+  },
+  {
+   "id": "pull",
+   "fx": "collage.scene",
+   "from": 4.074,
+   "to": 10.599,
+   "track": 21,
+   "src": "pull.jpg",
+   "wipe": [
+    "mustard",
+    "cream",
+    "crimson"
+   ],
+   "clean": true,
+   "kb": {
+    "s0": 1,
+    "s1": 1.03,
+    "r0": 0,
+    "r1": 0
+   },
+   "stickers": [
+    {
+     "text": "Kökünden çek",
+     "at": 4.324,
+     "x": "c",
+     "y": 150,
+     "size": 90,
+     "bg": "ink"
+    },
+    {
+     "text": "bir daha *gelmez*",
+     "at": 5.547,
+     "x": "c",
+     "y": 280,
+     "size": 84,
+     "bg": "cobalt",
+     "rot": 2
+    },
+    {
+     "text": "Fabrikada: parçayı ayırırsınız",
+     "at": 6.656,
+     "x": "c",
+     "y": 1330,
+     "size": 60,
+     "bg": "ink",
+     "rot": -2
+    },
+    {
+     "text": "KÖK YERİNDE",
+     "style": "stamp",
+     "at": 9.685,
+     "x": "c",
+     "y": 1500,
+     "size": 110,
+     "rot": -5
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     4.074
+    ],
+    [
+     "tick",
+     4.324
+    ],
+    [
+     "tick",
+     5.547
+    ],
+    [
+     "tick",
+     6.656
+    ],
+    [
+     "stamp",
+     9.685
+    ]
+   ]
+  },
+  {
+   "id": "hook",
+   "fx": "title.hook",
+   "from": 10.599,
+   "to": 13.019,
+   "lines": [
+    "Aynı hata",
+    "kaç kez geri döndü?"
+   ],
+   "accent_word": "geri",
+   "sfx": [
+    [
+     "impact",
+     10.599
+    ]
+   ]
+  },
+  {
+   "id": "episode",
+   "fx": "badge.episode",
+   "from": 13.199,
+   "to": 18.313,
+   "kicker": "BÖLÜM 07/17",
+   "title": "Root Cause & CAPA",
+   "dept": "KALİTE",
+   "name": "Sevim",
+   "role": "Endüstri mühendisi · Yapay zekâ eğitmeni ve danışmanı",
+   "name_at": 14.187,
+   "sfx": [
+    [
+     "paper",
+     13.199
+    ],
+    [
+     "tick",
+     14.187
+    ]
+   ]
+  },
+  {
+   "id": "skills",
+   "fx": "collage.scene",
+   "from": 17.932,
+   "to": 22.793,
+   "track": 20,
+   "src": "merge.jpg",
+   "wipe": [
+    "cobalt",
+    "mustard",
+    "crimson"
+   ],
+   "stickers": [
+    {
+     "text": "CLAUDE FOR MANUFACTURING",
+     "at": 18.682,
+     "x": "c",
+     "y": 270,
+     "size": 60,
+     "bg": "ink"
+    },
+    {
+     "text": "*17* beceri",
+     "at": 20.161,
+     "x": "c",
+     "y": 1240,
+     "size": 150,
+     "bg": "crimson"
+    },
+    {
+     "text": "tek tek",
+     "at": 21.739,
+     "x": "c",
+     "y": 1440,
+     "size": 80,
+     "bg": "cobalt",
+     "rot": 3
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     17.932
+    ],
+    [
+     "tick",
+     18.682
+    ],
+    [
+     "tick",
+     20.161
+    ],
+    [
+     "tick",
+     21.739
+    ]
+   ]
+  },
+  {
+   "id": "screen",
+   "fx": "screen.recording",
+   "above": true,
+   "from": 22.734,
+   "to": 28.972,
+   "src": "screen-tr.mp4",
+   "rate": 0.85,
+   "tag": "NEREDEN BAŞLANIR",
+   "single_step": true,
+   "steps_top": 310,
+   "vid_top": 420,
+   "vid_h": 1500,
+   "steps": [
+    {
+     "text": "Sol menü › Özelleştir",
+     "at": 24.512
+    },
+    {
+     "text": "Eklentiler",
+     "at": 25.92
+    },
+    {
+     "text": "Claude for Manufacturing › Ekle",
+     "at": 27.243
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     22.734
+    ],
+    [
+     "tick",
+     24.512
+    ],
+    [
+     "tick",
+     25.92
+    ],
+    [
+     "tick",
+     27.243
+    ]
+   ]
+  },
+  {
+   "id": "admin",
+   "fx": "ui.toggle",
+   "from": 29.259,
+   "to": 33.577,
+   "tag": "ŞİRKET HESABI",
+   "who": "YÖNETİCİ",
+   "crumb": [
+    {
+     "text": "Organizasyon ayarları",
+     "at": 31.493
+    },
+    {
+     "text": "Eklentiler",
+     "at": 32.175
+    }
+   ],
+   "title": "Eklentiler",
+   "rows": [
+    {
+     "text": "Claude for Manufacturing",
+     "sub": "Anthropic",
+     "on_at": 32.687
+    }
+   ],
+   "note": "Şirket hesabında yönetici etkinleştirir",
+   "note_at": 30.938,
+   "sfx": [
+    [
+     "tick",
+     32.687
+    ]
+   ]
+  },
+  {
+   "id": "setup",
+   "fx": "ui.chat",
+   "from": 33.817,
+   "to": 36.82,
+   "tag": "İLK KURULUM",
+   "user": "Set us up",
+   "user_at": 35.631,
+   "intro": "",
+   "items": []
+  },
+  {
+   "id": "name",
+   "fx": "collage.scene",
+   "from": 36.474,
+   "to": 40.12,
+   "track": 21,
+   "bg": "cobalt",
+   "stripe": "mustard",
+   "wipe": [
+    "cream",
+    "crimson",
+    "mustard"
+   ],
+   "kb": {
+    "s0": 1,
+    "s1": 1.08,
+    "r0": 0,
+    "r1": 0
+   },
+   "stickers": [
+    {
+     "text": "Bölüm 07/17",
+     "at": 37.074,
+     "x": 110,
+     "y": 380,
+     "size": 56,
+     "bg": "ink"
+    },
+    {
+     "text": "ROOT CAUSE",
+     "at": 38.056,
+     "x": "c",
+     "y": 620,
+     "size": 160,
+     "bg": "crimson",
+     "rot": -3
+    },
+    {
+     "text": "*+ CAPA*",
+     "at": 38.866,
+     "x": "c",
+     "y": 880,
+     "size": 170,
+     "bg": "ink",
+     "rot": 2
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     36.474
+    ],
+    [
+     "tick",
+     37.074
+    ],
+    [
+     "tick",
+     38.056
+    ],
+    [
+     "tick",
+     38.866
+    ]
+   ]
+  },
+  {
+   "id": "timeline",
+   "fx": "collage.scene",
+   "from": 39.57,
+   "to": 47.563,
+   "track": 20,
+   "src": "timeline.jpg",
+   "wipe": [
+    "crimson",
+    "mustard",
+    "cobalt"
+   ],
+   "stickers": [
+    {
+     "text": "tek *zaman çizgisi*",
+     "at": 41.17,
+     "x": 60,
+     "y": 1060,
+     "size": 72,
+     "bg": "crimson",
+     "rot": -2
+    },
+    {
+     "text": "sensör",
+     "at": 42.834,
+     "x": 30,
+     "y": 70,
+     "size": 52,
+     "bg": "ink",
+     "rot": -4
+    },
+    {
+     "text": "ölçüm",
+     "at": 43.944,
+     "x": 290,
+     "y": 130,
+     "size": 52,
+     "bg": "ink",
+     "rot": 3
+    },
+    {
+     "text": "bakım",
+     "at": 44.84,
+     "x": 540,
+     "y": 70,
+     "size": 52,
+     "bg": "ink",
+     "rot": -3
+    },
+    {
+     "text": "eski NCR",
+     "at": 45.821,
+     "x": 770,
+     "y": 130,
+     "size": 52,
+     "bg": "ink",
+     "rot": 3
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     39.57
+    ],
+    [
+     "tick",
+     41.17
+    ],
+    [
+     "tick",
+     42.834
+    ],
+    [
+     "tick",
+     43.944
+    ],
+    [
+     "tick",
+     44.84
+    ],
+    [
+     "tick",
+     45.821
+    ]
+   ]
+  },
+  {
+   "id": "clocks",
+   "fx": "collage.scene",
+   "from": 47.013,
+   "to": 50.55,
+   "track": 21,
+   "bg": "crimson",
+   "stripe": "cobalt",
+   "wipe": [
+    "cobalt",
+    "cream",
+    "crimson"
+   ],
+   "kb": {
+    "s0": 1,
+    "s1": 1.06,
+    "r0": 0,
+    "r1": 0
+   },
+   "stickers": [
+    {
+     "text": "Sensör saati 14:02",
+     "at": 47.163,
+     "x": 80,
+     "y": 420,
+     "size": 78,
+     "bg": "ink",
+     "rot": -3
+    },
+    {
+     "text": "Ölçüm saati *13:02*",
+     "at": 47.675,
+     "x": 180,
+     "y": 600,
+     "size": 78,
+     "bg": "cobalt",
+     "rot": 2
+    },
+    {
+     "text": "uyuşmuyor?",
+     "at": 48.075,
+     "x": "c",
+     "y": 820,
+     "size": 110,
+     "bg": "ink",
+     "rot": -2
+    },
+    {
+     "text": "ilişki kurmaz",
+     "style": "stamp",
+     "at": 49.339,
+     "x": "c",
+     "y": 1080,
+     "size": 110,
+     "rot": -5
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     47.013
+    ],
+    [
+     "tick",
+     47.163
+    ],
+    [
+     "tick",
+     47.675
+    ],
+    [
+     "tick",
+     48.075
+    ],
+    [
+     "stamp",
+     49.339
+    ]
+   ]
+  },
+  {
+   "id": "spc",
+   "fx": "collage.scene",
+   "from": 50,
+   "to": 54.774,
+   "track": 20,
+   "src": "spc.jpg",
+   "wipe": [
+    "mustard",
+    "crimson",
+    "cobalt"
+   ],
+   "stickers": [
+    {
+     "text": "gözle değil, *kodla*",
+     "at": 51.088,
+     "x": "c",
+     "y": 110,
+     "size": 74,
+     "bg": "ink",
+     "rot": -2
+    },
+    {
+     "text": "SPC kayması",
+     "at": 53.008,
+     "x": 520,
+     "y": 620,
+     "size": 64,
+     "bg": "crimson",
+     "rot": -3
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     50
+    ],
+    [
+     "tick",
+     51.088
+    ],
+    [
+     "tick",
+     53.008
+    ]
+   ]
+  },
+  {
+   "id": "cluster",
+   "fx": "collage.scene",
+   "from": 54.224,
+   "to": 58.973,
+   "track": 21,
+   "src": "cluster.jpg",
+   "wipe": [
+    "cream",
+    "cobalt",
+    "mustard"
+   ],
+   "stickers": [
+    {
+     "text": "lot",
+     "at": 54.374,
+     "x": 660,
+     "y": 170,
+     "size": 64,
+     "bg": "ink",
+     "rot": 3
+    },
+    {
+     "text": "vardiya",
+     "at": 54.971,
+     "x": 640,
+     "y": 300,
+     "size": 64,
+     "bg": "cobalt",
+     "rot": -2
+    },
+    {
+     "text": "makine",
+     "at": 55.824,
+     "x": 660,
+     "y": 430,
+     "size": 64,
+     "bg": "crimson",
+     "rot": 2
+    },
+    {
+     "text": "takım değişimi",
+     "at": 56.464,
+     "x": 560,
+     "y": 560,
+     "size": 60,
+     "bg": "ink",
+     "rot": -3
+    },
+    {
+     "text": "kümelenme",
+     "style": "stamp",
+     "at": 57.488,
+     "x": 40,
+     "y": 1180,
+     "size": 84,
+     "rot": -6
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     54.224
+    ],
+    [
+     "tick",
+     54.374
+    ],
+    [
+     "tick",
+     54.971
+    ],
+    [
+     "tick",
+     55.824
+    ],
+    [
+     "tick",
+     56.464
+    ],
+    [
+     "stamp",
+     57.488
+    ]
+   ]
+  },
+  {
+   "id": "rank",
+   "fx": "collage.scene",
+   "from": 58.423,
+   "to": 62.045,
+   "track": 20,
+   "src": "rank.jpg",
+   "wipe": [
+    "crimson",
+    "mustard",
+    "cobalt"
+   ],
+   "stickers": [
+    {
+     "text": "Tek hüküm *yok*",
+     "at": 58.573,
+     "x": "c",
+     "y": 90,
+     "size": 80,
+     "bg": "ink",
+     "rot": -2
+    },
+    {
+     "text": "olası nedenler: *sıralı*",
+     "at": 59.853,
+     "x": "c",
+     "y": 220,
+     "size": 64,
+     "bg": "crimson",
+     "rot": 2
+    },
+    {
+     "text": "1",
+     "at": 60.706,
+     "x": 500,
+     "y": 1120,
+     "size": 110,
+     "bg": "ink",
+     "rot": -3
+    },
+    {
+     "text": "2",
+     "at": 60.856,
+     "x": 150,
+     "y": 1380,
+     "size": 96,
+     "bg": "cobalt",
+     "rot": 3
+    },
+    {
+     "text": "3",
+     "at": 61.006,
+     "x": 840,
+     "y": 1430,
+     "size": 90,
+     "bg": "crimson",
+     "rot": -2
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     58.423
+    ],
+    [
+     "tick",
+     58.573
+    ],
+    [
+     "tick",
+     59.853
+    ],
+    [
+     "tick",
+     60.706
+    ],
+    [
+     "tick",
+     60.856
+    ],
+    [
+     "tick",
+     61.006
+    ]
+   ]
+  },
+  {
+   "id": "scale",
+   "fx": "collage.scene",
+   "from": 61.495,
+   "to": 66.397,
+   "track": 21,
+   "bg": "cobalt",
+   "stripe": "crimson",
+   "wipe": [
+    "mustard",
+    "crimson",
+    "cream"
+   ],
+   "kb": {
+    "s0": 1,
+    "s1": 1.06,
+    "r0": 0,
+    "r1": 0
+   },
+   "stickers": [
+    {
+     "text": "Her neden için",
+     "at": 61.645,
+     "x": 110,
+     "y": 380,
+     "size": 64,
+     "bg": "ink"
+    },
+    {
+     "num": "✓",
+     "text": "lehine kanıt",
+     "at": 62.285,
+     "x": 80,
+     "y": 560,
+     "size": 86,
+     "bg": "mustard",
+     "fg": "ink",
+     "rot": -3
+    },
+    {
+     "num": "✗",
+     "text": "aleyhine kanıt",
+     "at": 62.797,
+     "x": 140,
+     "y": 760,
+     "size": 86,
+     "bg": "crimson",
+     "rot": 2
+    },
+    {
+     "text": "doğrulayacak *test*",
+     "at": 64.29,
+     "x": "c",
+     "y": 1000,
+     "size": 100,
+     "bg": "ink",
+     "rot": -2
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     61.495
+    ],
+    [
+     "tick",
+     61.645
+    ],
+    [
+     "tick",
+     62.285
+    ],
+    [
+     "tick",
+     62.797
+    ],
+    [
+     "tick",
+     64.29
+    ]
+   ]
+  },
+  {
+   "id": "draft8d",
+   "fx": "collage.scene",
+   "from": 65.847,
+   "to": 68.402,
+   "track": 20,
+   "src": "8d.jpg",
+   "wipe": [
+    "mustard",
+    "cobalt",
+    "crimson"
+   ],
+   "stickers": [
+    {
+     "text": "8D *taslağı*",
+     "at": 65.997,
+     "x": "c",
+     "y": 110,
+     "size": 96,
+     "bg": "ink",
+     "rot": -2
+    },
+    {
+     "text": "TASLAK",
+     "style": "stamp",
+     "at": 67.277,
+     "x": 500,
+     "y": 1000,
+     "size": 96,
+     "rot": -6
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     65.847
+    ],
+    [
+     "tick",
+     65.997
+    ],
+    [
+     "stamp",
+     67.277
+    ]
+   ]
+  },
+  {
+   "id": "flag",
+   "fx": "collage.scene",
+   "from": 67.852,
+   "to": 71.66,
+   "track": 21,
+   "src": "flag.jpg",
+   "wipe": [
+    "crimson",
+    "cream",
+    "cobalt"
+   ],
+   "stickers": [
+    {
+     "text": "Malzeme şüpheliyse",
+     "at": 68.002,
+     "x": 40,
+     "y": 40,
+     "size": 62,
+     "bg": "ink",
+     "rot": -2
+    },
+    {
+     "text": "tedarikçi *bayrağı*",
+     "at": 69.325,
+     "x": 300,
+     "y": 680,
+     "size": 70,
+     "bg": "cobalt",
+     "rot": 3
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     67.852
+    ],
+    [
+     "tick",
+     68.002
+    ],
+    [
+     "tick",
+     69.325
+    ]
+   ]
+  },
+  {
+   "id": "team",
+   "fx": "collage.scene",
+   "from": 71.11,
+   "to": 73.225,
+   "track": 20,
+   "src": "team.jpg",
+   "exit_wipe": true,
+   "wipe": [
+    "cobalt",
+    "crimson",
+    "mustard"
+   ],
+   "stickers": [
+    {
+     "text": "Kararı *ekip* verir",
+     "at": 71.26,
+     "x": "c",
+     "y": 110,
+     "size": 84,
+     "bg": "ink",
+     "rot": -2
+    },
+    {
+     "text": "insan onayı",
+     "style": "stamp",
+     "at": 71.9,
+     "x": "c",
+     "y": 1250,
+     "size": 96,
+     "rot": -5
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     71.11
+    ],
+    [
+     "tick",
+     71.26
+    ],
+    [
+     "stamp",
+     71.9
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "fx": "cta.comment",
+   "from": 72.825,
+   "to": 77.58,
+   "line": "Bu beceri işinize yarar mı?",
+   "word": "SKILL",
+   "word_at": 75.349,
+   "sub": "DM'den göndereyim",
+   "sub_at": 76.075,
+   "sfx": [
+    [
+     "impact",
+     75.349
+    ]
+   ]
+  }
+ ],
+ "captions": [
+  {
+   "id": "cap0",
+   "start": 39.66,
+   "end": 40.769,
+   "words": [
+    {
+     "text": "Önce",
+     "start": 39.72,
+     "end": 39.933
+    },
+    {
+     "text": "dört",
+     "start": 39.976,
+     "end": 40.232
+    },
+    {
+     "text": "sistemdeki",
+     "start": 40.274,
+     "end": 40.786
+    }
+   ]
+  },
+  {
+   "id": "cap1",
+   "start": 40.769,
+   "end": 41.494,
+   "words": [
+    {
+     "text": "kanıtı",
+     "start": 40.829,
+     "end": 41.128
+    },
+    {
+     "text": "tek",
+     "start": 41.17,
+     "end": 41.341
+    },
+    {
+     "text": "bir",
+     "start": 41.384,
+     "end": 41.512
+    }
+   ]
+  },
+  {
+   "id": "cap2",
+   "start": 41.494,
+   "end": 42.774,
+   "words": [
+    {
+     "text": "zaman",
+     "start": 41.554,
+     "end": 41.768
+    },
+    {
+     "text": "çizgisine",
+     "start": 41.81,
+     "end": 42.194
+    },
+    {
+     "text": "dizer",
+     "start": 42.322,
+     "end": 42.536
+    }
+   ]
+  },
+  {
+   "id": "cap3",
+   "start": 42.774,
+   "end": 43.884,
+   "words": [
+    {
+     "text": "sensör",
+     "start": 42.834,
+     "end": 43.304
+    },
+    {
+     "text": "verisi",
+     "start": 43.346,
+     "end": 43.73
+    }
+   ]
+  },
+  {
+   "id": "cap4",
+   "start": 43.884,
+   "end": 44.78,
+   "words": [
+    {
+     "text": "ölçümler",
+     "start": 43.944,
+     "end": 44.584
+    }
+   ]
+  },
+  {
+   "id": "cap5",
+   "start": 44.78,
+   "end": 45.761,
+   "words": [
+    {
+     "text": "bakım",
+     "start": 44.84,
+     "end": 45.138
+    },
+    {
+     "text": "kayıtları",
+     "start": 45.181,
+     "end": 45.65
+    },
+    {
+     "text": "ve",
+     "start": 45.693,
+     "end": 45.778
+    }
+   ]
+  },
+  {
+   "id": "cap6",
+   "start": 45.761,
+   "end": 46.974,
+   "words": [
+    {
+     "text": "eski",
+     "start": 45.821,
+     "end": 46.077
+    },
+    {
+     "text": "NCR'lar",
+     "start": 46.162,
+     "end": 46.674
+    }
+   ]
+  },
+  {
+   "id": "cap7",
+   "start": 47.103,
+   "end": 48.554,
+   "words": [
+    {
+     "text": "Saatler",
+     "start": 47.163,
+     "end": 47.632
+    },
+    {
+     "text": "uyuşmuyorsa",
+     "start": 47.675,
+     "end": 48.272
+    }
+   ]
+  },
+  {
+   "id": "cap8",
+   "start": 48.554,
+   "end": 50.066,
+   "words": [
+    {
+     "text": "ilişki",
+     "start": 48.614,
+     "end": 48.912
+    },
+    {
+     "text": "kurmayı",
+     "start": 48.955,
+     "end": 49.296
+    },
+    {
+     "text": "reddeder",
+     "start": 49.339,
+     "end": 49.766
+    }
+   ]
+  },
+  {
+   "id": "cap9",
+   "start": 50.09,
+   "end": 51.412,
+   "words": [
+    {
+     "text": "Sonra",
+     "start": 50.15,
+     "end": 50.448
+    },
+    {
+     "text": "kontrolleri",
+     "start": 50.491,
+     "end": 51.046
+    },
+    {
+     "text": "gözle",
+     "start": 51.088,
+     "end": 51.43
+    }
+   ]
+  },
+  {
+   "id": "cap10",
+   "start": 51.412,
+   "end": 51.967,
+   "words": [
+    {
+     "text": "değil",
+     "start": 51.472,
+     "end": 51.728
+    }
+   ]
+  },
+  {
+   "id": "cap11",
+   "start": 51.967,
+   "end": 52.948,
+   "words": [
+    {
+     "text": "kodla",
+     "start": 52.027,
+     "end": 52.411
+    },
+    {
+     "text": "yapar",
+     "start": 52.454,
+     "end": 52.71
+    }
+   ]
+  },
+  {
+   "id": "cap12",
+   "start": 52.948,
+   "end": 54.314,
+   "words": [
+    {
+     "text": "SPC",
+     "start": 53.008,
+     "end": 53.52
+    },
+    {
+     "text": "kayması",
+     "start": 53.563,
+     "end": 54.032
+    }
+   ]
+  },
+  {
+   "id": "cap13",
+   "start": 54.314,
+   "end": 54.911,
+   "words": [
+    {
+     "text": "lota",
+     "start": 54.374,
+     "end": 54.758
+    }
+   ]
+  },
+  {
+   "id": "cap14",
+   "start": 54.911,
+   "end": 55.764,
+   "words": [
+    {
+     "text": "vardiyaya",
+     "start": 54.971,
+     "end": 55.654
+    }
+   ]
+  },
+  {
+   "id": "cap15",
+   "start": 55.764,
+   "end": 56.746,
+   "words": [
+    {
+     "text": "makineye",
+     "start": 55.824,
+     "end": 56.251
+    },
+    {
+     "text": "ve",
+     "start": 56.336,
+     "end": 56.422
+    },
+    {
+     "text": "takım",
+     "start": 56.464,
+     "end": 56.763
+    }
+   ]
+  },
+  {
+   "id": "cap16",
+   "start": 56.746,
+   "end": 58.3,
+   "words": [
+    {
+     "text": "değişimine",
+     "start": 56.806,
+     "end": 57.147
+    },
+    {
+     "text": "göre",
+     "start": 57.275,
+     "end": 57.446
+    },
+    {
+     "text": "kümelenme",
+     "start": 57.488,
+     "end": 58
+    }
+   ]
+  },
+  {
+   "id": "cap17",
+   "start": 58.513,
+   "end": 59.153,
+   "words": [
+    {
+     "text": "Tek",
+     "start": 58.573,
+     "end": 58.744
+    },
+    {
+     "text": "bir",
+     "start": 58.786,
+     "end": 58.872
+    },
+    {
+     "text": "hüküm",
+     "start": 58.914,
+     "end": 59.17
+    }
+   ]
+  },
+  {
+   "id": "cap18",
+   "start": 59.153,
+   "end": 59.793,
+   "words": [
+    {
+     "text": "vermez",
+     "start": 59.213,
+     "end": 59.597
+    }
+   ]
+  },
+  {
+   "id": "cap19",
+   "start": 59.793,
+   "end": 61.348,
+   "words": [
+    {
+     "text": "olası",
+     "start": 59.853,
+     "end": 60.194
+    },
+    {
+     "text": "nedenleri",
+     "start": 60.237,
+     "end": 60.664
+    },
+    {
+     "text": "sıralar",
+     "start": 60.706,
+     "end": 61.048
+    }
+   ]
+  },
+  {
+   "id": "cap20",
+   "start": 61.585,
+   "end": 62.609,
+   "words": [
+    {
+     "text": "Her",
+     "start": 61.645,
+     "end": 61.858
+    },
+    {
+     "text": "birinin",
+     "start": 61.901,
+     "end": 62.2
+    },
+    {
+     "text": "lehine",
+     "start": 62.285,
+     "end": 62.541
+    }
+   ]
+  },
+  {
+   "id": "cap21",
+   "start": 62.609,
+   "end": 63.804,
+   "words": [
+    {
+     "text": "ve",
+     "start": 62.669,
+     "end": 62.754
+    },
+    {
+     "text": "aleyhine",
+     "start": 62.797,
+     "end": 63.096
+    },
+    {
+     "text": "kanıtı",
+     "start": 63.181,
+     "end": 63.522
+    }
+   ]
+  },
+  {
+   "id": "cap22",
+   "start": 63.804,
+   "end": 64.87,
+   "words": [
+    {
+     "text": "ve",
+     "start": 63.864,
+     "end": 64.077
+    },
+    {
+     "text": "onu",
+     "start": 64.12,
+     "end": 64.248
+    },
+    {
+     "text": "doğrulayacak",
+     "start": 64.29,
+     "end": 64.845
+    }
+   ]
+  },
+  {
+   "id": "cap23",
+   "start": 64.87,
+   "end": 65.828,
+   "words": [
+    {
+     "text": "testi",
+     "start": 64.93,
+     "end": 65.229
+    },
+    {
+     "text": "yazar",
+     "start": 65.272,
+     "end": 65.528
+    }
+   ]
+  },
+  {
+   "id": "cap24",
+   "start": 65.937,
+   "end": 67.942,
+   "words": [
+    {
+     "text": "8D",
+     "start": 65.997,
+     "end": 66.722
+    },
+    {
+     "text": "taslağını",
+     "start": 66.765,
+     "end": 67.234
+    },
+    {
+     "text": "hazırlar",
+     "start": 67.277,
+     "end": 67.661
+    }
+   ]
+  },
+  {
+   "id": "cap25",
+   "start": 67.942,
+   "end": 69.265,
+   "words": [
+    {
+     "text": "Malzeme",
+     "start": 68.002,
+     "end": 68.386
+    },
+    {
+     "text": "şüpheliyse",
+     "start": 68.429,
+     "end": 68.984
+    }
+   ]
+  },
+  {
+   "id": "cap26",
+   "start": 69.265,
+   "end": 70.99,
+   "words": [
+    {
+     "text": "tedarikçi",
+     "start": 69.325,
+     "end": 69.837
+    },
+    {
+     "text": "bayrağını",
+     "start": 69.88,
+     "end": 70.306
+    },
+    {
+     "text": "kaldırır",
+     "start": 70.306,
+     "end": 70.69
+    }
+   ]
+  },
+  {
+   "id": "cap27",
+   "start": 71.2,
+   "end": 72.096,
+   "words": [
+    {
+     "text": "Kararı",
+     "start": 71.26,
+     "end": 71.644
+    },
+    {
+     "text": "yine",
+     "start": 71.687,
+     "end": 71.815
+    },
+    {
+     "text": "ekip",
+     "start": 71.9,
+     "end": 72.113
+    }
+   ]
+  },
+  {
+   "id": "cap28",
+   "start": 72.096,
+   "end": 72.969,
+   "words": [
+    {
+     "text": "verir",
+     "start": 72.156,
+     "end": 72.369
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "name": "tick",
+   "t": 1.323,
+   "ev": "snip"
+  },
+  {
+   "name": "tick",
+   "t": 3.157,
+   "ev": "snip"
+  },
+  {
+   "name": "whoosh",
+   "t": 4.074,
+   "ev": "pull"
+  },
+  {
+   "name": "tick",
+   "t": 4.324,
+   "ev": "pull"
+  },
+  {
+   "name": "tick",
+   "t": 5.547,
+   "ev": "pull"
+  },
+  {
+   "name": "tick",
+   "t": 6.656,
+   "ev": "pull"
+  },
+  {
+   "name": "stamp",
+   "t": 9.685,
+   "ev": "pull"
+  },
+  {
+   "name": "impact",
+   "t": 10.599,
+   "ev": "hook"
+  },
+  {
+   "name": "paper",
+   "t": 13.199,
+   "ev": "episode"
+  },
+  {
+   "name": "tick",
+   "t": 14.187,
+   "ev": "episode"
+  },
+  {
+   "name": "whoosh",
+   "t": 17.932,
+   "ev": "skills"
+  },
+  {
+   "name": "tick",
+   "t": 18.682,
+   "ev": "skills"
+  },
+  {
+   "name": "tick",
+   "t": 20.161,
+   "ev": "skills"
+  },
+  {
+   "name": "tick",
+   "t": 21.739,
+   "ev": "skills"
+  },
+  {
+   "name": "whoosh",
+   "t": 22.734,
+   "ev": "screen"
+  },
+  {
+   "name": "tick",
+   "t": 24.512,
+   "ev": "screen"
+  },
+  {
+   "name": "tick",
+   "t": 25.92,
+   "ev": "screen"
+  },
+  {
+   "name": "tick",
+   "t": 27.243,
+   "ev": "screen"
+  },
+  {
+   "name": "tick",
+   "t": 32.687,
+   "ev": "admin"
+  },
+  {
+   "name": "whoosh",
+   "t": 36.474,
+   "ev": "name"
+  },
+  {
+   "name": "tick",
+   "t": 37.074,
+   "ev": "name"
+  },
+  {
+   "name": "tick",
+   "t": 38.056,
+   "ev": "name"
+  },
+  {
+   "name": "tick",
+   "t": 38.866,
+   "ev": "name"
+  },
+  {
+   "name": "whoosh",
+   "t": 39.57,
+   "ev": "timeline"
+  },
+  {
+   "name": "tick",
+   "t": 41.17,
+   "ev": "timeline"
+  },
+  {
+   "name": "tick",
+   "t": 42.834,
+   "ev": "timeline"
+  },
+  {
+   "name": "tick",
+   "t": 43.944,
+   "ev": "timeline"
+  },
+  {
+   "name": "tick",
+   "t": 44.84,
+   "ev": "timeline"
+  },
+  {
+   "name": "tick",
+   "t": 45.821,
+   "ev": "timeline"
+  },
+  {
+   "name": "whoosh",
+   "t": 47.013,
+   "ev": "clocks"
+  },
+  {
+   "name": "tick",
+   "t": 47.163,
+   "ev": "clocks"
+  },
+  {
+   "name": "tick",
+   "t": 47.675,
+   "ev": "clocks"
+  },
+  {
+   "name": "tick",
+   "t": 48.075,
+   "ev": "clocks"
+  },
+  {
+   "name": "stamp",
+   "t": 49.339,
+   "ev": "clocks"
+  },
+  {
+   "name": "whoosh",
+   "t": 50,
+   "ev": "spc"
+  },
+  {
+   "name": "tick",
+   "t": 51.088,
+   "ev": "spc"
+  },
+  {
+   "name": "tick",
+   "t": 53.008,
+   "ev": "spc"
+  },
+  {
+   "name": "whoosh",
+   "t": 54.224,
+   "ev": "cluster"
+  },
+  {
+   "name": "tick",
+   "t": 54.374,
+   "ev": "cluster"
+  },
+  {
+   "name": "tick",
+   "t": 54.971,
+   "ev": "cluster"
+  },
+  {
+   "name": "tick",
+   "t": 55.824,
+   "ev": "cluster"
+  },
+  {
+   "name": "tick",
+   "t": 56.464,
+   "ev": "cluster"
+  },
+  {
+   "name": "stamp",
+   "t": 57.488,
+   "ev": "cluster"
+  },
+  {
+   "name": "whoosh",
+   "t": 58.423,
+   "ev": "rank"
+  },
+  {
+   "name": "tick",
+   "t": 58.573,
+   "ev": "rank"
+  },
+  {
+   "name": "tick",
+   "t": 59.853,
+   "ev": "rank"
+  },
+  {
+   "name": "tick",
+   "t": 60.706,
+   "ev": "rank"
+  },
+  {
+   "name": "tick",
+   "t": 60.856,
+   "ev": "rank"
+  },
+  {
+   "name": "tick",
+   "t": 61.006,
+   "ev": "rank"
+  },
+  {
+   "name": "whoosh",
+   "t": 61.495,
+   "ev": "scale"
+  },
+  {
+   "name": "tick",
+   "t": 61.645,
+   "ev": "scale"
+  },
+  {
+   "name": "tick",
+   "t": 62.285,
+   "ev": "scale"
+  },
+  {
+   "name": "tick",
+   "t": 62.797,
+   "ev": "scale"
+  },
+  {
+   "name": "tick",
+   "t": 64.29,
+   "ev": "scale"
+  },
+  {
+   "name": "whoosh",
+   "t": 65.847,
+   "ev": "draft8d"
+  },
+  {
+   "name": "tick",
+   "t": 65.997,
+   "ev": "draft8d"
+  },
+  {
+   "name": "stamp",
+   "t": 67.277,
+   "ev": "draft8d"
+  },
+  {
+   "name": "whoosh",
+   "t": 67.852,
+   "ev": "flag"
+  },
+  {
+   "name": "tick",
+   "t": 68.002,
+   "ev": "flag"
+  },
+  {
+   "name": "tick",
+   "t": 69.325,
+   "ev": "flag"
+  },
+  {
+   "name": "whoosh",
+   "t": 71.11,
+   "ev": "team"
+  },
+  {
+   "name": "tick",
+   "t": 71.26,
+   "ev": "team"
+  },
+  {
+   "name": "stamp",
+   "t": 71.9,
+   "ev": "team"
+  },
+  {
+   "name": "impact",
+   "t": 75.349,
+   "ev": "cta"
+  }
+ ]
+}

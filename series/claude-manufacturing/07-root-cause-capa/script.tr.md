@@ -5,7 +5,14 @@ Departman: Kalite · Skill: `root-cause-capa`
 ## Thumbnail yazısı (başın üstünde)
 **Aynı hata neden hep geri dönüyor?**
 
-## HeyGen için okunacak metin
+## v5 + hareketli hook (Ep07 TR metni)
+- **Hook, sadece ses, AI video: ot makasla kesilir / kökünden çekilir:** "Yabani ot. Üstünden keserseniz, iki hafta sonra geri gelir. Kökünden çekerseniz, bir daha gelmez. Fabrikadaki hatalar da böyle: parçayı ayırırsınız, ama kök yerinde kalır."
+- **Yüz:** "Sizde aynı hata kaç kez geri döndü?"
+- **[INTRO]**
+- **Gövde (TTS):** "Yedinci beceri: Root Cause ve CAPA. Önce dört sistemdeki kanıtı tek bir zaman çizgisine dizer: sensör verisi, ölçümler, bakım kayıtları ve eski NCR'lar. Saatler uyuşmuyorsa, ilişki kurmayı reddeder. Sonra kontrolleri gözle değil, kodla yapar: SPC kayması; lota, vardiyaya, makineye ve takım değişimine göre kümelenme. Tek bir hüküm vermez; olası nedenleri sıralar. Her birinin lehine ve aleyhine kanıtı, ve onu doğrulayacak testi yazar. 8D taslağını hazırlar. Malzeme şüpheliyse, tedarikçi bayrağını kaldırır. Kararı yine ekip verir."
+- **CTA (yüz):** standart.
+
+## İlk taslak: HeyGen için okunacak metin
 > Aynı hatayı düzeltiyorsunuz, ama hata neden hep geri dönüyor?
 >
 > [INTRO]  ← okuma; buraya hazır intro + "nereden başlanır" eklenecek

@@ -120,7 +120,8 @@ Sevim'in isteği: Kahveyi kar deliğine dökme videosu gibi "tatmin edici fiziks
 | 05 Quote Build | ✅ **v5 + viral hook** (78 sn) | ✅ eski format |
 | 06 NCR Write-up | ✅ **v5 + viral hook** (76 sn) | ✅ eski format |
 | 07 Root Cause & CAPA | 🟡 önizleme hazır (77.6 sn); hareketli hook klipleri bekleniyor | ✅ eski format |
-| 08–17 | ⏳ (metinler hazır) | ⏳ (metinler hazır) |
+| 08 Supplier Quote Request | 🟡 ses + yüz klibi hazır, görseller bekliyor | ⏳ |
+| 09–17 | ⏳ (metinler hazır) | ⏳ (metinler hazır) |
 
 "Eski format" EN videoları v5 kolaj stilinde değil. Sevim isterse v5'e yeniden yapılır: Sevim -- 12, yeni Higgsfield görselleri, İngilizce TTS.
 
@@ -138,3 +139,13 @@ Sevim'in isteği: Kahveyi kar deliğine dökme videosu gibi "tatmin edici fiziks
 - Ep05 harcaması: HeyGen yaklaşık $0.10; Higgsfield 17.5 kredi (10 görsel, 2'si tekrar çalıştırıldı).
 - Ep04 harcaması: HeyGen yaklaşık $0.10 (2 TTS + 7.4 sn avatar); Higgsfield 17.5 kredi (10 görsel).
 - Ep03 harcaması: HeyGen yaklaşık $0.06; Higgsfield 17.5 kredi. HeyGen bakiyesi yaklaşık $4.79.
+
+## Görsel stil değişikliği (Sevim, 2026-12-15)
+- "Pop art görsellerinden daha gerçekçi günlük yaşam resimlerine dön." Ep08'den itibaren b-roll: fotogerçekçi, belgesel/samimi çekim, doğal ışık, sade renk; pop-art/kolaj dokusu yok. Sticker yazılar kalabilir ama sade.
+- Higgsfield `gpt_image_2_6` varsayılanı artık low/1k = 0.75 kredi.
+
+## Ep08 durumu (2026-12-15)
+- build-tr hazır: voice_tts.wav (47.9 sn, hook 0–23, gövde 24–93), voice_face.wav + avatar_face.webm (7.57 sn; soru 0–4, CTA 5–15, SKILL=11, size=13). HeyGen video e29c6f58242717b9dce69213087c08df.
+- Hook: "Üç ustadan boya teklifi aldım. Biri metrekareyle, biri günlükle, biri götürü..." → "formatı siz vermezseniz, karşılaştıramazsınız."
+- Board: https://higgsfield.ai/canvas/05128077-def4-41ad-9c1e-3e4432ae7753 — compare.jpg + email.jpg üretildi; diğer 7 görsel ve 2 hook klibi (quotesv, neatv) Higgsfield kredisi bitince başarısız oldu.
+- Harcama: HeyGen ~$0.10, Higgsfield 1.5 kredi.

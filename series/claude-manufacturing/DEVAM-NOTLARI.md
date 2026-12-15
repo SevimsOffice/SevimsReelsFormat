@@ -120,7 +120,7 @@ Sevim'in isteği: Kahveyi kar deliğine dökme videosu gibi "tatmin edici fiziks
 | 05 Quote Build | ✅ **v5 + viral hook** (78 sn) | ✅ eski format |
 | 06 NCR Write-up | ✅ **v5 + viral hook** (76 sn) | ✅ eski format |
 | 07 Root Cause & CAPA | 🟡 önizleme hazır (77.6 sn); hareketli hook klipleri bekleniyor | ✅ eski format |
-| 08 Supplier Quote Request | 🟡 ses + yüz klibi hazır, görseller bekliyor | ⏳ |
+| 08 Supplier Quote Request | ✅ **gerçekçi stil** (79 sn) | ⏳ |
 | 09–17 | ⏳ (metinler hazır) | ⏳ (metinler hazır) |
 
 "Eski format" EN videoları v5 kolaj stilinde değil. Sevim isterse v5'e yeniden yapılır: Sevim -- 12, yeni Higgsfield görselleri, İngilizce TTS.
@@ -149,3 +149,12 @@ Sevim'in isteği: Kahveyi kar deliğine dökme videosu gibi "tatmin edici fiziks
 - Hook: "Üç ustadan boya teklifi aldım. Biri metrekareyle, biri günlükle, biri götürü..." → "formatı siz vermezseniz, karşılaştıramazsınız."
 - Board: https://higgsfield.ai/canvas/05128077-def4-41ad-9c1e-3e4432ae7753 — compare.jpg + email.jpg üretildi; diğer 7 görsel ve 2 hook klibi (quotesv, neatv) Higgsfield kredisi bitince başarısız oldu.
 - Harcama: HeyGen ~$0.10, Higgsfield 1.5 kredi.
+
+## Ücretsiz görüntü kaynağı: Mixkit (Ep08'den itibaren varsayılan)
+- Higgsfield kredisi bitti; Pexels yeni API anahtarı vermiyor. Mixkit: ücretsiz, ticari kullanım serbest, filigransız, anahtar gerekmez.
+- Arama: `https://mixkit.co/free-stock-video/<etiket>/` sayfasındaki `href="/free-stock-video/<slug>-<id>/"` → video `https://assets.mixkit.co/videos/<id>/<id>-720.mp4` (1080 yok).
+- Dikeye: `crop=ih*9/16:ih:(iw-ih*9/16)*<x oranı>:0,scale=1080:1920:flags=lanczos,unsharp=5:5:0.6,fps=30`, sessiz, 12 sn.
+- Seçmeden önce 360p önizlemelerin orta karelerinden tek bir etiketli kontak sayfası yap ve bir kez bak (token tasarrufu).
+- Ep08 klipleri: quotes 45926, puzzle 46504, package 22827, blueprint 23406, inventory 4705, forklift 45848, calc 47416, sign 38512 (+ Higgsfield email.jpg).
+- Hareketli hook artık stok videoyla karşılanıyor (ücretsiz).
+- Ep08 son: 79.2 sn, −14.0 LUFS, moov@36, siyah kare yok. Harcama: HeyGen ~$0.10, Higgsfield 1.5 kredi.

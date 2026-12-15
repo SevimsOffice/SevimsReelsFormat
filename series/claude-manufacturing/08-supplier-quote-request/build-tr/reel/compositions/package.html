@@ -1,0 +1,547 @@
+<template>
+  <style>
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-ext-400-normal.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-400-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 400;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-ext-400-italic.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 400;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-400-italic.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-ext-500-normal.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-500-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 500;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-ext-500-italic.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 500;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-500-italic.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-ext-600-normal.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-600-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 600;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-ext-600-italic.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 600;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-600-italic.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-ext-700-normal.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-700-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 700;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-ext-700-italic.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 700;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-700-italic.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 800;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-ext-800-normal.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 800;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-800-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 800;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-ext-800-italic.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 800;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-800-italic.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 900;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-ext-900-normal.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 900;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-900-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 900;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-ext-900-italic.woff2) format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 900;
+  src: url(assets/fonts/barlow-condensed/barlow-condensed-latin-900-italic.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+    #root { position: absolute; inset: 0; pointer-events: none; font-family: 'Barlow Condensed', sans-serif; color: #F0EBD4; }
+    #cs-wrap { position: absolute; inset: 0; overflow: hidden;  }
+    #cs-media { position: absolute; inset: 0; }
+    #cs-cam { position: absolute; inset: 0; }
+    #cs-img { position: absolute; inset: -40px; width: 1160px; height: 2000px; object-fit: cover; object-position: 50% 50%; transform-origin: 50% 45%; }
+    #cs-paper { position: absolute; inset: -60px; background:
+        repeating-linear-gradient(-28deg, rgba(0,0,0,0) 0 150px, #C41E3ACC 150px 230px, rgba(0,0,0,0) 230px 420px, #F2B33DB3 420px 460px, rgba(0,0,0,0) 460px 640px); }
+    #cs-dots { position: absolute; inset: -20px; background-image: radial-gradient(rgba(240,235,212,.22) 2.2px, transparent 2.6px); background-size: 22px 22px; mix-blend-mode: overlay; opacity: 0.5; }
+    #cs-grain { position: absolute; inset: -40px; opacity: 0.16; mix-blend-mode: multiply; background-image:
+        radial-gradient(rgba(0,0,0,.55) 1px, transparent 1.4px), radial-gradient(rgba(0,0,0,.4) 1px, transparent 1.6px);
+        background-size: 7px 9px, 11px 13px; }
+    #cs-vig { position: absolute; inset: 0; background: radial-gradient(120% 90% at 50% 45%, rgba(0,0,0,0) 55%, rgba(12,12,17,.55) 100%); }
+    .cs-slab { position: absolute; top: -300px; left: -200px; width: 1500px; height: 2600px; transform-origin: 50% 50%; }
+    .cs-st { position: absolute; font-family: 'Barlow Condensed', sans-serif; font-style: italic; font-weight: 900; line-height: .95; letter-spacing: -0.01em;
+             padding: 14px 26px 10px; border-radius: 6px; white-space: nowrap; box-shadow: 0 0 0 6px #F0EBD4, 10px 14px 0 6px rgba(12,12,17,.45); }
+    .cs-st em { font-style: inherit; color: #F2B33D; }
+    .cs-st .n { display: inline-block; min-width: 1.05em; margin-right: .28em; padding: 0 .12em; border-radius: 50%; text-align: center; background: #F0EBD4; color: #C41E3A; font-style: normal; }
+    .cs-stamp { position: absolute; font-family: 'Barlow Condensed', sans-serif; font-style: italic; font-weight: 900; letter-spacing: .04em; color: #C41E3A;
+             border: 9px solid #C41E3A; border-radius: 14px; padding: 6px 26px 2px; background: #F0EBD4E6; white-space: nowrap; }
+  </style>
+  <div id="root" data-composition-id="package" data-width="1080" data-height="1920">
+    <div id="cs-wrap" data-layout-allow-occlusion data-layout-allow-overflow>
+      <div id="cs-base" style="position:absolute;inset:0;opacity:0;background:#0D0E44"></div>
+      <div id="cs-media"><div id="cs-cam"><video id="cs-img" class="clip" src="assets/broll/package.mp4" muted playsinline data-start="0" data-duration="9.255" data-playback-rate="1"></video><div id="cs-dots"></div><div id="cs-grain"></div><div id="cs-vig"></div></div></div>
+      <div class="cs-st" id="cs-s0" style="left: 540px; top: 110px; font-size: 80px; background: #1A1B22; color: #F0EBD4;">TEKLİF <em>PAKETİ</em></div>
+      <div class="cs-st" id="cs-s1" style="left: 50px; top: 1150px; font-size: 60px; background: #0D0E44; color: #F0EBD4;">GÜNCEL ÇİZİM</div>
+      <div class="cs-st" id="cs-s2" style="left: 520px; top: 1260px; font-size: 60px; background: #1A1B22; color: #F0EBD4;">ŞARTNAME</div>
+      <div class="cs-st" id="cs-s3" style="left: 80px; top: 1380px; font-size: 60px; background: #C41E3A; color: #F0EBD4;">MİKTAR</div>
+      <div class="cs-st" id="cs-s4" style="left: 200px; top: 1500px; font-size: 60px; background: #1A1B22; color: #F0EBD4;">KALİTE + TİCARİ ŞARTLAR</div>
+      <div class="cs-slab" id="cs-w0" style="background:#C41E3A"></div><div class="cs-slab" id="cs-w1" style="background:#F2B33D"></div><div class="cs-slab" id="cs-w2" style="background:#0D0E44"></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#cs-w0", { x: -1700, rotation: -18 }, { x: 1700, rotation: -18, duration: 0.5, ease: "power3.inOut" }, 0);
+    tl.fromTo("#cs-w1", { x: -1700, rotation: -18 }, { x: 1700, rotation: -18, duration: 0.5, ease: "power3.inOut" }, 0.07);
+    tl.fromTo("#cs-w2", { x: -1700, rotation: -18 }, { x: 1700, rotation: -18, duration: 0.5, ease: "power3.inOut" }, 0.14);
+    tl.fromTo("#cs-base", { opacity: 0 }, { opacity: 1, duration: 0.01 }, 0.26);
+    tl.fromTo("#cs-media", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.36, ease: "power3.inOut" }, 0.22);
+    tl.fromTo("#cs-img, #cs-paper", { scale: 1.06, x: 0, y: 0, rotation: -1.2 }, { scale: 1.16, x: 0, y: 0, rotation: 0.6, duration: 9.255, ease: "sine.inOut" }, 0);
+    tl.set("#cs-grain", { x: -11, y: 4 }, 0);
+    tl.set("#cs-grain", { x: 0, y: 9 }, 0.083);
+    tl.set("#cs-grain", { x: 2, y: -7 }, 0.167);
+    tl.set("#cs-grain", { x: -8, y: -5 }, 0.25);
+    tl.set("#cs-grain", { x: 6, y: 8 }, 0.333);
+    tl.set("#cs-grain", { x: -3, y: -9 }, 0.417);
+    tl.set("#cs-grain", { x: 11, y: -11 }, 0.5);
+    tl.set("#cs-grain", { x: -9, y: 13 }, 0.583);
+    tl.set("#cs-grain", { x: 15, y: -12 }, 0.667);
+    tl.set("#cs-grain", { x: -3, y: -3 }, 0.75);
+    tl.set("#cs-grain", { x: -5, y: 5 }, 0.833);
+    tl.set("#cs-grain", { x: 6, y: -5 }, 0.917);
+    tl.set("#cs-grain", { x: -10, y: -3 }, 1);
+    tl.set("#cs-grain", { x: 0, y: -7 }, 1.083);
+    tl.set("#cs-grain", { x: 11, y: -8 }, 1.167);
+    tl.set("#cs-grain", { x: -2, y: 0 }, 1.25);
+    tl.set("#cs-grain", { x: 14, y: -13 }, 1.333);
+    tl.set("#cs-grain", { x: 8, y: -12 }, 1.417);
+    tl.set("#cs-grain", { x: 3, y: -13 }, 1.5);
+    tl.set("#cs-grain", { x: -12, y: -2 }, 1.583);
+    tl.set("#cs-grain", { x: 9, y: -5 }, 1.667);
+    tl.set("#cs-grain", { x: 15, y: -4 }, 1.75);
+    tl.set("#cs-grain", { x: -9, y: 5 }, 1.833);
+    tl.set("#cs-grain", { x: -8, y: -9 }, 1.917);
+    tl.set("#cs-grain", { x: 13, y: 9 }, 2);
+    tl.set("#cs-grain", { x: 5, y: -11 }, 2.083);
+    tl.set("#cs-grain", { x: -1, y: -14 }, 2.167);
+    tl.set("#cs-grain", { x: 7, y: 4 }, 2.25);
+    tl.set("#cs-grain", { x: 8, y: -11 }, 2.333);
+    tl.set("#cs-grain", { x: 8, y: -8 }, 2.417);
+    tl.set("#cs-grain", { x: 8, y: -7 }, 2.5);
+    tl.set("#cs-grain", { x: 11, y: -15 }, 2.583);
+    tl.set("#cs-grain", { x: 1, y: -13 }, 2.667);
+    tl.set("#cs-grain", { x: -5, y: 15 }, 2.75);
+    tl.set("#cs-grain", { x: -7, y: -12 }, 2.833);
+    tl.set("#cs-grain", { x: -13, y: 12 }, 2.917);
+    tl.set("#cs-grain", { x: 8, y: -11 }, 3);
+    tl.set("#cs-grain", { x: -5, y: 7 }, 3.083);
+    tl.set("#cs-grain", { x: 6, y: -14 }, 3.167);
+    tl.set("#cs-grain", { x: -2, y: -13 }, 3.25);
+    tl.set("#cs-grain", { x: -3, y: -7 }, 3.333);
+    tl.set("#cs-grain", { x: 7, y: 11 }, 3.417);
+    tl.set("#cs-grain", { x: 4, y: -12 }, 3.5);
+    tl.set("#cs-grain", { x: 9, y: 15 }, 3.583);
+    tl.set("#cs-grain", { x: 2, y: 5 }, 3.667);
+    tl.set("#cs-grain", { x: 7, y: 2 }, 3.75);
+    tl.set("#cs-grain", { x: 10, y: -7 }, 3.833);
+    tl.set("#cs-grain", { x: 0, y: 8 }, 3.917);
+    tl.set("#cs-grain", { x: -14, y: 9 }, 4);
+    tl.set("#cs-grain", { x: 11, y: -2 }, 4.083);
+    tl.set("#cs-grain", { x: 11, y: 2 }, 4.167);
+    tl.set("#cs-grain", { x: 11, y: -11 }, 4.25);
+    tl.set("#cs-grain", { x: -8, y: 9 }, 4.333);
+    tl.set("#cs-grain", { x: -15, y: -5 }, 4.417);
+    tl.set("#cs-grain", { x: 3, y: 12 }, 4.5);
+    tl.set("#cs-grain", { x: -7, y: 6 }, 4.583);
+    tl.set("#cs-grain", { x: -8, y: -2 }, 4.667);
+    tl.set("#cs-grain", { x: 1, y: -2 }, 4.75);
+    tl.set("#cs-grain", { x: -7, y: 0 }, 4.833);
+    tl.set("#cs-grain", { x: 13, y: -9 }, 4.917);
+    tl.set("#cs-grain", { x: -14, y: -12 }, 5);
+    tl.set("#cs-grain", { x: 3, y: 0 }, 5.083);
+    tl.set("#cs-grain", { x: -4, y: 13 }, 5.167);
+    tl.set("#cs-grain", { x: -4, y: -10 }, 5.25);
+    tl.set("#cs-grain", { x: 3, y: -13 }, 5.333);
+    tl.set("#cs-grain", { x: 12, y: -15 }, 5.417);
+    tl.set("#cs-grain", { x: 14, y: -15 }, 5.5);
+    tl.set("#cs-grain", { x: 2, y: 0 }, 5.583);
+    tl.set("#cs-grain", { x: 12, y: 7 }, 5.667);
+    tl.set("#cs-grain", { x: -13, y: 14 }, 5.75);
+    tl.set("#cs-grain", { x: 11, y: -11 }, 5.833);
+    tl.set("#cs-grain", { x: 4, y: -2 }, 5.917);
+    tl.set("#cs-grain", { x: -12, y: -5 }, 6);
+    tl.set("#cs-grain", { x: 10, y: -5 }, 6.083);
+    tl.set("#cs-grain", { x: -1, y: 0 }, 6.167);
+    tl.set("#cs-grain", { x: -6, y: 0 }, 6.25);
+    tl.set("#cs-grain", { x: 9, y: -3 }, 6.333);
+    tl.set("#cs-grain", { x: 8, y: -9 }, 6.417);
+    tl.set("#cs-grain", { x: -13, y: 7 }, 6.5);
+    tl.set("#cs-grain", { x: -13, y: 6 }, 6.583);
+    tl.set("#cs-grain", { x: 10, y: 11 }, 6.667);
+    tl.set("#cs-grain", { x: 6, y: -2 }, 6.75);
+    tl.set("#cs-grain", { x: -15, y: 1 }, 6.833);
+    tl.set("#cs-grain", { x: 14, y: 12 }, 6.917);
+    tl.set("#cs-grain", { x: 2, y: 11 }, 7);
+    tl.set("#cs-grain", { x: 13, y: -8 }, 7.083);
+    tl.set("#cs-grain", { x: 2, y: 2 }, 7.167);
+    tl.set("#cs-grain", { x: 14, y: -2 }, 7.25);
+    tl.set("#cs-grain", { x: -9, y: -10 }, 7.333);
+    tl.set("#cs-grain", { x: 13, y: -8 }, 7.417);
+    tl.set("#cs-grain", { x: -8, y: -2 }, 7.5);
+    tl.set("#cs-grain", { x: -12, y: 4 }, 7.583);
+    tl.set("#cs-grain", { x: -4, y: -9 }, 7.667);
+    tl.set("#cs-grain", { x: 7, y: -9 }, 7.75);
+    tl.set("#cs-grain", { x: 15, y: 14 }, 7.833);
+    tl.set("#cs-grain", { x: -7, y: 11 }, 7.917);
+    tl.set("#cs-grain", { x: 8, y: -13 }, 8);
+    tl.set("#cs-grain", { x: -8, y: 1 }, 8.083);
+    tl.set("#cs-grain", { x: 13, y: 0 }, 8.167);
+    tl.set("#cs-grain", { x: 6, y: -4 }, 8.25);
+    tl.set("#cs-grain", { x: -12, y: 5 }, 8.333);
+    tl.set("#cs-grain", { x: 6, y: -1 }, 8.417);
+    tl.set("#cs-grain", { x: 10, y: -2 }, 8.5);
+    tl.set("#cs-grain", { x: 14, y: 4 }, 8.583);
+    tl.set("#cs-grain", { x: 12, y: -13 }, 8.667);
+    tl.set("#cs-grain", { x: 0, y: 3 }, 8.75);
+    tl.set("#cs-grain", { x: -10, y: 10 }, 8.833);
+    tl.set("#cs-grain", { x: 11, y: 5 }, 8.917);
+    tl.set("#cs-grain", { x: -13, y: -9 }, 9);
+    tl.set("#cs-grain", { x: -15, y: 3 }, 9.083);
+    tl.set("#cs-grain", { x: 13, y: 3 }, 9.167);
+    tl.set("#cs-grain", { x: 10, y: 2 }, 9.25);
+    tl.fromTo("#cs-s0", { opacity: 0, scale: 0.2, rotation: -16, xPercent: -50 }, { opacity: 1, scale: 1, rotation: -2, xPercent: -50, duration: 0.34, ease: "back.out(2.4)" }, 1.217);
+    tl.set("#cs-s0", { x: 1.431, y: -1.105, rotation: -2.056 }, 1.617);
+    tl.set("#cs-s0", { x: -1.23, y: -1.362, rotation: -2.556 }, 1.742);
+    tl.set("#cs-s0", { x: -1.901, y: -1.74, rotation: -1.726 }, 1.867);
+    tl.set("#cs-s0", { x: 1.085, y: -0.571, rotation: -1.465 }, 1.992);
+    tl.set("#cs-s0", { x: 1.396, y: -0.19, rotation: -2.474 }, 2.117);
+    tl.set("#cs-s0", { x: 0.697, y: 1.071, rotation: -1.852 }, 2.242);
+    tl.set("#cs-s0", { x: 0.656, y: 0.879, rotation: -1.499 }, 2.367);
+    tl.set("#cs-s0", { x: -1.061, y: 0.899, rotation: -2.116 }, 2.492);
+    tl.set("#cs-s0", { x: 1.212, y: -1.201, rotation: -2.003 }, 2.617);
+    tl.set("#cs-s0", { x: 1.143, y: 0.246, rotation: -1.859 }, 2.742);
+    tl.set("#cs-s0", { x: 0.398, y: -1.095, rotation: -2.384 }, 2.867);
+    tl.set("#cs-s0", { x: 0.644, y: 0.444, rotation: -1.879 }, 2.992);
+    tl.set("#cs-s0", { x: -0.453, y: -1.471, rotation: -2.243 }, 3.117);
+    tl.set("#cs-s0", { x: -1.226, y: -1.173, rotation: -1.777 }, 3.242);
+    tl.set("#cs-s0", { x: -0.008, y: -0.995, rotation: -2.38 }, 3.367);
+    tl.set("#cs-s0", { x: 0.867, y: 0.729, rotation: -2.353 }, 3.492);
+    tl.set("#cs-s0", { x: -0.933, y: 1.666, rotation: -2.395 }, 3.617);
+    tl.set("#cs-s0", { x: 0.257, y: -0.517, rotation: -2.006 }, 3.742);
+    tl.set("#cs-s0", { x: -1.895, y: -0.154, rotation: -1.887 }, 3.867);
+    tl.set("#cs-s0", { x: -1.724, y: 0.422, rotation: -1.537 }, 3.992);
+    tl.set("#cs-s0", { x: -1.561, y: -1.122, rotation: -1.657 }, 4.117);
+    tl.set("#cs-s0", { x: 0.258, y: 0.879, rotation: -1.746 }, 4.242);
+    tl.set("#cs-s0", { x: 1.402, y: 0.094, rotation: -2.505 }, 4.367);
+    tl.set("#cs-s0", { x: -0.463, y: -1.811, rotation: -2.233 }, 4.492);
+    tl.set("#cs-s0", { x: 0.329, y: 0.83, rotation: -1.631 }, 4.617);
+    tl.set("#cs-s0", { x: 1.445, y: 1.683, rotation: -2.598 }, 4.742);
+    tl.set("#cs-s0", { x: 0.552, y: -1.583, rotation: -2.234 }, 4.867);
+    tl.set("#cs-s0", { x: -0.684, y: 0.696, rotation: -2.44 }, 4.992);
+    tl.set("#cs-s0", { x: -0.595, y: -1.811, rotation: -1.516 }, 5.117);
+    tl.set("#cs-s0", { x: -1.516, y: 0.561, rotation: -2.56 }, 5.242);
+    tl.set("#cs-s0", { x: -1.78, y: 1.48, rotation: -1.475 }, 5.367);
+    tl.set("#cs-s0", { x: 0.281, y: -1.389, rotation: -2.558 }, 5.492);
+    tl.set("#cs-s0", { x: -1.668, y: 1.623, rotation: -1.711 }, 5.617);
+    tl.set("#cs-s0", { x: -1.959, y: 0.18, rotation: -2.034 }, 5.742);
+    tl.set("#cs-s0", { x: 1.073, y: -0.049, rotation: -1.826 }, 5.867);
+    tl.set("#cs-s0", { x: 1.097, y: -1.399, rotation: -1.788 }, 5.992);
+    tl.set("#cs-s0", { x: -0.222, y: 1.797, rotation: -1.418 }, 6.117);
+    tl.set("#cs-s0", { x: -1.217, y: -0.794, rotation: -1.419 }, 6.242);
+    tl.set("#cs-s0", { x: -0.222, y: 0.495, rotation: -2.489 }, 6.367);
+    tl.set("#cs-s0", { x: 0.432, y: -0.67, rotation: -1.728 }, 6.492);
+    tl.set("#cs-s0", { x: -1.591, y: 1.379, rotation: -2.237 }, 6.617);
+    tl.set("#cs-s0", { x: -0.623, y: 0.306, rotation: -2.315 }, 6.742);
+    tl.set("#cs-s0", { x: 1.002, y: 1.781, rotation: -1.462 }, 6.867);
+    tl.set("#cs-s0", { x: 0.952, y: -0.532, rotation: -1.579 }, 6.992);
+    tl.set("#cs-s0", { x: 0.892, y: -0.966, rotation: -2.166 }, 7.117);
+    tl.set("#cs-s0", { x: -1.511, y: -1.853, rotation: -1.522 }, 7.242);
+    tl.set("#cs-s0", { x: -0.589, y: -1.527, rotation: -1.547 }, 7.367);
+    tl.set("#cs-s0", { x: 1.323, y: 1.679, rotation: -1.742 }, 7.492);
+    tl.set("#cs-s0", { x: 1.893, y: 1.431, rotation: -1.606 }, 7.617);
+    tl.set("#cs-s0", { x: -1.213, y: -0.604, rotation: -1.84 }, 7.742);
+    tl.set("#cs-s0", { x: 1.672, y: 1.24, rotation: -1.943 }, 7.867);
+    tl.set("#cs-s0", { x: 0.214, y: 0.631, rotation: -1.415 }, 7.992);
+    tl.set("#cs-s0", { x: 0.08, y: -0.765, rotation: -2.157 }, 8.117);
+    tl.set("#cs-s0", { x: -1.063, y: -1.282, rotation: -2.469 }, 8.242);
+    tl.set("#cs-s0", { x: -1.549, y: 0.748, rotation: -1.85 }, 8.367);
+    tl.set("#cs-s0", { x: 0.289, y: -1.01, rotation: -2.2 }, 8.492);
+    tl.set("#cs-s0", { x: -1.882, y: -0.887, rotation: -1.82 }, 8.617);
+    tl.set("#cs-s0", { x: 1.605, y: -1.219, rotation: -1.409 }, 8.742);
+    tl.set("#cs-s0", { x: 0.415, y: -0.337, rotation: -1.668 }, 8.867);
+    tl.set("#cs-s0", { x: 0.217, y: -0.576, rotation: -2.096 }, 8.992);
+    tl.set("#cs-s0", { x: -1.325, y: -0.269, rotation: -2.194 }, 9.117);
+    tl.set("#cs-s0", { x: 1.458, y: -1.748, rotation: -1.461 }, 9.242);
+    tl.fromTo("#cs-s1", { opacity: 0, scale: 0.2, rotation: -17, xPercent: 0 }, { opacity: 1, scale: 1, rotation: -3, xPercent: 0, duration: 0.34, ease: "back.out(2.4)" }, 3.052);
+    tl.set("#cs-s1", { x: -1.768, y: 0.652, rotation: -2.797 }, 3.452);
+    tl.set("#cs-s1", { x: -1.338, y: 0.598, rotation: -2.503 }, 3.577);
+    tl.set("#cs-s1", { x: 0.417, y: -0.242, rotation: -3.478 }, 3.702);
+    tl.set("#cs-s1", { x: 1.163, y: -0.203, rotation: -2.823 }, 3.827);
+    tl.set("#cs-s1", { x: -1.434, y: -1.618, rotation: -2.437 }, 3.952);
+    tl.set("#cs-s1", { x: -1.706, y: 1.18, rotation: -3.021 }, 4.077);
+    tl.set("#cs-s1", { x: -1.988, y: 1.858, rotation: -2.874 }, 4.202);
+    tl.set("#cs-s1", { x: -0.613, y: -1.918, rotation: -2.697 }, 4.327);
+    tl.set("#cs-s1", { x: 0.086, y: -0.481, rotation: -3.189 }, 4.452);
+    tl.set("#cs-s1", { x: 1.776, y: -0.164, rotation: -2.65 }, 4.577);
+    tl.set("#cs-s1", { x: -1.876, y: 0.699, rotation: -2.981 }, 4.702);
+    tl.set("#cs-s1", { x: -1.204, y: -0.225, rotation: -2.482 }, 4.827);
+    tl.set("#cs-s1", { x: 1.458, y: -1.27, rotation: -3.051 }, 4.952);
+    tl.set("#cs-s1", { x: -0.222, y: -0.768, rotation: -2.991 }, 5.077);
+    tl.set("#cs-s1", { x: -0.578, y: -1.053, rotation: -2.999 }, 5.202);
+    tl.set("#cs-s1", { x: -1.944, y: -0.458, rotation: -2.577 }, 5.327);
+    tl.set("#cs-s1", { x: 1.348, y: -1.318, rotation: -2.425 }, 5.452);
+    tl.set("#cs-s1", { x: -1.035, y: -1.964, rotation: -3.242 }, 5.577);
+    tl.set("#cs-s1", { x: 0.571, y: -0.73, rotation: -3.329 }, 5.702);
+    tl.set("#cs-s1", { x: -0.164, y: 0.049, rotation: -3.384 }, 5.827);
+    tl.set("#cs-s1", { x: -1.576, y: -1.958, rotation: -2.91 }, 5.952);
+    tl.set("#cs-s1", { x: -1.997, y: -1.086, rotation: -2.605 }, 6.077);
+    tl.set("#cs-s1", { x: 0.239, y: 0.333, rotation: -3.169 }, 6.202);
+    tl.set("#cs-s1", { x: -1.2, y: -0.036, rotation: -2.903 }, 6.327);
+    tl.set("#cs-s1", { x: -0.649, y: -0.525, rotation: -2.506 }, 6.452);
+    tl.set("#cs-s1", { x: -0.44, y: 0.533, rotation: -2.678 }, 6.577);
+    tl.set("#cs-s1", { x: 1.093, y: 0.803, rotation: -2.92 }, 6.702);
+    tl.set("#cs-s1", { x: 1.616, y: 1.953, rotation: -2.732 }, 6.827);
+    tl.set("#cs-s1", { x: -1.203, y: 1.65, rotation: -2.813 }, 6.952);
+    tl.set("#cs-s1", { x: -1.698, y: 1.559, rotation: -2.663 }, 7.077);
+    tl.set("#cs-s1", { x: 1.798, y: -0.652, rotation: -2.983 }, 7.202);
+    tl.set("#cs-s1", { x: -1.049, y: 0.683, rotation: -3.272 }, 7.327);
+    tl.set("#cs-s1", { x: -0.572, y: -0.769, rotation: -3.031 }, 7.452);
+    tl.set("#cs-s1", { x: 0.896, y: 0.659, rotation: -2.959 }, 7.577);
+    tl.set("#cs-s1", { x: 1.022, y: -1.367, rotation: -2.556 }, 7.702);
+    tl.set("#cs-s1", { x: 1.471, y: -1.18, rotation: -2.523 }, 7.827);
+    tl.set("#cs-s1", { x: -0.089, y: -1.113, rotation: -3.56 }, 7.952);
+    tl.set("#cs-s1", { x: -1.991, y: 0.5, rotation: -2.766 }, 8.077);
+    tl.set("#cs-s1", { x: 1.43, y: 1.326, rotation: -3.241 }, 8.202);
+    tl.set("#cs-s1", { x: -0.157, y: -0.968, rotation: -3.286 }, 8.327);
+    tl.set("#cs-s1", { x: -1.087, y: -0.716, rotation: -2.4 }, 8.452);
+    tl.set("#cs-s1", { x: 0.307, y: -0.251, rotation: -2.484 }, 8.577);
+    tl.set("#cs-s1", { x: 1.691, y: -1.907, rotation: -3.037 }, 8.702);
+    tl.set("#cs-s1", { x: 0.733, y: -0.016, rotation: -3.56 }, 8.827);
+    tl.set("#cs-s1", { x: -0.901, y: -0.912, rotation: -3.552 }, 8.952);
+    tl.set("#cs-s1", { x: -1.544, y: 1.071, rotation: -2.513 }, 9.077);
+    tl.set("#cs-s1", { x: 0.47, y: -0.399, rotation: -3.544 }, 9.202);
+    tl.fromTo("#cs-s2", { opacity: 0, scale: 0.2, rotation: -12, xPercent: 0 }, { opacity: 1, scale: 1, rotation: 2, xPercent: 0, duration: 0.34, ease: "back.out(2.4)" }, 4.161);
+    tl.set("#cs-s2", { x: -1.191, y: 0.343, rotation: 2.456 }, 4.561);
+    tl.set("#cs-s2", { x: -0.862, y: 0.966, rotation: 2.386 }, 4.686);
+    tl.set("#cs-s2", { x: -0.876, y: -0.866, rotation: 1.747 }, 4.811);
+    tl.set("#cs-s2", { x: 0.435, y: 0.516, rotation: 2.238 }, 4.936);
+    tl.set("#cs-s2", { x: 0.736, y: -1.223, rotation: 1.96 }, 5.061);
+    tl.set("#cs-s2", { x: 1.695, y: -0.416, rotation: 1.412 }, 5.186);
+    tl.set("#cs-s2", { x: 0.978, y: 0.605, rotation: 2.295 }, 5.311);
+    tl.set("#cs-s2", { x: 0.251, y: -0.495, rotation: 1.509 }, 5.436);
+    tl.set("#cs-s2", { x: 1.182, y: 1.951, rotation: 1.953 }, 5.561);
+    tl.set("#cs-s2", { x: 1.437, y: 1.61, rotation: 1.727 }, 5.686);
+    tl.set("#cs-s2", { x: -1.317, y: 0.149, rotation: 2.533 }, 5.811);
+    tl.set("#cs-s2", { x: -1.414, y: -0.765, rotation: 2.468 }, 5.936);
+    tl.set("#cs-s2", { x: -1.187, y: 0.533, rotation: 2.035 }, 6.061);
+    tl.set("#cs-s2", { x: 1.031, y: 1.711, rotation: 1.732 }, 6.186);
+    tl.set("#cs-s2", { x: -1.094, y: 0.435, rotation: 2.059 }, 6.311);
+    tl.set("#cs-s2", { x: -1.894, y: -1.628, rotation: 2.317 }, 6.436);
+    tl.set("#cs-s2", { x: 0.296, y: 1.189, rotation: 1.806 }, 6.561);
+    tl.set("#cs-s2", { x: -0.856, y: -1.448, rotation: 2.225 }, 6.686);
+    tl.set("#cs-s2", { x: 0.315, y: 0.128, rotation: 1.674 }, 6.811);
+    tl.set("#cs-s2", { x: 1.478, y: -0.417, rotation: 1.854 }, 6.936);
+    tl.set("#cs-s2", { x: 0.297, y: -1.415, rotation: 2.065 }, 7.061);
+    tl.set("#cs-s2", { x: -1.559, y: -1.2, rotation: 1.607 }, 7.186);
+    tl.set("#cs-s2", { x: 1.576, y: 1.894, rotation: 2.178 }, 7.311);
+    tl.set("#cs-s2", { x: -0.632, y: 1.535, rotation: 1.881 }, 7.436);
+    tl.set("#cs-s2", { x: 1.484, y: -0.611, rotation: 2.414 }, 7.561);
+    tl.set("#cs-s2", { x: 1.591, y: 1.122, rotation: 1.877 }, 7.686);
+    tl.set("#cs-s2", { x: 1.355, y: 0.402, rotation: 1.971 }, 7.811);
+    tl.set("#cs-s2", { x: -1.557, y: -1.105, rotation: 1.996 }, 7.936);
+    tl.set("#cs-s2", { x: -1.478, y: -1.733, rotation: 2.451 }, 8.061);
+    tl.set("#cs-s2", { x: -0.741, y: 0.185, rotation: 1.437 }, 8.186);
+    tl.set("#cs-s2", { x: -1.681, y: -1.683, rotation: 1.853 }, 8.311);
+    tl.set("#cs-s2", { x: 1.371, y: -1.672, rotation: 1.8 }, 8.436);
+    tl.set("#cs-s2", { x: -1.921, y: 1.886, rotation: 1.778 }, 8.561);
+    tl.set("#cs-s2", { x: -1.888, y: -1.344, rotation: 2.286 }, 8.686);
+    tl.set("#cs-s2", { x: -0.864, y: -1.694, rotation: 1.424 }, 8.811);
+    tl.set("#cs-s2", { x: -1.183, y: -1.498, rotation: 2.093 }, 8.936);
+    tl.set("#cs-s2", { x: -1.178, y: 0.912, rotation: 2.393 }, 9.061);
+    tl.set("#cs-s2", { x: 0.817, y: -0.799, rotation: 1.623 }, 9.186);
+    tl.fromTo("#cs-s3", { opacity: 0, scale: 0.2, rotation: -16, xPercent: 0 }, { opacity: 1, scale: 1, rotation: -2, xPercent: 0, duration: 0.34, ease: "back.out(2.4)" }, 5.527);
+    tl.set("#cs-s3", { x: -1.529, y: -0.964, rotation: -2.516 }, 5.927);
+    tl.set("#cs-s3", { x: 1.448, y: -1.916, rotation: -1.525 }, 6.052);
+    tl.set("#cs-s3", { x: -0.584, y: -1.988, rotation: -2.503 }, 6.177);
+    tl.set("#cs-s3", { x: -1.959, y: 0.486, rotation: -2.551 }, 6.302);
+    tl.set("#cs-s3", { x: -1.01, y: -0.827, rotation: -2.368 }, 6.427);
+    tl.set("#cs-s3", { x: -0.069, y: -0.26, rotation: -1.454 }, 6.552);
+    tl.set("#cs-s3", { x: -1.472, y: -0.147, rotation: -1.71 }, 6.677);
+    tl.set("#cs-s3", { x: 0.45, y: 1.179, rotation: -1.435 }, 6.802);
+    tl.set("#cs-s3", { x: -0.638, y: 1.385, rotation: -2.53 }, 6.927);
+    tl.set("#cs-s3", { x: 0.932, y: -1.864, rotation: -2.094 }, 7.052);
+    tl.set("#cs-s3", { x: -1.174, y: 1.101, rotation: -2.028 }, 7.177);
+    tl.set("#cs-s3", { x: -1.289, y: -0.054, rotation: -1.831 }, 7.302);
+    tl.set("#cs-s3", { x: -1.747, y: 0.337, rotation: -2.204 }, 7.427);
+    tl.set("#cs-s3", { x: -0.881, y: -0.06, rotation: -1.446 }, 7.552);
+    tl.set("#cs-s3", { x: -1.024, y: 0.424, rotation: -1.457 }, 7.677);
+    tl.set("#cs-s3", { x: -0.51, y: -0.547, rotation: -1.738 }, 7.802);
+    tl.set("#cs-s3", { x: -1.672, y: -1.304, rotation: -1.789 }, 7.927);
+    tl.set("#cs-s3", { x: 1.157, y: -0.182, rotation: -2.308 }, 8.052);
+    tl.set("#cs-s3", { x: 1.644, y: 0.487, rotation: -1.598 }, 8.177);
+    tl.set("#cs-s3", { x: 1.454, y: -1.632, rotation: -1.556 }, 8.302);
+    tl.set("#cs-s3", { x: -1.745, y: -0.87, rotation: -1.684 }, 8.427);
+    tl.set("#cs-s3", { x: 1.714, y: 0.437, rotation: -1.482 }, 8.552);
+    tl.set("#cs-s3", { x: 1.497, y: -0.043, rotation: -1.649 }, 8.677);
+    tl.set("#cs-s3", { x: -0.73, y: -0.642, rotation: -1.685 }, 8.802);
+    tl.set("#cs-s3", { x: 0.701, y: 0.304, rotation: -2.291 }, 8.927);
+    tl.set("#cs-s3", { x: -0.544, y: 0.463, rotation: -1.767 }, 9.052);
+    tl.set("#cs-s3", { x: 1.202, y: 1.502, rotation: -2.012 }, 9.177);
+    tl.fromTo("#cs-s4", { opacity: 0, scale: 0.2, rotation: -12, xPercent: 0 }, { opacity: 1, scale: 1, rotation: 2, xPercent: 0, duration: 0.34, ease: "back.out(2.4)" }, 6.806);
+    tl.set("#cs-s4", { x: -0.395, y: 1.087, rotation: 1.474 }, 7.206);
+    tl.set("#cs-s4", { x: 0.332, y: 0.886, rotation: 2.391 }, 7.331);
+    tl.set("#cs-s4", { x: 1.05, y: -1.437, rotation: 1.637 }, 7.456);
+    tl.set("#cs-s4", { x: -0.574, y: -0.212, rotation: 2.115 }, 7.581);
+    tl.set("#cs-s4", { x: 1.125, y: -1.775, rotation: 1.923 }, 7.706);
+    tl.set("#cs-s4", { x: -0.185, y: -0.459, rotation: 1.561 }, 7.831);
+    tl.set("#cs-s4", { x: 1.163, y: 1.404, rotation: 1.53 }, 7.956);
+    tl.set("#cs-s4", { x: -1.165, y: 1.48, rotation: 2.33 }, 8.081);
+    tl.set("#cs-s4", { x: -1.503, y: 1.436, rotation: 2.06 }, 8.206);
+    tl.set("#cs-s4", { x: 1.817, y: -1.062, rotation: 2.421 }, 8.331);
+    tl.set("#cs-s4", { x: -1.539, y: -0.347, rotation: 1.512 }, 8.456);
+    tl.set("#cs-s4", { x: -1.905, y: 1.247, rotation: 2.234 }, 8.581);
+    tl.set("#cs-s4", { x: -1.613, y: 1.388, rotation: 1.487 }, 8.706);
+    tl.set("#cs-s4", { x: 1.003, y: 1.742, rotation: 2.17 }, 8.831);
+    tl.set("#cs-s4", { x: -0.39, y: -0.025, rotation: 2.383 }, 8.956);
+    tl.set("#cs-s4", { x: -0.125, y: 1.755, rotation: 1.427 }, 9.081);
+    tl.set("#cs-s4", { x: -0.537, y: 0.747, rotation: 2.202 }, 9.206);
+
+    window.__timelines["package"] = tl;
+  </script>
+</template>

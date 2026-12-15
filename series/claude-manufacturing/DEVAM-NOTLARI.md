@@ -121,7 +121,8 @@ Sevim'in isteği: Kahveyi kar deliğine dökme videosu gibi "tatmin edici fiziks
 | 06 NCR Write-up | ✅ **v5 + viral hook** (76 sn) | ✅ eski format |
 | 07 Root Cause & CAPA | 🟡 önizleme hazır (77.6 sn); hareketli hook klipleri bekleniyor | ✅ eski format |
 | 08 Supplier Quote Request | ✅ **gerçekçi stil** (79 sn) | ⏳ |
-| 09–17 | ⏳ (metinler hazır) | ⏳ (metinler hazır) |
+| 09 Breakdown Diagnosis | ✅ **gerçekçi stil** (72 sn) | ⏳ |
+| 10–17 | ⏳ (metinler hazır) | ⏳ (metinler hazır) |
 
 "Eski format" EN videoları v5 kolaj stilinde değil. Sevim isterse v5'e yeniden yapılır: Sevim -- 12, yeni Higgsfield görselleri, İngilizce TTS.
 
@@ -158,3 +159,10 @@ Sevim'in isteği: Kahveyi kar deliğine dökme videosu gibi "tatmin edici fiziks
 - Ep08 klipleri: quotes 45926, puzzle 46504, package 22827, blueprint 23406, inventory 4705, forklift 45848, calc 47416, sign 38512 (+ Higgsfield email.jpg).
 - Hareketli hook artık stok videoyla karşılanıyor (ücretsiz).
 - Ep08 son: 79.2 sn, −14.0 LUFS, moov@36, siyah kare yok. Harcama: HeyGen ~$0.10, Higgsfield 1.5 kredi.
+
+## Ep09 (2026-12-15)
+- Hook: araba arızası/usta ("Ses ne zaman başladı? En son ne değişti?") → fabrika makinesi ("süre tamirde değil, nedeni bulmakta").
+- Mixkit: car 13270, machine 17675, estop 2244, screens 46746 (x=0.95), notes 4953 (zaten dikey, sadece ölçekle), lathe 2235, team 23693, panel 2243, tech 4716.
+- Kırpma uyarısı: yatay klipte konu kenardaysa x oranını ayarla; bazı Mixkit klipleri dikey gelir.
+- Kalıp: önceki bölümün make_storyboard.py'sini kopyala; SHIFT = (hook + yüz sorusu kelime sayısı) − 6; gövde ofseti = SHIFT + 48 + 6 − hook kelime sayısı... en kolayı build sonrası words.timeline.json'dan id'leri kontrol etmek.
+- 72.3 sn, −14.0 LUFS, moov@36, siyah kare yok. Harcama: HeyGen ~$0.10, görüntü $0.

@@ -1,0 +1,111 @@
+{
+  "source": "assets/source.mp4",
+  "source_note": "Pro Atolier tanıtım filmi (47.7 sn, 1080x1920). Sahne haritası: A 0-4 yorgun yüz · B 4-7.4 elle çizim · C 7.4-9 telefon/mesaj · D 9-11.4 iç çekme, kâğıt yığını · E 11.4-15.4 profil, tablet · F 15.4-25.5 laptopta Pro Atolier · G 25.46-31.66 ekran kaydı (adım 1: 25.46-26.4, 2: 26.4-29.25, 3: 29.25-30.16, 4: 30.16-31.66) · H 31.7-34 yazıcı · I 34-35.7 panoya asma · J 35.7-39.7 atölyede teslim · K 39.7-42.2 masada çizimler · L 42.2-43.7 müşteri toplantısı · M 43.7-47.7 yürüyerek çıkış",
+  "cuts": {
+    "ad1-bursa-tasarimci": {
+      "kind": "ad",
+      "audience": "Bursa moda tasarımcıları",
+      "shots": [[7.4, 9.0], [1.0, 2.4], [4.2, 5.6], [9.0, 10.4], [16.5, 18.5], [26.6, 28.1], [30.2, 31.6], [32.0, 33.4], [42.2, 43.7], [44.0, 45.4]],
+      "overlays": [
+        {"t": 0.0, "d": 1.6, "kind": "title", "text": "Saat 23:40", "y": 1080},
+        {"t": 0.15, "d": 2.9, "kind": "bubble", "from": "Patron", "text": "Yarın 09:00'da 20 ürünün teknik çizimi masada olsun."},
+        {"t": 3.1, "d": 1.4, "kind": "title", "text": "Elle çizsen sabahı bulur."},
+        {"t": 4.5, "d": 1.4, "kind": "title", "text": "Ya da…"},
+        {"t": 6.0, "d": 2.0, "kind": "title", "text": "20 fotoğrafı yükle.", "acc": "Pro Atolier"},
+        {"t": 8.0, "d": 1.5, "kind": "step", "n": 2, "text": "Çizim stilini seç"},
+        {"t": 9.5, "d": 1.4, "kind": "step", "n": 4, "text": "20 teknik çizim. Hazır."},
+        {"t": 10.9, "d": 1.5, "kind": "title", "text": "Yazdır."},
+        {"t": 12.4, "d": 2.9, "kind": "title", "text": "09:00. Hepsi masada."},
+        {"t": 15.3, "d": 3.2, "kind": "cta", "head": "Bir ürün fotoğrafını DM'den gönder.", "sub": "İlk teknik çizimin bizden."}
+      ],
+      "sfx": [[0.15, "ding"]]
+    },
+    "ad2-bursa-fabrika": {
+      "kind": "ad",
+      "audience": "Bursa fast fashion fabrika sahipleri",
+      "shots": [[35.7, 37.5], [9.0, 10.4], [4.2, 5.6], [25.5, 26.4], [26.6, 28.0], [30.2, 31.6], [34.0, 35.6], [39.8, 41.2], [42.2, 43.7]],
+      "overlays": [
+        {"t": 0.0, "d": 1.8, "kind": "title", "text": "Numune hazır.", "acc": "Teknik dosya?"},
+        {"t": 1.8, "d": 1.4, "kind": "title", "text": "Tasarımcın hâlâ elle çiziyor."},
+        {"t": 3.2, "d": 1.4, "kind": "title", "text": "Her ürün için saatler."},
+        {"t": 4.6, "d": 0.9, "kind": "step", "n": 1, "text": "20 fotoğraf yükle"},
+        {"t": 5.5, "d": 1.4, "kind": "step", "n": 2, "text": "Stili seç"},
+        {"t": 6.9, "d": 1.4, "kind": "step", "n": 3, "text": "Dakikalar içinde teknik çizim"},
+        {"t": 8.3, "d": 1.6, "kind": "title", "text": "PNG · ZIP · PDF teknik föy"},
+        {"t": 9.9, "d": 2.9, "kind": "title", "text": "Koleksiyon dosyası", "acc": "aynı gün."},
+        {"t": 12.8, "d": 3.4, "kind": "cta", "head": "1 çizim = 1 kredi. Abonelik yok.", "sub": "Ekibin için demo: DM'den yaz."}
+      ],
+      "sfx": []
+    },
+    "ad3-istanbul-tasarimci": {
+      "kind": "ad",
+      "audience": "İstanbul moda tasarımcıları",
+      "shots": [[0.0, 2.0], [4.0, 6.0], [12.0, 14.0], [19.0, 21.0], [30.2, 31.6], [34.0, 35.5], [37.5, 39.3], [44.0, 46.0]],
+      "overlays": [
+        {"t": 0.0, "d": 2.0, "kind": "title", "text": "Teknik çizime harcanan", "acc": "geceler bitsin."},
+        {"t": 2.0, "d": 2.0, "kind": "title", "text": "Cetvel. Kalem. Silgi. Tekrar."},
+        {"t": 4.0, "d": 2.0, "kind": "title", "text": "Sen ürün fotoğrafını yükle."},
+        {"t": 6.0, "d": 2.0, "kind": "title", "text": "Pro Atolier çizsin.", "y": 1120},
+        {"t": 8.0, "d": 1.4, "kind": "step", "n": 4, "text": "Teknik çizim hazır"},
+        {"t": 9.4, "d": 1.5, "kind": "title", "text": "Panoya."},
+        {"t": 10.9, "d": 1.8, "kind": "title", "text": "Atölyeye."},
+        {"t": 12.7, "d": 2.0, "kind": "title", "text": "Geceler sana kalsın."},
+        {"t": 14.7, "d": 3.2, "kind": "cta", "head": "Bir ürün fotoğrafını DM'den gönder.", "sub": "İlk teknik çizimin bizden."}
+      ],
+      "sfx": []
+    },
+    "reel1-gece-mesaisi": {
+      "kind": "reel",
+      "audience": "organik — hikâye",
+      "shots": [[0.0, 2.5], [7.4, 9.0], [9.0, 11.0], [4.0, 6.5], [11.6, 14.0], [15.5, 19.5], [25.46, 31.66], [32.0, 34.0], [34.0, 35.7], [36.0, 38.5], [42.2, 43.7], [44.0, 47.5]],
+      "overlays": [
+        {"t": 0.0, "d": 2.5, "kind": "title", "text": "23:40.", "acc": "Hâlâ ofisteyim."},
+        {"t": 2.6, "d": 2.8, "kind": "bubble", "from": "Patron", "text": "Yarın sabah toplantıda 20 teknik çizim lazım."},
+        {"t": 4.6, "d": 1.5, "kind": "title", "text": "20 ürün. Tek gece."},
+        {"t": 6.1, "d": 2.5, "kind": "title", "text": "Elle yetişmez."},
+        {"t": 8.6, "d": 2.4, "kind": "title", "text": "Pro Atolier'i açtım."},
+        {"t": 11.0, "d": 4.0, "kind": "title", "text": "Fotoğrafları yükledim.", "y": 1130},
+        {"t": 15.0, "d": 0.94, "kind": "step", "n": 1, "text": "Fotoğrafları yükle"},
+        {"t": 15.94, "d": 2.85, "kind": "step", "n": 2, "text": "Çizim stilini seç"},
+        {"t": 18.79, "d": 0.91, "kind": "step", "n": 3, "text": "Üret"},
+        {"t": 19.7, "d": 1.5, "kind": "step", "n": 4, "text": "Teknik çizimler hazır"},
+        {"t": 21.2, "d": 3.7, "kind": "title", "text": "Yazdırdım. Panoya astım."},
+        {"t": 24.9, "d": 2.5, "kind": "title", "text": "Atölyeye teslim."},
+        {"t": 27.4, "d": 1.5, "kind": "title", "text": "09:00 toplantı."},
+        {"t": 28.9, "d": 3.5, "kind": "title", "text": "Müşteri onayladı.", "acc": "Ben uyudum."},
+        {"t": 32.4, "d": 2.6, "kind": "cta", "head": "Teknik çizimi bırak, tasarıma dön.", "sub": "Takip et · proatolier.com"}
+      ],
+      "sfx": [[2.6, "ding"]]
+    },
+    "reel2-elle-vs-ai": {
+      "kind": "reel",
+      "audience": "organik — karşılaştırma",
+      "shots": [[4.0, 7.4], [9.0, 10.8], [25.46, 26.4], [26.6, 28.0], [30.16, 31.66], [32.0, 33.6], [34.0, 35.6]],
+      "overlays": [
+        {"t": 0.0, "d": 3.4, "kind": "vs", "tag": "ELLE", "text": "Cetvel, kalem, saatler."},
+        {"t": 3.4, "d": 1.8, "kind": "title", "text": "20 ürün = bütün gece"},
+        {"t": 5.2, "d": 4.7, "kind": "vs", "tag": "PRO ATOLIER", "text": "Fotoğraf yükle → teknik çizim", "screen": true},
+        {"t": 9.9, "d": 1.6, "kind": "title", "text": "Yazdır."},
+        {"t": 11.5, "d": 1.6, "kind": "title", "text": "Panoya as."},
+        {"t": 13.1, "d": 2.8, "kind": "cta", "head": "Senin masanda hangisi var?", "sub": "Yorumlara yaz · proatolier.com"}
+      ],
+      "sfx": []
+    },
+    "reel3-4-adim": {
+      "kind": "reel",
+      "audience": "organik — nasıl yapılır",
+      "shots": [[15.5, 18.0], [25.46, 26.4], [26.4, 29.25], [29.25, 30.16], [30.16, 31.66], [39.8, 41.6], [34.0, 35.7]],
+      "overlays": [
+        {"t": 0.0, "d": 2.5, "kind": "title", "text": "Fotoğraftan teknik çizim:", "acc": "4 adım."},
+        {"t": 2.5, "d": 0.94, "kind": "step", "n": 1, "text": "20'ye kadar fotoğraf yükle"},
+        {"t": 3.44, "d": 2.85, "kind": "step", "n": 2, "text": "Stil seç: Vektörel · Flat · Line Art · Üretim"},
+        {"t": 6.29, "d": 0.91, "kind": "step", "n": 3, "text": "Üret"},
+        {"t": 7.2, "d": 1.5, "kind": "step", "n": 4, "text": "İndir: PNG · ZIP · PDF föy"},
+        {"t": 8.7, "d": 1.8, "kind": "title", "text": "Her çizim arşivine kaydedilir."},
+        {"t": 10.5, "d": 1.7, "kind": "title", "text": "Varyasyon iste: \"yakayı değiştir\""},
+        {"t": 12.2, "d": 2.8, "kind": "cta", "head": "Kaydet, lazım olacak.", "sub": "Takip et · proatolier.com"}
+      ],
+      "sfx": []
+    }
+  }
+}

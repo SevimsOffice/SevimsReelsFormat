@@ -122,7 +122,8 @@ Sevim'in isteği: Kahveyi kar deliğine dökme videosu gibi "tatmin edici fiziks
 | 07 Root Cause & CAPA | 🟡 önizleme hazır (77.6 sn); hareketli hook klipleri bekleniyor | ✅ eski format |
 | 08 Supplier Quote Request | ✅ **gerçekçi stil** (79 sn) | ⏳ |
 | 09 Breakdown Diagnosis | ✅ **gerçekçi stil** (72 sn) | ⏳ |
-| 10–17 | ⏳ (metinler hazır) | ⏳ (metinler hazır) |
+| 10 Daily Production Report | ✅ **gerçekçi stil** (71 sn) | ⏳ |
+| 11–17 | ⏳ (metinler hazır) | ⏳ (metinler hazır) |
 
 "Eski format" EN videoları v5 kolaj stilinde değil. Sevim isterse v5'e yeniden yapılır: Sevim -- 12, yeni Higgsfield görselleri, İngilizce TTS.
 
@@ -166,3 +167,8 @@ Sevim'in isteği: Kahveyi kar deliğine dökme videosu gibi "tatmin edici fiziks
 - Kırpma uyarısı: yatay klipte konu kenardaysa x oranını ayarla; bazı Mixkit klipleri dikey gelir.
 - Kalıp: önceki bölümün make_storyboard.py'sini kopyala; SHIFT = (hook + yüz sorusu kelime sayısı) − 6; gövde ofseti = SHIFT + 48 + 6 − hook kelime sayısı... en kolayı build sonrası words.timeline.json'dan id'leri kontrol etmek.
 - 72.3 sn, −14.0 LUFS, moov@36, siyah kare yok. Harcama: HeyGen ~$0.10, görüntü $0.
+
+## Ep10 (2026-12-25)
+- Hook: fırıncı 04:00'te kalkar, ekmek hazır → sabah raporu da hazır olmalı, siz karar verin.
+- Mixkit: bread 43039, paper 41188, graph 22835, line 14785 (x=0.05), robot 47257, boxes 20770, calc 38490, team 46442.
+- 71.2 sn, −14.0 LUFS, moov@36, siyah kare yok. Harcama: HeyGen ~$0.10, görüntü $0.

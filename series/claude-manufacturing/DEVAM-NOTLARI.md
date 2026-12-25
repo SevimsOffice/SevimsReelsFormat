@@ -123,7 +123,8 @@ Sevim'in isteği: Kahveyi kar deliğine dökme videosu gibi "tatmin edici fiziks
 | 08 Supplier Quote Request | ✅ **gerçekçi stil** (79 sn) | ⏳ |
 | 09 Breakdown Diagnosis | ✅ **gerçekçi stil** (72 sn) | ⏳ |
 | 10 Daily Production Report | ✅ **gerçekçi stil** (71 sn) | ⏳ |
-| 11–17 | ⏳ (metinler hazır) | ⏳ (metinler hazır) |
+| 11 Design Space Explore | ✅ **gerçekçi stil** (74 sn) | ⏳ |
+| 12–17 | ⏳ (metinler hazır) | ⏳ (metinler hazır) |
 
 "Eski format" EN videoları v5 kolaj stilinde değil. Sevim isterse v5'e yeniden yapılır: Sevim -- 12, yeni Higgsfield görselleri, İngilizce TTS.
 
@@ -172,3 +173,13 @@ Sevim'in isteği: Kahveyi kar deliğine dökme videosu gibi "tatmin edici fiziks
 - Hook: fırıncı 04:00'te kalkar, ekmek hazır → sabah raporu da hazır olmalı, siz karar verin.
 - Mixkit: bread 43039, paper 41188, graph 22835, line 14785 (x=0.05), robot 47257, boxes 20770, calc 38490, team 46442.
 - 71.2 sn, −14.0 LUFS, moov@36, siyah kare yok. Harcama: HeyGen ~$0.10, görüntü $0.
+
+## KURALLAR (Sevim, 2026-12-25) — her bölümde uy
+- **Higgsfield'ı izin almadan KULLANMA** (görsel ya da video). Görüntü kaynağı: ücretsiz Mixkit videoları ve repodaki mevcut görseller.
+- **Hook konusu hedef kitleden olmalı:** fabrika, üretim, mühendis, bakım, satın alma, muhasebeci, girişimci, ofis/iş hayatı. Fırıncı, ayakkabıcı gibi ilgisiz meslekler yok. (Ep10 fırıncı hook'u Sevim'in onayıyla kaldı.)
+
+## Ep11 (2026-12-25)
+- Hook (hedef kitleden): "Çoğu mühendis tek bir tasarım çizer, onaylatır ve sorunu üretimde görür..." → farklı kalınlıklar yan yana.
+- Mixkit: drafting 16556, cad 29997 (dikey; hook 0–5 sn, cadlap = aynı klibin 6. sn'sinden), model 21484 (torna), meeting 21231, gears 32651, plans 36919, engineer 21228.
+- Uyarı: segment sınırı kelime bitişinden önceyse kelime düşer → `to` değerini son kelimenin `end`'inden sonraya koy; build sonrası id'leri mutlaka kontrol et.
+- 74.3 sn, −14.0 LUFS, moov@36, siyah kare yok. Harcama: HeyGen ~$0.15 (hook değişti, ses iki kez), görüntü $0, Higgsfield 0.

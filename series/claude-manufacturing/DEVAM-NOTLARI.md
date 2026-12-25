@@ -124,7 +124,8 @@ Sevim'in isteği: Kahveyi kar deliğine dökme videosu gibi "tatmin edici fiziks
 | 09 Breakdown Diagnosis | ✅ **gerçekçi stil** (72 sn) | ⏳ |
 | 10 Daily Production Report | ✅ **gerçekçi stil** (71 sn) | ⏳ |
 | 11 Design Space Explore | ✅ **gerçekçi stil** (74 sn) | ⏳ |
-| 12–17 | ⏳ (metinler hazır) | ⏳ (metinler hazır) |
+| 12 Trade Study Report | ✅ **gerçekçi stil** (73 sn) | ⏳ |
+| 13–17 | ⏳ (metinler hazır) | ⏳ (metinler hazır) |
 
 "Eski format" EN videoları v5 kolaj stilinde değil. Sevim isterse v5'e yeniden yapılır: Sevim -- 12, yeni Higgsfield görselleri, İngilizce TTS.
 
@@ -183,3 +184,9 @@ Sevim'in isteği: Kahveyi kar deliğine dökme videosu gibi "tatmin edici fiziks
 - Mixkit: drafting 16556, cad 29997 (dikey; hook 0–5 sn, cadlap = aynı klibin 6. sn'sinden), model 21484 (torna), meeting 21231, gears 32651, plans 36919, engineer 21228.
 - Uyarı: segment sınırı kelime bitişinden önceyse kelime düşer → `to` değerini son kelimenin `end`'inden sonraya koy; build sonrası id'leri mutlaka kontrol et.
 - 74.3 sn, −14.0 LUFS, moov@36, siyah kare yok. Harcama: HeyGen ~$0.15 (hook değişti, ses iki kez), görüntü $0, Higgsfield 0.
+
+## Ep12 (2026-12-25)
+- Hook (hedef kitleden): "Toplantıda üç seçenek var ve genelde en yüksek sesle konuşan kazanır. Ağırlıklar biraz değişince kazanan değişiyorsa bu karar değil, tahmindir."
+- Ep10 şablonu birebir uydu (hook 22 + yüz sorusu 7 kelime → SHIFT=23, gövde +55, CTA +138).
+- Mixkit: argue 46677, conf 23116, charts 24057, list 4806, calc 17415, graphs 42665 (x=0.3), present 42648, papers 46682, team 49288.
+- 73.1 sn, −14.0 LUFS, moov@36, siyah kare yok. Harcama: HeyGen ~$0.10, görüntü $0, Higgsfield 0.

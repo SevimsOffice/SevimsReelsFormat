@@ -125,7 +125,8 @@ Sevim'in isteği: Kahveyi kar deliğine dökme videosu gibi "tatmin edici fiziks
 | 10 Daily Production Report | ✅ **gerçekçi stil** (71 sn) | ⏳ |
 | 11 Design Space Explore | ✅ **gerçekçi stil** (74 sn) | ⏳ |
 | 12 Trade Study Report | ✅ **gerçekçi stil** (73 sn) | ⏳ |
-| 13–17 | ⏳ (metinler hazır) | ⏳ (metinler hazır) |
+| 13 RFQ to Quote (zincir) | ✅ **gerçekçi stil** (70 sn) | ⏳ |
+| 14–17 | ⏳ (metinler hazır) | ⏳ (metinler hazır) |
 
 "Eski format" EN videoları v5 kolaj stilinde değil. Sevim isterse v5'e yeniden yapılır: Sevim -- 12, yeni Higgsfield görselleri, İngilizce TTS.
 
@@ -190,3 +191,10 @@ Sevim'in isteği: Kahveyi kar deliğine dökme videosu gibi "tatmin edici fiziks
 - Ep10 şablonu birebir uydu (hook 22 + yüz sorusu 7 kelime → SHIFT=23, gövde +55, CTA +138).
 - Mixkit: argue 46677, conf 23116, charts 24057, list 4806, calc 17415, graphs 42665 (x=0.3), present 42648, papers 46682, team 49288.
 - 73.1 sn, −14.0 LUFS, moov@36, siyah kare yok. Harcama: HeyGen ~$0.10, görüntü $0, Higgsfield 0.
+
+## Ep13 (2026-12-25)
+- Hook (satış ekibi): "Müşteri teklif istedi. Satış ekibi bir hafta boyunca çizim, maliyet ve rota arıyor. Bu arada müşteri rakipten teklifi çoktan almış oluyor."
+- Hook 21 + yüz sorusu 5 kelime → SHIFT=20, gövde +53, CTA +140 (SKILL 151, size 153 Ep10 ile aynı).
+- Mixkit: busy 35903 (x0.55), rival 46755 (x0.62), typing 41171, drawing 1439 (x0.12), email 46976, days 38501, cost 47416, lathe 21487, sign 23115 (x0.3). 100314 720p bozuk.
+- HeyGen yüz videosu build'den önce hazır olmayabilir; build "avatar_face.webm ENOENT" verirse indirmeyi bekle.
+- 70.3 sn, −14.0 LUFS, moov@36, siyah kare yok. Harcama: HeyGen ~$0.10, görüntü $0, Higgsfield 0.

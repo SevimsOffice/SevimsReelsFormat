@@ -126,7 +126,8 @@ Sevim'in isteği: Kahveyi kar deliğine dökme videosu gibi "tatmin edici fiziks
 | 11 Design Space Explore | ✅ **gerçekçi stil** (74 sn) | ⏳ |
 | 12 Trade Study Report | ✅ **gerçekçi stil** (73 sn) | ⏳ |
 | 13 RFQ to Quote (zincir) | ✅ **gerçekçi stil** (70 sn) | ⏳ |
-| 14–17 | ⏳ (metinler hazır) | ⏳ (metinler hazır) |
+| 14 Inspection to CAPA (zincir) | ✅ **gerçekçi stil** (69 sn) | ⏳ |
+| 15–17 | ⏳ (metinler hazır) | ⏳ (metinler hazır) |
 
 "Eski format" EN videoları v5 kolaj stilinde değil. Sevim isterse v5'e yeniden yapılır: Sevim -- 12, yeni Higgsfield görselleri, İngilizce TTS.
 
@@ -198,3 +199,10 @@ Sevim'in isteği: Kahveyi kar deliğine dökme videosu gibi "tatmin edici fiziks
 - Mixkit: busy 35903 (x0.55), rival 46755 (x0.62), typing 41171, drawing 1439 (x0.12), email 46976, days 38501, cost 47416, lathe 21487, sign 23115 (x0.3). 100314 720p bozuk.
 - HeyGen yüz videosu build'den önce hazır olmayabilir; build "avatar_face.webm ENOENT" verirse indirmeyi bekle.
 - 70.3 sn, −14.0 LUFS, moov@36, siyah kare yok. Harcama: HeyGen ~$0.10, görüntü $0, Higgsfield 0.
+
+## Ep14 (2026-12-26)
+- Hook (kalite ekibi): "Aynı hata üçüncü kez geldi. Geçen sefer düzeltici faaliyet kapatılmıştı, ama kimse tutup tutmadığına bakmadı. Şimdi müşteri 8D raporu bekliyor."
+- Hook 20 + yüz sorusu 7 kelime → SHIFT=21, gövde +55, CTA +132 (SKILL 145, size 147).
+- Mixkit: grind 47298, walk 23378, micro 47783, causes 46747 (x0.8), sign 4765 (x0.2); önceki bölümlerden tekrar: screens (Ep09), days (Ep13), papers (Ep12).
+- Uyarı: Ep10 şablonundaki A(151)/A(145) değiştirmeleri zincirlenince kamera kesmesi de kayıyor → build sonrası `"type": "cut"` satırını kontrol et (SKILL anında olmalı).
+- 68.7 sn, −14.0 LUFS, moov@36, siyah kare yok. Harcama: HeyGen ~$0.10, görüntü $0, Higgsfield 0.
